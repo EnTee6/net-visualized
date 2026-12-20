@@ -1,0 +1,5753 @@
+[
+  {
+    "id": "ptit-ch1-001",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Các mạng máy tính được thiết kế và cài đặt theo quan điểm:",
+    "options": [
+      "Có cấu trúc đa tầng",
+      "Nhiều tầng",
+      "Theo lớp",
+      "Tập hợp"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-002",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Khi sử dụng mạng máy tính ta sẽ thu được các lợi ích:",
+    "options": [
+      "Chia sẻ tài nguyên (ổ cứng, cơ sở dữ liệu, máy in, các phần mềm tiện ích...)",
+      "Quản lý tập trung",
+      "Tận dụng năng lực xử lý của các máy tính rỗi kết hợp lại để thực hiện các công việc lớn",
+      "Tất cả đều đúng"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-003",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Đơn vị cơ bản đo tốc độ truyền dữ liệu là:",
+    "options": [
+      "Bit",
+      "Byte",
+      "Bps (bit per second)",
+      "Hz"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-004",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Quá trình dữ liệu di chuyển từ hệ thống máy tính này sang hệ thống máy tính khác phải trải qua giai đoạn nào:",
+    "options": [
+      "Phân tích dữ liệu",
+      "Nén dữ liệu",
+      "Đóng gói",
+      "Lọc dữ liệu"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-005",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Kết nối mạng sử dụng các giao thức khác nhau bằng các:",
+    "options": [
+      "Bộ chuyển tiếp",
+      "Cổng giao tiếp",
+      "SONET",
+      "Bộ định tuyến"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cổng giao tiếp (Gateway) dùng để kết nối các mạng sử dụng các giao thức khác nhau (chuyển đổi giao thức); bộ định tuyến (Router) kết nối các mạng dùng cùng giao thức tầng mạng (IP)."
+  },
+  {
+    "id": "ptit-ch1-006",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Nhược điểm của mạng dạng hình sao (Star) là:",
+    "options": [
+      "Khó cài đặt và bảo trì",
+      "Khó khắc phục khi lỗi cáp xảy ra, và ảnh hưởng tới các nút mạng khác",
+      "Cần quá nhiều cáp để kết nối tới nút mạng trung tâm",
+      "Không có khả năng thay đổi khi đã lắp đặt"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-007",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Đặc điểm của mạng dạng Bus:",
+    "options": [
+      "Tất cả các nút mạng kết nối vào nút mạng trung tâm (ví dụ như Hub)",
+      "Tất cả các nút kết nối trên cùng một đường truyền vật lý",
+      "Tất cả các nút mạng đều kết nối trực tiếp với nhau",
+      "Mỗi nút mạng kết nối với 2 nút mạng còn lại"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-008",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Trong kỹ thuật chuyển mạch kênh, trước khi trao đổi thông tin, hệ thống sẽ thiết lập kết nối giữa 2 thực thể bằng một:",
+    "options": [
+      "Đường truyền vật lý",
+      "Kết nối ảo",
+      "Đường ảo",
+      "Đường truyền logic"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-009",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Cáp UTP Cat5e sử dụng đầu nối:",
+    "options": [
+      "RJ - 58",
+      "BNC",
+      "RJ - 45",
+      "ST"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-010",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Cáp UTP Cat 5 có bao nhiêu đôi cáp:",
+    "options": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-011",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Khẳng định nào sau đây là đúng khi nói về mạng có cấu trúc điểm- điểm:",
+    "options": [
+      "Mạng quảng bá",
+      "Nối từng cặp node lại với nhau theo một hình học xác định",
+      "Mạng lưu và chuyển tiếp (Store - and - Forward)",
+      "Các node trung gian: tiếp nhận, lưu trữ tạm thời và gửi tiếp thông tin"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-012",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Khẳng định nào sau đây là đúng khi nói về nhược điểm của mạng có cấu trúc điểm- điểm:",
+    "options": [
+      "Khả năng đụng độ thông tin (collision) thấp",
+      "Hiệu suất sử dụng đường truyền thấp, chiếm dụng nhiều tài nguyên",
+      "Độ trễ lớn, tốn nhiều thời gian để thiết lập đường truyền và xử lý tại các node",
+      "Tốc độ trao đổi thông tin thấp"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-013",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Khẳng định nào sau đây là đúng khi nói về đặc trưng của mạng quảng bá:",
+    "options": [
+      "Tất cả các node cùng truy nhập chung trên một đường truyền vật lý",
+      "Nối từng cặp node lại với nhau theo một hình học xác định",
+      "Các node trung gian: tiếp nhận, lưu trữ tạm thời và gửi tiếp thông tin",
+      "Khả năng đụng độ thông tin (collision) thấp"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-014",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Khẳng định nào sau đây là đúng khi nói về mạng chuyển mạch kênh:",
+    "options": [
+      "Thiết lập liên kết vật lý, truyền dữ liệu và giải phóng liên kết giữa 2 thực thể",
+      "Thiết lập liên kết logic, truyền dữ liệu và giải phóng liên kết giữa 2 thực thể",
+      "Truyền dữ liệu giữa 2 thực thể",
+      "Thiết lập liên kết và giải phóng liên kết giữa 2 thực thể"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-015",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Khẳng định nào sau đây là đúng khi nói về mạng chuyển mạch gói:",
+    "options": [
+      "Gói tin lưu chuyển trên các kết nối logic",
+      "Gói tin lưu chuyển trên các kết nối vật lý",
+      "Gói tin lưu chuyển độc lập hướng đích",
+      "Gói tin lưu chuyển trên các kết nối logic hướng đích và trên một đường có thể có nhiều gói tin cùng lưu chuyển"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-016",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Khẳng định nào sau đây là đúng khi nói về quá trình phân mảnh gói tin:",
+    "options": [
+      "Làm giảm thời gian xử lý",
+      "Làm tăng tính linh hoạt của mạng",
+      "Ảnh hưởng đến tốc độ trao đổi dữ liệu trong mạng",
+      "Tăng tốc độ trao đổi thông tin trong mạng"
+    ],
+    "correctIndex": 2,
+    "explanation": "Phân mảnh làm tăng số gói và phần header phải xử lý, các mảnh phải được tái hợp ở đích (mất một mảnh là phải gửi lại cả gói), nên nó ảnh hưởng đến tốc độ trao đổi dữ liệu trong mạng. Phân mảnh không làm tăng tốc độ hay giảm thời gian xử lý."
+  },
+  {
+    "id": "ptit-ch1-017",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Khẳng định nào sau đây là đúng khi nói về truyền dữ liệu theo phương thức hướng liên kết:",
+    "options": [
+      "Có độ tin cậy cao, đảm bảo chất lượng dịch vụ và có xác nhận",
+      "Không cần độ tin cậy cao, chất lượng dịch vụ thấp",
+      "Có xác nhận, không kiểm soát lỗi, kiểm soát luồng",
+      "Độ tin cậy cao, không xác nhận"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-018",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Khẳng định nào sau đây là đúng nói về cấu trúc vật lý của mạng:",
+    "options": [
+      "Giao thức mạng (Protocol)",
+      "Hình trạng mạng (Topology )",
+      "Phương tiện truyền",
+      "Các dịch vụ mạng"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-019",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Mạng Internet là:",
+    "options": [
+      "Mạng của các máy tính toàn cầu kết nối lại với nhau theo giao thức TCP/IP",
+      "Mạng diện rộng",
+      "Mạng máy tính toàn cầu",
+      "Mạng của các mạng con kết nối lại với nhau"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-020",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Trong mạng hình BUS, tất cả các trạm truy nhập ngẫu nhiên vào:",
+    "options": [
+      "Đường truyền chung",
+      "Máy chủ mạng",
+      "Bộ nhớ đệm",
+      "Các thiết bị kết nối mạng"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-021",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Mạng LAN hình sao (STAR) khi có sự cố:",
+    "options": [
+      "Sẽ ngừng hoạt động toàn bộ hệ thống",
+      "Không ảnh hưởng tới hoạt động toàn bộ hệ thống",
+      "Chỉ ảnh hướng đến trạm có sự cố",
+      "Chỉ ảnh hướng đến một phần của hệ thống"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-022",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Với kiểu kết nối mạng theo dạng hình sao (Star), khi một trạm trong mạng ngưng hoạt động thì các trạm còn lại:",
+    "options": [
+      "Hoạt động bình thường",
+      "Đều ngưng hoạt động",
+      "Hoạt động không ổn định",
+      "Các câu trên đều sai"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-023",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Hình trạng mạng nào cho phép tất cả các cặp thiết bị đều có 1 đường nối vật lý trực tiếp:",
+    "options": [
+      "Star (dạng sao)",
+      "Bus (dạng đường trục)",
+      "Mesh (dạng lưới)",
+      "Hierarchical (dạng phân cấp)"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-024",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Về nguyên tắc cơ bản, dùng cáp UTP Cat5e nào sau đây để kết nối trực tiếp giữa 2 PC với nhau:",
+    "options": [
+      "Cáp thẳng",
+      "Cáp chéo",
+      "Cáp cuộn",
+      "Cả 3 loại trên"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-025",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Kết quả nào sau đây không đúng:",
+    "options": [
+      "163 chuyển sang nhị phân sẽ có giá trị là: 10100011",
+      "111 chuyển sang nhị phân sẽ có giá trị là : 01110011",
+      "125 chuyển sang nhị phân sẽ có giá trị là : 01111101",
+      "178 chuyển sang nhị phân sẽ có giá trị là : 10110010"
+    ],
+    "correctIndex": 1,
+    "explanation": "111 = 01101111 (nhị phân 8 bit), không phải 01110011 nên phát biểu B sai."
+  },
+  {
+    "id": "ptit-ch1-026",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Kiểu mạng nào được hạn chế ở cấp tòa cao ốc hay một công sở:",
+    "options": [
+      "GAN",
+      "WAN",
+      "MAN",
+      "LAN"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-027",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Xét về tỷ lệ lỗi trên đường truyền dữ liệu thì loại mạng nào cao nhất:",
+    "options": [
+      "MAN",
+      "WAN",
+      "Internet",
+      "LAN"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-028",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Độ dài tối đa cho phép khi sử dụng dây cáp mạng UTP là bao nhiêu mét:",
+    "options": [
+      "100",
+      "200",
+      "350",
+      "400"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-029",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Khi nối mạng giữa 2 máy tính, thường sử dụng loại cáp nào để nối trực tiếp giữa chúng:",
+    "options": [
+      "Cáp quang",
+      "Cáp UTP thẳng",
+      "Cáp STP",
+      "Cáp UTP chéo"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-030",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Các quy tắc điều quản việc truyền thông máy tính được gọi là:",
+    "options": [
+      "Các giao thức",
+      "Các dịch vụ",
+      "Các hệ điều hành mạng",
+      "Các thiết bị mang tải"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-031",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Hai kiểu máy tính khác nhau có thể truyền thông nếu:",
+    "options": [
+      "Chúng cài đặt cùng hệ điều hành mạng",
+      "Chúng tuân thủ theo mô hình OSI",
+      "Chúng cùng dùng giao thức TCP/IP",
+      "Chúng có phần cứng giống nhau"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-032",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Để kết nối hai máy tính với nhau ta có thể sử dụng:",
+    "options": [
+      "Hub",
+      "Switch",
+      "Nối cáp trực tiếp",
+      "Tất cả đều đúng"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-033",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Biễu diễn số 125 từ cơ số decimal sang cơ số binary:",
+    "options": [
+      "01111101",
+      "01101111",
+      "01011111",
+      "1111011"
+    ],
+    "correctIndex": 0,
+    "explanation": "125 = 64 + 32 + 16 + 8 + 4 + 1 → 1111101, viết đủ 8 bit là 01111101. (1111011 = 123, các phương án khác cũng không bằng 125.)"
+  },
+  {
+    "id": "ptit-ch1-034",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Số nhị phân nào dưới đây có giá trị là 164:",
+    "options": [
+      "10100100",
+      "10010010",
+      "11000100",
+      "10101010"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-035",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Thiết bị nào hoạt động ở tầng Vật lý:",
+    "options": [
+      "Switch",
+      "Card mạng",
+      "Hub và repeater",
+      "Router"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-036",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Môi trường truyền tin thông thường trong mạng máy tính là:",
+    "options": [
+      "Các loại cáp như: UTP, STP, cáp điện thoại, cáp quang,...",
+      "Sóng hồng ngoại",
+      "Tất cả môi trường nêu trên",
+      "Không cái gì đúng"
+    ],
+    "correctIndex": 2,
+    "explanation": "Môi trường truyền gồm cả cáp (UTP, STP, quang...) lẫn sóng vô tuyến/hồng ngoại nên đáp án là tất cả các môi trường nêu trên."
+  },
+  {
+    "id": "ptit-ch1-037",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Các thành phần tạo nên mạng là:",
+    "options": [
+      "Máy tính, hub, switch",
+      "Network adapter, cable",
+      "Protocol",
+      "Tất cả đều đúng"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-038",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Khẳng định nào sau đây là đúng khi nói về đặc tính để phân biệt một tế bào (cell) và một gói tin:",
+    "options": [
+      "Các tế bào nhỏ hơn một gói tin",
+      "Các tế bào không có địa chỉ vật lý",
+      "Các tế bào có độ dài cố định",
+      "Các gói tin có độ dài cố định"
+    ],
+    "correctIndex": 2,
+    "explanation": "Tế bào (cell, ví dụ ATM 53 byte) có độ dài cố định; gói tin (packet) có độ dài thay đổi."
+  },
+  {
+    "id": "ptit-ch1-039",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Protocol là:",
+    "options": [
+      "Các qui tắc để cho phép các máy tính có thể giao tiếp được với nhau",
+      "Một trong những thành phần không thể thiếu trong hệ thống mạng",
+      "A và B sai",
+      "A và B đúng"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-040",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Thiết bị nào sau đây được sử dụng tại trung tâm của mạng hình sao:",
+    "options": [
+      "Switch, Brigde",
+      "Netcard",
+      "Port",
+      "Repeater"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-041",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Kiến trúc một mạng LAN có thể là:",
+    "options": [
+      "RING",
+      "BUS",
+      "STAR",
+      "Có thể sử dụng riêng hoặc phối hợp cả A, B và C"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-042",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Giá trị của 11101101 (giá trị các bit nhị phân) trong cơ số 16 là:",
+    "options": [
+      "CB",
+      "ED",
+      "CF",
+      "EC"
+    ],
+    "correctIndex": 1,
+    "explanation": "1110 1101 = E D nên giá trị hex là ED."
+  },
+  {
+    "id": "ptit-ch1-043",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Mô tả nào sau đây dành cho mạng hình sao (star):",
+    "options": [
+      "Truyền dữ liệu qua cáp đồng trục",
+      "Mỗi nút mạng đều kết nối trực tiếp với tất cả các nút khác",
+      "Có một nút trung tâm và các nút mạng khác kết nối đến",
+      "Các nút mạng sử dụng chung một đường cáp"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-044",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Loại cáp nào được sử dụng phổ biến nhất hiện nay:",
+    "options": [
+      "Cáp đồng trục",
+      "Cáp STP",
+      "Cáp UTP (CAT 5)",
+      "Cáp quang"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-045",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Các chuẩn Internet là:",
+    "options": [
+      "TCP và UDP",
+      "ACK và NAK",
+      "RFC và IETF",
+      "FDM và TDM"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-046",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Giải thông (bandwidth) là:",
+    "options": [
+      "Tốc độ truyền dữ liệu trên đường truyền",
+      "Độ đo phạm vi tần số mà đường truyền có thể đáp ứng được",
+      "Độ đo sự yếu đi của tín hiệu trên đường truyền",
+      "Độ đo sự ảnh hưởng của tiếng ồn điện từ bên ngoài đến tín hiệu đường truyền"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-047",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Thông lượng (throughput) là:",
+    "options": [
+      "Tốc độ truyền dữ liệu trên đường truyền",
+      "Độ đo phạm vi tần số mà đường truyền có thể đáp ứng được",
+      "Độ đo sự yếu đi của tín hiệu trên đường truyền",
+      "Độ đo sự ảnh hưởng của tiếng ồn điện từ bên ngoài đến tín hiệu đường truyền"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-048",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Độ suy hao là:",
+    "options": [
+      "Tốc độ truyền dữ liệu trên đường truyền",
+      "Độ đo phạm vi tần số mà đường truyền có thể đáp ứng được",
+      "Độ đo sự yếu đi của tín hiệu trên đường truyền",
+      "Độ đo sự ảnh hưởng của tiếng ồn điện từ bên ngoài đến tín hiệu đường truyền"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-049",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Độ nhiễu điện từ là:",
+    "options": [
+      "Tốc độ truyền dữ liệu trên đường truyền",
+      "Độ đo phạm vi tần số mà đường truyền có thể đáp ứng được",
+      "Độ đo sự yếu đi của tín hiệu trên đường truyền",
+      "Độ đo sự ảnh hưởng của tiếng ồn điện từ bên ngoài đến tín hiệu đường truyền"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-050",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Truyền dẫn theo dải cơ sở (baseband):",
+    "options": [
+      "Toàn bộ khả năng đường truyền được dành cho một kênh thông duy nhất",
+      "Hai kênh truyền thông cùng phân chia giải thông của đường truyền",
+      "Ba kênh truyền thông cùng phân chia giải thông của đường truyền",
+      "Nhiều kênh truyền thông cùng phân chia giải thông của đường truyền"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-051",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Truyền dẫn theo dải rộng (broadband):",
+    "options": [
+      "Toàn bộ khả năng đường truyền được dành cho một kênh thông duy nhất",
+      "Hai kênh truyền thông cùng phân chia giải thông của đường truyền",
+      "Ba kênh truyền thông cùng phân chia giải thông của đường truyền",
+      "Nhiều kênh truyền thông cùng phân chia giải thông của đường truyền"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-052",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Thứ tự của các tầng trong mô hình tham chiếu OSI:",
+    "options": [
+      "Physical, Data Link, Network, Transport, System, Presentation, Application",
+      "Physical, Data Link, Network, Transport, Session, Presentation, Application",
+      "Physical, Data Link, Network, Transform, Session, Presentation, Application",
+      "Presentation, Data Link, Network, Transport, Session, Physical, Application"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-053",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Thứ tự các tầng từ cao đến thấp trong mô hình TCP/IP:",
+    "options": [
+      "Application, Internet, Transport, Network Access",
+      "Application, Network Access, Transport, Internet",
+      "Application, Transport, Internet, Network Access",
+      "Transport, Internet, Application, Network Access"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-054",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Thứ tự đúng của các đơn vị dữ liệu trong mô hình TCP/IP:",
+    "options": [
+      "Data, Frame, Segment, Packet, Bit",
+      "Data, Segment, Frame, Packet, Bit",
+      "Data, Packet, Frame, Segment, Bit",
+      "Data, Segment, Packet, Frame, Bit"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-055",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Thứ tự các tầng của mô hình OSI theo thứ tự từ trên xuống là:",
+    "options": [
+      "Ứng dụng, Trình diễn, Phiên, Giao vận, Liên kết, Mạng, Vật lý",
+      "Ứng dụng, Trình diễn, Phiên, Mạng, Giao vận, Liên kết, Vật lý",
+      "Ứng dụng, Trình diễn, Phiên, Giao vận, Mạng, Liên kết, Vật lý",
+      "Ứng dụng, Trình diễn, Giao vận, Phiên, Liên kết, Mạng, Vật lý"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-056",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Chức năng của tầng trình diễn là chuyển đổi:",
+    "options": [
+      "Ngôn ngữ người sử dụng về ngôn ngữ chung của mạng",
+      "Cấu trúc thông tin về cấu trúc khung",
+      "Khuôn dạng của gói tin",
+      "Các phiên truyền thông giữa các thực thể"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-057",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Chức năng của tầng giao vận là:",
+    "options": [
+      "Vận chuyển thông tin giữa các máy chủ (End to End)",
+      "Kiểm soát lỗi và luồng dữ liệu",
+      "Đóng gói và vận chuyển thông tin",
+      "Phân mảnh và đóng gói dữ liệu"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-058",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Chức năng của tầng mạng là:",
+    "options": [
+      "Thực hiện chọn đường",
+      "Thực hiện chuyển mạch",
+      "Kiểm soát lỗi và luồng dữ liệu",
+      "Đóng gói dữ liệu"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-059",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Chức năng của tầng liên kết dữ liệu là:",
+    "options": [
+      "Tạo khung thông tin (Frame)",
+      "Đóng gói dữ liệu",
+      "Chọn đường",
+      "Vận chuyển thông tin giữa các máy chủ (End to End)"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-060",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Chức năng của tầng vật lý là:",
+    "options": [
+      "Đảm bảo các yêu cầu truyền/nhận các chuỗi bit qua các phương tiện vật lý",
+      "Kiểm soát lỗi và luồng dữ liệu",
+      "Tạo khung thông tin",
+      "Phân mảnh và đóng gói dữ liệu"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-061",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Khi kết nối máy tính từ nhà vào ISP thông qua đường dây điện thoại, tín hiệu trên đường điện thoại sẽ thuộc về tầng:",
+    "options": [
+      "Giao vận",
+      "Mạng",
+      "Liên kết dữ liệu",
+      "Vật lý"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-062",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Theo mô hình OSI, định dạng ảnh JPG nằm ở tầng:",
+    "options": [
+      "Ứng dụng",
+      "Phiên",
+      "Trình diễn",
+      "Mạng"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-063",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Mô hình OSI chia hoạt động truyền thông thành mấy tầng:",
+    "options": [
+      "7 tầng",
+      "5 tầng.",
+      "4 tầng",
+      "3 tầng."
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-064",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Các tầng của mô hình OSI theo thứ tự từ dưới lên là:",
+    "options": [
+      "Vật lý, TCP, IP, Mạng, Giao vận, Phiên, Trình diễn và Ứng dụng",
+      "Vật lý, Liên kết dữ liệu, Giao vận, Mạng, Phiên, Trình diễn và Ứng dụng.",
+      "Vật lý, Liên kết dữ liệu, Mạng, Giao vận, Phiên, Trình diễn và Ứng dụng.",
+      "Vật lý, Liên kết dữ liệu, Mạng, TCP, IP, Phiên và Ứng dụng."
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-065",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Tầng nào xác định giao diện giữa người sử dụng và môi trường OSI:",
+    "options": [
+      "Tầng ứng dụng",
+      "Tầng trình diễn",
+      "Tầng phiên",
+      "Tầng vận chuyển"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-066",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Tầng nào dưới đây thiết lập, duy trì, huỷ bỏ \"các giao dịch\" giữa các thực thể đầu cuối:",
+    "options": [
+      "Tầng mạng",
+      "Tầng liên kết dữ liệu",
+      "Tầng phiên",
+      "Tầng vật lý"
+    ],
+    "correctIndex": 2,
+    "explanation": "Tầng phiên (session) thiết lập, duy trì, đồng bộ và hủy bỏ các phiên/giao dịch giữa các thực thể đầu cuối."
+  },
+  {
+    "id": "ptit-ch1-067",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Tầng nào thực hiện việc chuyển giao các thông điệp giữa các tiến trình trên các thiết bị:",
+    "options": [
+      "Tầng mạng",
+      "Tầng giao vận",
+      "Tầng liên kết dữ liệu",
+      "Tầng phiên"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-068",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Điều khiển các cuộc liên lạc là chức năng của tầng nào:",
+    "options": [
+      "Vật lý",
+      "Tầng mạng",
+      "Tầng phiên",
+      "Tầng trình diễn"
+    ],
+    "correctIndex": 2,
+    "explanation": "Điều khiển hội thoại (dialog control) giữa các bên là chức năng của tầng phiên."
+  },
+  {
+    "id": "ptit-ch1-069",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Trong mô hình OSI, tầng nào thực hiện việc chọn đường và chuyển tiếp thông tin:",
+    "options": [
+      "Network",
+      "Transport",
+      "Session",
+      "Data link"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-070",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Trong mô hình OSI, việc mở và đóng các cuộc hội thoại giữa các máy tính là trách nhiệm của:",
+    "options": [
+      "Tầng phiên",
+      "Tầng giao vận",
+      "Tầng liên kết dữ liệu",
+      "Tầng vật lý"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-071",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Trong mô hình OSI, đâu là mối quan hệ của một tầng (N) đối với tầng bên trên nó (N+1):",
+    "options": [
+      "Tầng N cung cấp các dịch vụ cho tầng N+1",
+      "Tầng N+1 bổ sung một phần đầu vào thông tin nhận được từ tầng N",
+      "Tầng N vận dụng các dịch vụ do tầng N+1 cung cấp",
+      "Tầng N không có tác động gì lên tầng N+1"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-072",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Trong mô hình mạng Internet, chuẩn UNICODE (cho việc mã hoá các ký tự) sẽ nằm ở tầng:",
+    "options": [
+      "Ứng dụng",
+      "Giao vận",
+      "Mạng",
+      "Liên kết dữ liệu"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-073",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Đơn vị dữ liệu ở tầng presentation là:",
+    "options": [
+      "Byte",
+      "Data",
+      "Frame",
+      "Packet"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-074",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Chọn chức năng của tầng Presentation:",
+    "options": [
+      "Mã hoá dữ liệu và nén dữ liệu",
+      "Cung cấp các dịch vụ mạng người dùng",
+      "Đánh địa chỉ",
+      "Tất cả đều sai"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-075",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Tầng nào trong mô hình OSI chịu trách nhiệm mã hoá dữ liệu:",
+    "options": [
+      "Application",
+      "Presentation",
+      "Session",
+      "Transport"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-076",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Tầng nào trong mô hình OSI làm việc với các tín hiệu điện:",
+    "options": [
+      "Data Link",
+      "Network",
+      "Physical",
+      "Transport"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-077",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Mô hình TCP/IP chia hoạt động truyền thông thành mấy tầng:",
+    "options": [
+      "7 tầng",
+      "6 tầng.",
+      "4 tầng",
+      "3 tầng."
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-078",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Thứ tự các tầng từ thấp đến cao trong mô hình TCP/IP:",
+    "options": [
+      "Ứng dụng, Mạng, Giao vận, Truy nhập mạng",
+      "Mạng, Giao vận, Truy nhập mạng, Ứng dụng",
+      "Truy nhập mạng, Mạng, Giao vận, Ứng dụng",
+      "Truy nhập mạng, Giao vận, Mạng, Ứng dụng"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-079",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Đơn vị dữ liệu ở tầng Data link là:",
+    "options": [
+      "Byte",
+      "Data",
+      "Frame",
+      "Packet"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-080",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Đơn vị dữ liệu ở tầng Internet là:",
+    "options": [
+      "Byte",
+      "Data",
+      "Frame",
+      "Datagram"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-081",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Chức năng của tầng ứng dụng là:",
+    "options": [
+      "Tạo khung thông tin (Frame)",
+      "Đóng gói dữ liệu",
+      "Cung cấp các phương tiện để người dùng có thể truy nhập được vào môi trường mạng",
+      "Vận chuyển thông tin giữa các máy chủ (End to End)"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-082",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Đường truyền tín hiệu tương tự, đường truyền âm thoại chuẩn được sử dụng trong các cuộc giao tiếp qua điện thoại gọi là đường truyền:",
+    "options": [
+      "Quay số",
+      "Tín hiệu số trực tiếp",
+      "Any-to-any",
+      "Chuyên dụng (thuê bao)"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-083",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Trình điều khiển (driver) là:",
+    "options": [
+      "Phần cứng",
+      "Phần mềm",
+      "Thiết bị ngoại vi",
+      "Card"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-084",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Giao thức nào trong các giao thức sau dùng trong mô hình mạng WAN:",
+    "options": [
+      "TCP/IP",
+      "NetBEUI",
+      "DLC",
+      "Tất cả phương án trên"
+    ],
+    "correctIndex": 0,
+    "explanation": "TCP/IP là bộ giao thức định tuyến được nên dùng được cho WAN; NetBEUI, DLC không định tuyến được."
+  },
+  {
+    "id": "ptit-ch1-085",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Bảo vệ các tài nguyên thông tin trên mạng là cần thiết và cấp bách, vì:",
+    "options": [
+      "Các máy tính được nối thành mạng",
+      "Nhiều người sử dụng và phân tán về mặt vật lý",
+      "Bảo vệ các máy chủ",
+      "Chống nghe trộm thông tin."
+    ],
+    "correctIndex": 1,
+    "explanation": "Mạng có nhiều người dùng và phân tán về mặt vật lý nên tài nguyên thông tin dễ bị xâm phạm, cần bảo vệ."
+  },
+  {
+    "id": "ptit-ch1-086",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "An toàn mạng theo nghĩa là bảo vệ và đảm bảo an toàn:",
+    "options": [
+      "Phần mềm trên mạng",
+      "Tài nguyên của mạng",
+      "Phần cứng của mạng",
+      "Kho dữ liệu"
+    ],
+    "correctIndex": 1,
+    "explanation": "An toàn mạng là bảo vệ và đảm bảo an toàn cho tài nguyên của mạng."
+  },
+  {
+    "id": "ptit-ch1-087",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Vi phạm an toàn thông tin hiểu theo nghĩa:",
+    "options": [
+      "Can thiệp vào các hoạt động của mạng",
+      "Can thiệp vào các hoạt động của người sử dụng",
+      "Nội dung thông tin và luồng thông tin thay đổi",
+      "Từ chối dịch vụ"
+    ],
+    "correctIndex": 2,
+    "explanation": "Vi phạm an toàn thông tin: nội dung và luồng thông tin bị thay đổi."
+  },
+  {
+    "id": "ptit-ch1-088",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Mật mã là quá trình chuyển đối thông tin từ bản rõ sang:",
+    "options": [
+      "Dạng mã hóa",
+      "Dạng từ chối dịch vụ",
+      "Phủ nhận",
+      "Không được quyền truy xuất"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mật mã chuyển thông tin từ bản rõ sang dạng mã hóa."
+  },
+  {
+    "id": "ptit-ch1-089",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Firewall là một hệ thống kiểm soát, ngăn chặn:",
+    "options": [
+      "Đột nhập bất hợp pháp từ bên ngoài vào hệ thống",
+      "Sử dụng tài nguyên của mạng",
+      "Quyền truy xuất thông tin",
+      "Gián điệp"
+    ],
+    "correctIndex": 0,
+    "explanation": "Firewall kiểm soát, ngăn chặn đột nhập bất hợp pháp từ bên ngoài vào hệ thống."
+  },
+  {
+    "id": "ptit-ch1-090",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Một bộ lọc packet (cài đặt trên firewall) có thể:",
+    "options": [
+      "Chỉ các máy tính phía trong mới có khả năng khởi tạo các kết nối TCP ra các máy tính ở bên ngoài mạng",
+      "Cho phép FTP client ở bên trong có thể truy cập tới FTP server bên ngoài mà máy tính bên trong không bị hack",
+      "Cho phép FTP client ở bên ngoài có thể truy cập tới FTP server bên trong mà máy tính bên trong không bị hack",
+      "Tất cả đều đúng"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bộ lọc packet có thể chỉ cho phép kết nối TCP do máy bên trong khởi tạo ra ngoài (dựa vào cờ SYN/ACK)."
+  },
+  {
+    "id": "ptit-ch1-091",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Chứng thực là:",
+    "options": [
+      "Người gửi mã hóa thông điệp, người nhận giải mã thông điệp",
+      "Người gửi và người nhận xác định là nhận ra nhau",
+      "Người gửi và người nhận muốn đảm bảo thông điệp không bị thay đổi",
+      "Các dịch vụ phải có khả năng truy nhập và sẵn sàng với người dùng"
+    ],
+    "correctIndex": 1,
+    "explanation": "Chứng thực (authentication): hai bên xác nhận danh tính của nhau."
+  },
+  {
+    "id": "ptit-ch1-092",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Sự toàn vẹn thông điệp là:",
+    "options": [
+      "Người gửi mã hóa thông điệp, người nhận giải mã thông điệp",
+      "Người gửi và người nhận xác định là nhận ra nhau",
+      "Người gửi và người nhận muốn đảm bảo thông điệp không bị thay đổi",
+      "Các dịch vụ phải có khả năng truy nhập và sẵn sàng với người dùng"
+    ],
+    "correctIndex": 2,
+    "explanation": "Toàn vẹn thông điệp: đảm bảo thông điệp không bị thay đổi trong quá trình truyền."
+  },
+  {
+    "id": "ptit-ch1-093",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "DES (Data Encryption Standard) được sử dụng trong:",
+    "options": [
+      "Mã hóa khóa đối xứng",
+      "Mã hóa khóa công khai",
+      "Cả mã hóa khóa đối xứng và mã hóa khóa công khai",
+      "Tất cả các phương án trên đều sai"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-094",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Giải thuật RSA được sử dụng trong:",
+    "options": [
+      "Mã hóa khóa đối xứng",
+      "Mã hóa khóa công khai",
+      "Cả mã hóa khóa đối xứng và mã hóa khóa công khai",
+      "Tất cả các phương án trên đều sai"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-095",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Wireshark là một công cụ để:",
+    "options": [
+      "Cho biết trạng thái cấu hình của mạng",
+      "Xác định đường đi của các gói tin từ nguồn đến đích",
+      "Phân tích gói tin nhằm giải quyết một vấn đề cụ thể của mạng",
+      "Truy nhập từ xa"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-096",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Công cụ nào sẽ hiển thị các thông tin phân tích gói tin theo từng tầng như dưới đây: [+] Frame 2 (228 bytes on wire, 228 bytes captured) [+] Ethernet II, Src: Microsof_2a:45:d2 (00:03:ff:2a:45:d2), Dst: Broadcast (ff:ff:ff:ff:ff:ff) [+] Internet Protocol, Src: 192.168.0.122, Dst: 192.168.0.255 [+] User Datagram Protocol, Src Port: netbios-dgm (138), Dst Port: netbios-dgm (138) [-] NetBIOS Datagram Service",
+    "options": [
+      "Ping",
+      "Tracert",
+      "Netstat",
+      "Wireshark"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-097",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Những khẳng định nào sau đây là đúng khi nói về các mô hình kết nối ADSL:",
+    "options": [
+      "Mô hình PPPoA (Point to Point over ATM)",
+      "Mô hình PPPoE (Point to Point over Ethernet) RFC 2516",
+      "Mô hình IP over ATM (RFC 1483R)",
+      "Tất cả đều đúng"
+    ],
+    "correctIndex": 3,
+    "explanation": "ADSL hỗ trợ cả PPPoA, PPPoE và IP over ATM (RFC 1483)."
+  },
+  {
+    "id": "ptit-ch1-098",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Công nghệ ADSL là công nghệ đường dây thuê bao số truy nhập:",
+    "options": [
+      "Không đối xứng",
+      "Ngẫu nhiên",
+      "Tuần tự",
+      "Đối xứng"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-099",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Khi quên mật khẩu của ADSL Router, làm cách nào để khôi phục mật khẩu mặc định:",
+    "options": [
+      "Tra cứu trong cuốn hướng dẫn sử dụng của nhà cung cấp",
+      "Cấp điện cho ADSL Router và ấn giữ nút Reset trong một khoảng thời gian nhất định",
+      "Dùng software để dò Username và Password",
+      "Không thể khôi phục mật khẩu mặc định"
+    ],
+    "correctIndex": 1,
+    "explanation": "Giữ nút Reset trên ADSL router một thời gian để khôi phục cấu hình và mật khẩu mặc định."
+  },
+  {
+    "id": "ptit-ch1-100",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Thực hiện cấu hình ADSL Router để kết nối Internet, những thông số cơ bản cần thiết lập là:",
+    "options": [
+      "VCI/VPI, LAN IP Address, Tài khoản kết nối đến nhà cung cấp dịch vụ (user, password)",
+      "DHCP Service",
+      "Câu a và b đúng",
+      "Tất cả các câu trên đều sai"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-101",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Trang thiết bị mạng trung tâm dùng để kết nối các máy tính trong mạng hình sao (STAR):",
+    "options": [
+      "Switch/Hub",
+      "Router",
+      "Repeater",
+      "NIC"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-102",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Modem dùng để:",
+    "options": [
+      "Giao tiếp với mạng",
+      "Truyền dữ liệu đi xa",
+      "Truyền dữ liệu trong mạng LAN",
+      "A và B đều đúng"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-103",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Trễ truyền phụ thuộc vào",
+    "options": [
+      "Chiều dài của liên kết vật lý",
+      "Việc kiểm tra lỗi và xác định liên kết ra cho gói tin",
+      "Mức độ tắc nghẽn của bộ định tuyến",
+      "Chiều dài của gói tin và băng thông của liên kết"
+    ],
+    "correctIndex": 3,
+    "explanation": "Trễ truyền = L/R (độ dài gói / tốc độ liên kết)."
+  },
+  {
+    "id": "ptit-ch1-104",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Có thể thông qua các mạng truy nhập nào để kết nối các hệ thống đầu cuối với mạng Internet?",
+    "options": [
+      "Mạng truy nhập thuộc khu dân cư, mạng truy nhập của các tổ chức (trường học, công ty…) hoặc mạng truy nhập di động",
+      "Mạng truy nhập thuộc khu dân cư, hoặc mạng truy nhập của các tổ chức (trường học, công ty,…)",
+      "Mạng truy nhập thuộc khu dân cư, mạng truy nhập của các tổ chức (trường học, công ty,…), mạng truy nhập di động hoặc các hệ thống mạng cáp",
+      "Mạng truy nhập di động"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-105",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Quá trình chuyển tiếp các gói tin (hay các đoạn dữ liệu) trên mạng được thực hiện thông qua các thiết bị:",
+    "options": [
+      "Bộ định tuyến (router), bộ chuyển mạch (switch) và máy chủ (server)",
+      "Bộ chuyển mạch (switch)",
+      "Bộ định tuyến (router) và bộ chuyển mạch (switch)",
+      "Bộ định tuyến (router)"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-106",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Cấu trúc chung của mạng Internet là:",
+    "options": [
+      "Phân cấp tất cả các phần tử của mạng theo cấp độ của cơ quan, tổ chức, công ty đăng ký dùng mạng",
+      "Mạng của các mạng, bao gồm rất nhiều các ISP lần lượt được kết nối với nhau theo cấu trúc phân cấp",
+      "Mạng của các mạng, tất cả các ISP được kết nối ngang hàng với nhau",
+      "Tất cả các phần tử của mạng được kết nối ngang hàng với nhau"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-107",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Liên kết truyền thông trên mạng bao gồm:",
+    "options": [
+      "Các loại liên kết có dây (cáp quang, cáp đồng), không dây (sóng radio, sóng vệ tinh) và các thiết bị mạng (router và switch)",
+      "Các loại liên kết có dây (cáp quang, cáp đồng)",
+      "Các loại liên kết có dây (cáp quang, cáp đồng) và không dây (sóng radio, sóng vệ tinh)",
+      "Các loại liên kết không dây (sóng radio, sóng vệ tinh)"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-108",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Trễ xử lý tại nút mạng phụ thuộc vào:",
+    "options": [
+      "Chiều dài của gói tin và băng thông của liên kết",
+      "Việc kiểm tra lỗi và xác định liên kết ra cho gói tin",
+      "Chiều dài của liên kết vật lý",
+      "Mức độ tắc nghẽn của bộ định tuyến"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-109",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Nếu tốc độ đi đến liên kết vượt quá tốc độ truyền của liên kết trong một khoảng thời gian thì có hiện tượng gì xảy ra?",
+    "options": [
+      "Các gói tin di chuyển bình thường",
+      "Các gói tin được định hướng sang liên kết khác",
+      "Các gói tin không thể di chuyển được vì sẽ bị mất ngay khi đến liên kết",
+      "Các gói tin sẽ phải xếp hàng chờ đợi để được truyền, và nếu bộ nhớ đệm bị đầy thì có gói tin có thể bị mất"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-110",
+    "chapterId": 1,
+    "setName": "Chương 1",
+    "prompt": "Giả sử cần truyền một gói tin có độ dài là L = 18Mb trên 2 liên kết liền nhau, thông qua một bộ định tuyến, có tốc độ R = 1.5Mbps. Trễ truyền từ đầu cuối này đến đầu cuối kia là:",
+    "options": [
+      "12s",
+      "1,5s",
+      "6s",
+      "18s"
+    ],
+    "correctIndex": 0,
+    "explanation": "Lưu ý đề thi gốc có nghi vấn số liệu: theo công thức store-and-forward qua 2 liên kết (slide 1-26), trễ đầu cuối-đầu cuối = 2L/R = 2×18/1,5 = 24 s (không có trong các phương án; 12 s là trễ L/R trên 1 liên kết). Tạm giữ đáp án A."
+  },
+  {
+    "id": "ptit-ch2-001",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Đặc điểm quan trọng của kiến trúc mạng client/server (khách/chủ):",
+    "options": [
+      "Client/server là kiến trúc phân cấp, client đóng vai trò yêu cầu và server đáp ứng lại các yêu cầu đó.",
+      "Server là host luôn hoạt động, thường có IP cố định, có nhóm các server để chia sẻ công việc. Client có kết nối không liên tục, địa chỉ IP có thể thay đổi, truyền thông với server và thường không truyền thông trực tiếp với client khác.",
+      "Câu A và B đều đúng",
+      "Câu A và B đều sai"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-002",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "FTP là từ viết tắt của:",
+    "options": [
+      "File Transfer Protocol",
+      "Folder Transfer Protocol",
+      "Protocol Transfer Program",
+      "Protocol Transfer Folder"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-003",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "HTTP là từ viết tắt của:",
+    "options": [
+      "HyperText Transmision Protocol",
+      "HyperText Transit Protocol",
+      "HyperText Transfer Protocol",
+      "HyperText Treat Protocol"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-004",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Giao thức POP3 sử dụng cổng dịch vụ số:",
+    "options": [
+      "53",
+      "23",
+      "25",
+      "110"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-005",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Dịch vụ DNS có chức năng chính là gì:",
+    "options": [
+      "Phân giải tên netbios",
+      "Phân giải tên miền (IP sang tên và ngược lại)",
+      "Phân giải địa chỉ MAC",
+      "Tất cả đều sai"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-006",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Nhược điểm nếu xây dựng hệ thống dịch vụ tên miền (DNS) theo mô hình tập trung là:",
+    "options": [
+      "Nếu điểm tập trung bị hỏng, toàn bộ hệ thống sẽ bị tê liệt",
+      "Số lượng yêu cầu phục vụ tại điểm tập trung duy nhất sẽ rất lớn",
+      "Chi phí bảo trì hệ thống rất lớn",
+      "Tất cả câu trả lời trên"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-007",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Số hiệu cổng (port) của giao thức truyền mail SMTP là:",
+    "options": [
+      "23",
+      "25",
+      "21",
+      "110"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-008",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Giao thức truyền thông trong DNS sử dụng cổng dịch vụ số:",
+    "options": [
+      "21",
+      "25",
+      "53",
+      "110"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-009",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Trong số các cặp giao thức và cổng dịch vụ sau, cặp nào là sai:",
+    "options": [
+      "SMTP:TCP Port 25",
+      "FTP:UDP Port 22",
+      "HTTP:TCP Port 80",
+      "DNS:UDP Port 53"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-010",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Giao thức nào sau đây hoạt động trên nền giao thức UDP:",
+    "options": [
+      "ARP",
+      "DNS",
+      "Telnet",
+      "Tất cả các câu trên đều đúng"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-011",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Khẳng định nào sau đây là đúng khi nói về ngôn ngữ đánh dấu siêu văn bản HTML:",
+    "options": [
+      "Là một thủ tục World Wide Web",
+      "Phương thức liên kết các file văn bản",
+      "Là công cụ soạn thảo trang thông tin Web",
+      "Giao diện Web"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-012",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Khẳng định nào sau đây là đúng khi nói về tên gọi loại máy chủ cung cấp dịch vụ thư điện tử:",
+    "options": [
+      "Web Server",
+      "Mail Server",
+      "FTP Server",
+      "Proxy"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-013",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Khẳng định nào sau đây là đúng khi nói về đơn vị dữ liệu của tầng Ứng dụng (Application):",
+    "options": [
+      "Message (Thông điệp)",
+      "Segment/ Datagram (Đoạn/Bó dữ liệu)",
+      "Packet (Gói dữ liệu)",
+      "Frame (Khung dữ liệu)"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-014",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "HTTP (HyperText Transfer Protocol) là:",
+    "options": [
+      "Giao thức ứng dụng cho phép các máy tính giao tiếp với nhau qua Web và có khả năng liên kết các trang Web với nhau.",
+      "Giao thức tầng vận chuyển cho phép truyền tải các trang Web.",
+      "Một thành phần tên miền.",
+      "Giao diện Web."
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-015",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Các giao thức ứng dụng hoạt động trên:",
+    "options": [
+      "Tầng trình diễn",
+      "Tầng phiên",
+      "Tầng ứng dụng",
+      "Tầng liên kết dữ liệu"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-016",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "HTTP làm nhiệm vụ gì:",
+    "options": [
+      "Cung cấp một cơ chế để lấy dữ liệu từ server chuyển đến client",
+      "Hiển thị các trang Web từ xa trên màn hình và giúp người dùng tương tác với chúng",
+      "Cung cấp giao diện người dùng như các nút bấm, thanh trượt,…",
+      "Cung cấp dữ liệu từ server sử dụng giao thức chuyển file (File Transport Protocol)"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-017",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Trên Internet, email được gửi từ máy nguồn bằng cách thiết lập một kết nối TCP đến một cổng cụ thể trên máy đích. Cổng đó là:",
+    "options": [
+      "80",
+      "110",
+      "25",
+      "404"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-018",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Giả sử có một bản ghi của dịch vụ DNS là (cnn.com, r1.infor.cnn.com, CNAME)",
+    "options": [
+      "cnn.com là tên viết tắt (rút gọn) của r1.infor.cnn.com",
+      "r1.infor.cnn.com là tên viết tắt (rút gọn) của cnn.com",
+      "Cả A và B đều đúng",
+      "Cả A và B đều sai"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-019",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Giao thức được sử dụng để 2 bên truyền file là:",
+    "options": [
+      "HTTP",
+      "FTP",
+      "SMTP",
+      "SNMP"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-020",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Giả sử có một bản ghi của dịch vụ DNS là (alpha.com, 123.4.5.7, NS). Chọn câu trả lời đúng:",
+    "options": [
+      "123.4.5.7 là địa chỉ IP của máy alpha.com",
+      "alpha.com là một tên miền, không phải là một máy",
+      "123.4.5.7 là địa chỉ IP của máy phục vụ thư (mail server) có tên miền là google.com",
+      "Tất cả đều sai"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-021",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Giả sử tất cả các máy tính thuê bao Internet của FPT khi truy cập vào website google.com đều bị chuyển hướng sang một trang web khác. Các máy tính thuê bao các ISP khác không gặp tình huống này. Nguyên nhân gây ra lỗi lớn nhất sẽ là:",
+    "options": [
+      "Các máy tính bị nhiễm virus",
+      "Website google bị lỗi",
+      "DNS server của FPT bị lỗi",
+      "Router ra ngoài của ISP FPT bị lỗi"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-022",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Các Web client thường được gọi là gì:",
+    "options": [
+      "Netscape Navigator",
+      "Browers",
+      "Mosaic",
+      "HTML interpreter (trình thông dịch HTML)"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-023",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Web server thường sử dụng phần mềm chạy trên:",
+    "options": [
+      "Cổng 25",
+      "Cổng 404",
+      "Cổng 125",
+      "Cổng 80"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-024",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Để thiết kế một trang Web như chúng ta vẫn thấy trên màn hình (các định dạng font chữ, màu sắc, các hiệu ứng đồ họa, các đường liên kết), người ta đã phát triển một kiểu định dạng đặc biệt. Định dạng trang chuẩn được dùng trong Web là:",
+    "options": [
+      "HTTP",
+      "Mosaic",
+      "HTML",
+      "Netscape"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-025",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Phát biểu nào sau đây đúng về giao thức HTTP:",
+    "options": [
+      "Phiên bản giao thức luôn được đặt trong tất cả thông điệp",
+      "Tất cả các tiêu đề đều dưới dạng text",
+      "Tất cả dữ liệu đều truyền dưới dạng văn bản (text)",
+      "A và B"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-026",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Trong những thông điệp HTTP trả lời dưới đây, thông điệp nào đúng:",
+    "options": [
+      "200 \"OK\"",
+      "201 \"Moved Permanently\"",
+      "404 \"Not Modified\"",
+      "20 \"Not Implemented\""
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-027",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Những thông điệp nào dưới đây được giao thức POP3 hỗ trợ:",
+    "options": [
+      "Kiểm chứng (Authorization)",
+      "Đọc một thư (Retrieving a message)",
+      "Xoá một thư",
+      "Tất cả đều đúng"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-028",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Giao thức nào thuộc tầng Application:",
+    "options": [
+      "IP",
+      "HTTP",
+      "NFS",
+      "TCP"
+    ],
+    "correctIndex": 1,
+    "explanation": "HTTP thuộc tầng ứng dụng (Application). Lưu ý: thực tế NFS cũng hoạt động ở tầng ứng dụng trong mô hình TCP/IP, nhưng HTTP là đáp án chính theo ngân hàng đề và slide môn học."
+  },
+  {
+    "id": "ptit-ch2-029",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Cho biết ứng dụng nào thuộc loại Client/Server:",
+    "options": [
+      "WinWord",
+      "WWW (World Wide Web)",
+      "Excel",
+      "Photoshop"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-030",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Mã 404 trong thông điệp trả lời từ Web server cho Web client có ý nghĩa:",
+    "options": [
+      "Server không hiểu yêu cầu của client",
+      "Đối tượng client yêu cầu không có",
+      "Không có câu trả lời nào đúng",
+      "Yêu cầu của Client không hợp lệ"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-031",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Giao thức được sử dụng để truyền thư giữa các máy chủ phục vụ thư (Mail server) là:",
+    "options": [
+      "HTTP",
+      "FTP",
+      "SMTP",
+      "POP"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-032",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Ứng dụng nào sử dụng mô hình client/server:",
+    "options": [
+      "Bit Torrent",
+      "Email, Web",
+      "Skype",
+      "KaZaA"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-033",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Ứng dụng nào sử dụng mô hình P2P:",
+    "options": [
+      "Telnet",
+      "Email",
+      "Web",
+      "Skype"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-034",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Các ứng dụng dùng giao thức TCP:",
+    "options": [
+      "Web, truyền file, Email",
+      "Web, DNS, điện thoại Internet",
+      "Hội thảo từ xa, điện thoại Internet, streaming media",
+      "Telnet, DNS, Email"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-035",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Các ứng dụng dùng giao thức UDP:",
+    "options": [
+      "Web, truyền file, Email",
+      "Web, DNS, điện thoại Internet",
+      "Hội thảo từ xa, điện thoại Internet, streaming media",
+      "Telnet, DNS, Email"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-036",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Định danh (identifier) của tiến trình bao gồm:",
+    "options": [
+      "Địa chỉ IP của host",
+      "Địa chỉ IP và số hiệu cổng liên kết với tiến trình trên host",
+      "Địa chỉ IP nguồn và địa chỉ IP đích",
+      "Địa chỉ IP nguồn, số hiệu cổng nguồn, địa chỉ IP đích, số hiệu cổng đích"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-037",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Đâu là một URL:",
+    "options": [
+      "www.someschool.edu",
+      "192.168.1.1",
+      "…/someDept/pic.gif",
+      "www.someschool.edu/someDept/pic.gif"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-038",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "RTT (Round Trip Time) là:",
+    "options": [
+      "Thời gian khởi tạo kết nối TCP",
+      "Thời gian để gửi một gói nhỏ đi từ client đến server",
+      "Thời gian để gửi một gói nhỏ đi từ client đến server và quay lại",
+      "Thời gian truyền file"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-039",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Trong cơ sở dữ liệu của DNS lưu trữ các resource record (RR) có dạng:",
+    "options": [
+      "(name, value, type, ttl)",
+      "(value, name, ttl, type)",
+      "(value, ttl, name, type)",
+      "(name, type, ttl, value)"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-040",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "TCP port mặc định được sử dụng cho FTP server có giá trị là bao nhiêu:",
+    "options": [
+      "20 và 21",
+      "80 và 8080",
+      "110 và 80",
+      "8080 và 1080"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-041",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Chức năng của Proxy là gì:",
+    "options": [
+      "Là máy đại diện cho một nhóm máy đi thực hiện một dịch vụ máy khách (client service) nào đó",
+      "Là một thiết bị thống kê lưu lượng mạng",
+      "Tất cả đều đúng",
+      "Tất cả đều sai"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-042",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Trong cú pháp lệnh telnet ip/host port bao gồm các tham số:",
+    "options": [
+      "ip là địa chỉ IP của thiết bị nguồn, host là tên thiết bị đầu cuối, port là cổng giao tiếp với thiết bị đầu cuối",
+      "ip là địa chỉ IP của thiết bị đầu cuối, host là tên thiết bị đầu cuối, port là cổng để giao tiếp với thiết bị đầu cuối",
+      "ip là địa chỉ IP của thiết bị nguồn, host là tên thiết bị nguồn, port là cổng nguồn",
+      "ip là địa chỉ IP của thiết bị nguồn, host là tên thiết bị đầu cuối, port là cổng nguồn"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-043",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Bạn đang sử dụng FTP trong Command Promt, bạn muốn tạo một thư mục mang tên \"Test\" trên máy cục bộ của bạn (bạn vẫn không thoát khỏi FTP). Bạn sẽ sử dụng lệnh gì:",
+    "options": [
+      "#md test",
+      "!md test",
+      "Md Test",
+      "Mkdir test"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-044",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Trong các cơ chế sau đây, cơ chế nào được sử dụng để cài đặt Web cache:",
+    "options": [
+      "Kiểm chứng và Mã kiểm chứng 401 Authorization require",
+      "Trường tiêu đề \"Last-Modified\" và \"If-Modified-Since\"",
+      "Phương thức yêu cầu POST",
+      "A và B"
+    ],
+    "correctIndex": 1,
+    "explanation": "Web cache dùng conditional GET với tiêu đề Last-Modified và If-Modified-Since."
+  },
+  {
+    "id": "ptit-ch2-045",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Giả sử tất cả các máy tính thuê bao Internet của một ISP A khi truy cập vào website nhalaxanh.com đều bị chuyển hướng sang một trang web khác. Các máy tính thuê bao các ISP khác không gặp tình huống này. Nguyên nhân gây ra lỗi lớn nhất sẽ là:",
+    "options": [
+      "Bộ định tuyến ra ngoài của ISP A bị lỗi",
+      "Các máy tính bị nhiễm virus",
+      "DNS server của ISP A bị lỗi",
+      "Website nhalaxanh.com bị lỗi"
+    ],
+    "correctIndex": 2,
+    "explanation": "Chỉ thuê bao của ISP A bị lỗi nên nguyên nhân nằm ở DNS server của ISP A."
+  },
+  {
+    "id": "ptit-ch2-046",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Giả sử 3 trường dữ liệu đầu tiên trong một bản ghi DNS là (rice.com, 126.6.8.16, A). Hãy chọn câu trả lời đúng:",
+    "options": [
+      "rice.com là tên miền, 126.6.8.16 là địa chỉ IP của server có thẩm quyền cho tên miền này",
+      "rice.com là một bí danh của máy có địa chỉ 126.6.8.16",
+      "rice.com là tên máy, 126.6.8.16 là địa chỉ IP của máy",
+      "rice.com là tên miền, 126.6.8.16 là địa chỉ IP của server có thẩm quyền với máy này"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bản ghi loại A: Name là tên máy, Value là địa chỉ IP của máy đó."
+  },
+  {
+    "id": "ptit-ch2-047",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Các giao thức trích xuất thư từ mail server:",
+    "options": [
+      "POP, IMAP, SMTP",
+      "HTTP, POP, IMAP, SMTP",
+      "HTTP, POP, IMAP",
+      "HTTP, SMTP, POP"
+    ],
+    "correctIndex": 2,
+    "explanation": "SMTP dùng để gửi thư; các giao thức truy xuất (lấy) thư từ mail server là POP3, IMAP và HTTP (webmail)."
+  },
+  {
+    "id": "ptit-ch2-048",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Web là ứng dụng hoạt động theo mô hình client/server, trong đó client là trình duyệt web, có nhiệm vụ:",
+    "options": [
+      "Gửi các đối tượng đáp ứng HTTP cho yêu cầu",
+      "Gửi yêu cầu và nhận đáp ứng HTTP",
+      "Gửi yêu cầu HTTP, nhận đáp ứng HTTP và hiển thị các đối tượng web",
+      "Hiển thị các đối tượng web"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-049",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Thông điệp HTTP yêu cầu có định dạng tổng quát như sau:",
+    "options": [
+      "Dòng yêu cầu (chấm lệnh), mã lệnh, các dòng tiêu đề và phần thân (nội dung thông điệp)",
+      "Dòng yêu cầu (chấm lệnh) và phần thân (nội dung thông điệp)",
+      "Các dòng tiêu đề và phần thân (nội dung thông điệp)",
+      "Dòng yêu cầu (chấm lệnh), các dòng tiêu đề và phần thân (nội dung thông điệp)"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-050",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "HTTP client khởi tạo kết nối TCP với HTTP server trên cổng () số:",
+    "options": [
+      "80",
+      "404",
+      "125",
+      "25"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-051",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Trong kiến trúc ứng dụng dạng Client/server:",
+    "options": [
+      "Server luôn hoạt động và có địa chỉ IP cố định, client có địa chỉ IP không cố định và có thể truyền thông với server hoặc các client khác",
+      "Server luôn hoạt động và có địa chỉ IP cố định, client chỉ truyền thông với server và có địa chỉ IP có thể thay đổi",
+      "Server có địa chỉ IP cố định nhưng không phải thường xuyên hoạt động, client chỉ truyền thông với server và có địa chỉ IP có thể thay đổi",
+      "Server có địa chỉ IP cố định nhưng không phải thường xuyên hoạt động, client có địa chỉ IP không cố định và có thể truyền thông với server hoặc các client khác"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-052",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Ứng dụng nào sau đây được xây dựng theo mô hình client/server?",
+    "options": [
+      "Bit Torrent",
+      "Email, Web",
+      "Skype",
+      "KaZaA"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-053",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Trong kiến trúc ứng dụng dạng P2P (peer-to-peer):",
+    "options": [
+      "Các peer không kết nối liên tục và có thể thay đổi địa chỉ IP, mỗi peer sẽ chỉ yêu cầu dịch vụ từ một số peer nào đó trong mạng",
+      "Các peer kết nối liên tục và có địa chỉ IP cố định, mỗi peer yêu cầu dịch vụ từ một peer nào đó và cung cấp dịch vụ cho các peer khác",
+      "Các peer kết nối liên tục và có địa chỉ IP cố định, mỗi peer sẽ chỉ yêu cầu dịch vụ từ một số peer nào đó trong mạng",
+      "Các peer không kết nối liên tục và có thể thay đổi địa chỉ IP, mỗi peer yêu cầu dịch vụ từ một peer nào đó và cung cấp dịch vụ cho các peer khác"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-054",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Các ứng dụng nào sau đây dùng giao thức UDP tại tầng giao vận?",
+    "options": [
+      "Hội thảo từ xa, điện thoại Internet, streaming media",
+      "Web, truyền file, Email",
+      "Telnet, DNS, Email",
+      "Web, DNS, điện thoại Internet"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-055",
+    "chapterId": 2,
+    "setName": "Chương 2",
+    "prompt": "Trên Internet, thư điện tử được gửi từ máy nguồn bằng cách thiết lập một kết nối TCP đến một cổng (port) cụ thể trên máy đích. Cổng đó là:",
+    "options": [
+      "25",
+      "110",
+      "404",
+      "80"
+    ],
+    "correctIndex": 0,
+    "explanation": "SMTP dùng cổng 25."
+  },
+  {
+    "id": "ptit-ch3-001",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "Những giao thức nào sau đây thuộc tầng vận chuyển (Transport Layer) trong mô hình TCP/IP:",
+    "options": [
+      "UDP",
+      "IP",
+      "TCP",
+      "Cả A và C đều đúng"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-002",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "Giao thức nào cung cấp tính năng vận chuyển gói tin có độ tin cậy cao:",
+    "options": [
+      "UDP",
+      "TCP",
+      "ARP",
+      "IP"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-003",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "Trường Window trong header của gói TCP liên quan đến:",
+    "options": [
+      "Kích thước bộ nhớ khả dụng",
+      "Hệ điều hành",
+      "Kích thước màn hình",
+      "Tất cả đều sai"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-004",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "Gói tin TCP yêu cầu kết nối sẽ có giá trị của các cờ:",
+    "options": [
+      "RST=1, SYN=1",
+      "ACK=1, SYN=1",
+      "ACK=0, SYN=1",
+      "FIN=1, SYN=0"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-005",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "TCP và UDP hoạt động ở tầng nào trong mô hình OSI:",
+    "options": [
+      "Session (Tầng 5)",
+      "Transport (Tầng 4)",
+      "Network (Tầng 3)",
+      "Data Link (Tầng 2)"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-006",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "Khẳng định nào sau đây là đúng khi nói về kỹ thuật sử dụng băng thông hiệu quả:",
+    "options": [
+      "Điều khiển luồng cửa sổ tĩnh",
+      "Điều khiển luồng tốc độ đảm bảo",
+      "Điều khiển luồng cửa sổ động",
+      "Điều khiển luồng tốc độ động"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-007",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "Giao thức TCP hoạt động cùng tầng với những giao thức nào:",
+    "options": [
+      "ARP, RARP",
+      "UDP",
+      "TELNET, FTP",
+      "IP, ARP"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-008",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "Các giao thức TCP và UDP hoạt động ở tầng nào:",
+    "options": [
+      "Application",
+      "Network",
+      "Transport",
+      "Presentation"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-009",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "Giao thức UDP được sử dụng cho những ứng dụng:",
+    "options": [
+      "Có yêu cầu liên kết",
+      "Đòi hỏi độ tin cậy cao",
+      "Yêu cầu độ trễ nhỏ",
+      "Không đòi hỏi độ tin cậy cao"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-010",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "Tầng giao vận Host to Host hoạt động bởi giao thức:",
+    "options": [
+      "TCP",
+      "IP",
+      "ICMP",
+      "ARP"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-011",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "Trong gói dữ liệu UDP (UDP segment), vùng dữ liệu thực sự bắt đầu từ byte thứ:",
+    "options": [
+      "4",
+      "5",
+      "8",
+      "9"
+    ],
+    "correctIndex": 3,
+    "explanation": "Header UDP dài 8 byte nên dữ liệu bắt đầu từ byte thứ 9."
+  },
+  {
+    "id": "ptit-ch3-012",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "Đẳng thức nào sau đây mô tả chính xác nhất giao thức UDP:",
+    "options": [
+      "UDP = IP",
+      "UDP = TCP - (tính tin cậy)",
+      "UDP = ICMP + (phân kênh theo địa chỉ cổng)",
+      "UDP = TCP – IP"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-013",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "Để phát hiện lỗi trong gói tin, người ta sử dụng kỹ thuật:",
+    "options": [
+      "Số thứ tự (sequence number)",
+      "Số thứ tự ghi nhận (acknowledgement number)",
+      "Bộ định thời (timer)",
+      "Checksum"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-014",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "Khi thực thể TCP gửi một gói SYNACK segment với trường Acknowledgement Number = 100, điều này có nghĩa là:",
+    "options": [
+      "Gói dữ liệu nó gửi đi bắt đầu bằng byte thứ 100 trong dòng dữ liệu",
+      "Byte dữ liệu đầu tiên trong dòng dữ liệu sẽ gửi đi có số thứ tự là 100",
+      "Nó sẽ gửi từ byte thứ 100",
+      "Nó hy vọng nhận được dữ liệu bắt đầu bằng byte có số thứ tự 100"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-015",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "Giao thức giao vận chạy phía trên IP mà không cần thiết lập kết nối trước khi truyền là:",
+    "options": [
+      "UDP",
+      "TCP",
+      "HTTP",
+      "FTP"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-016",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "Giao thức TCP có thể xử lý:",
+    "options": [
+      "Gói tin bị mất",
+      "Các gói tin bị trùng lặp",
+      "Các gói tin không theo thứ tự",
+      "Tất cả các phương án trên"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-017",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "Checksum trong gói dữ liệu UDP có độ dài:",
+    "options": [
+      "4 bit",
+      "8 bit",
+      "16 bit",
+      "32 bit"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-018",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "Vị trí dữ liệu thực sự trong gói dữ liệu TCP bắt đầu từ byte:",
+    "options": [
+      "40",
+      "32",
+      "5",
+      "Không xác định"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-019",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "Giả sử thực thể TCP A cần gửi 1500 byte cho thực thể giao vận B. Gói thứ nhất chứa 1000 byte dữ liệu, trường Sequence Number của gói này là 100. Trường Sequence Number của gói thứ hai sẽ là:",
+    "options": [
+      "1101",
+      "1100",
+      "500",
+      "501"
+    ],
+    "correctIndex": 1,
+    "explanation": "Số thứ tự gói sau = 100 + 1000 = 1100."
+  },
+  {
+    "id": "ptit-ch3-020",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "Với giao thức TCP, bên nhận sẽ thông báo lại cho bên gửi về số lượng tối đa dữ liệu mà nó có thể nhận được. Giá trị này được xác định tại trường:",
+    "options": [
+      "Sequence Number",
+      "Acknowledgement Number",
+      "Rcvr Number",
+      "Header length"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-021",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "Sau khi thực thể TCP gửi đi gói SYN segment với trường Sequence Number = 100, nó nhận được gói ACKSYN với truờng Sequence Number = 200. Trường Acknowledgment Number của gói ACKSYN này sẽ là:",
+    "options": [
+      "100",
+      "101",
+      "200",
+      "201"
+    ],
+    "correctIndex": 1,
+    "explanation": "ACK number = số thứ tự nhận được + 1 = 100 + 1 = 101."
+  },
+  {
+    "id": "ptit-ch3-022",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "Giả sử ứng dụng tạo ra một thông điệp 60 byte. Thông điệp này được đặt trong TCP segment rồi sau đó là IP datagram. Giả sử cả gói TCP lẫn gói IP không có trường dữ liệu đặc biệt (Optional = 0). Trong mỗi IP datagram sẽ chứa bao nhiêu phần trăm dữ liệu thật sự:",
+    "options": [
+      "20%",
+      "40%",
+      "60%",
+      "80%"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dữ liệu 60 byte + TCP header 20 byte + IP header 20 byte = 100 byte nên phần dữ liệu là 60%."
+  },
+  {
+    "id": "ptit-ch3-023",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "Trong gói dữ liệu UDP (UDP segment), địa chỉ dùng để xác định tiến trình nhận nằm ở:",
+    "options": [
+      "Byte 1 và 2",
+      "Byte 3 và 4",
+      "Byte 5 và 6",
+      "Không xác định"
+    ],
+    "correctIndex": 1,
+    "explanation": "Header UDP: byte 1-2 là cổng nguồn, byte 3-4 là cổng đích (xác định tiến trình nhận), byte 5-6 là độ dài, byte 7-8 là checksum."
+  },
+  {
+    "id": "ptit-ch3-024",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "Các protocol TCP và UDP hoạt động ở tầng nào trong các tầng sau đây:",
+    "options": [
+      "Transport",
+      "Network",
+      "Application",
+      "Presentation"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-025",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "Giao thức TCP làm việc ở tầng nào của mô hình OSI:",
+    "options": [
+      "Tầng ứng dụng",
+      "Tầng giao vận",
+      "Tầng mạng",
+      "Tầng liên kết dữ liệu"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-026",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "Giao thức nào dưới đây không đảm bảo dữ liệu gửi đi có tới máy nhận hoàn chỉnh hay không:",
+    "options": [
+      "TCP",
+      "ASP",
+      "UDP",
+      "ARP"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-027",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "Các giao thức của tầng giao vận (Transport):",
+    "options": [
+      "Kiểm soát việc truyền tin giữa hai tiến trình trên mạng máy tính",
+      "Kiểm soát nội dung thông điệp trao đổi giữa hai tiến trình và hành vi của mỗi bên khi nhận được thông điệp",
+      "Kiểm soát việc truyền tin giữa hai máy tính trên mạng máy tính",
+      "Kiểm soát việc truyền dữ liệu giữa hai máy tính trên cùng một môi trường truyền"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-028",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "Giả sử trường Length của một gói dữ liệu UDP có giá trị 150. Dữ liệu thực sự sẽ có:",
+    "options": [
+      "67 byte",
+      "142 byte",
+      "150 byte",
+      "158 byte"
+    ],
+    "correctIndex": 1,
+    "explanation": "Trường Length của UDP gồm cả header 8 byte nên dữ liệu = 150 - 8 = 142 byte."
+  },
+  {
+    "id": "ptit-ch3-029",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "Quan sát một người đang truy cập một trang web, thấy anh ta gõ đường dẫn như sau: http://www.tomang.net:3000. Hãy cho biết Server web mà trang web trên sử dụng TCP port như thế nào:",
+    "options": [
+      "Sử dụng port mặc định",
+      "Không sử dụng port mặc định",
+      "Sử dụng port chuẩn",
+      "Sử dụng port dành riêng cho Web server"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cổng mặc định của HTTP là 80; địa chỉ có :3000 nghĩa là máy chủ web dùng cổng không mặc định."
+  },
+  {
+    "id": "ptit-ch3-030",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "UDP socket được xác định bởi:",
+    "options": [
+      "Địa chỉ IP nguồn, địa chỉ IP đích",
+      "Địa chỉ IP nguồn, số port nguồn",
+      "Địa chỉ IP đích, số port đích",
+      "Địa chỉ IP nguồn, địa chỉ IP đích, số port nguồn, số port đích"
+    ],
+    "correctIndex": 2,
+    "explanation": "Socket UDP chỉ được xác định bởi cặp (địa chỉ IP đích, số cổng đích)."
+  },
+  {
+    "id": "ptit-ch3-031",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "TCP socket được xác định bởi:",
+    "options": [
+      "Địa chỉ IP nguồn, địa chỉ IP đích",
+      "Địa chỉ IP nguồn, số port nguồn, địa chỉ IP đích",
+      "Địa chỉ IP nguồn, địa chỉ IP đích, số port đích",
+      "Địa chỉ IP nguồn, số port nguồn, địa chỉ IP đích, số port đích"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-032",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "Giao thức truyền tin cậy (rdt-reliable data transfer protocol) cần được sử dụng trên:",
+    "options": [
+      "Các kênh truyền có độ tin cậy cao",
+      "Các kênh truyền không tin cậy",
+      "Cả hai trường hợp trên đều đúng",
+      "Cả hai trường hợp trên đều sai"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-033",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "Độ phức tạp của giao thức truyền tin cậy (rdt-reliable data transfer protocol) phụ thuộc vào:",
+    "options": [
+      "Kiến trúc mạng",
+      "Các thiết bị mạng (router, switch, hub, …)",
+      "Các đặc tính của kênh truyền",
+      "Khoảng cách giữa các hosts"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-034",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "Lệnh Netstat dùng để:",
+    "options": [
+      "Biết trạng thái cấu hình TCP/IP của máy tính (cấu hình về các card mạng)",
+      "Phân tích gói tin nhằm giải quyết một vấn đề cụ thể của mạng",
+      "Xác định đường đi của các gói tin từ nguồn đến đích",
+      "Liệt kê tất cả các kết nối vào ra máy tính"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-035",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "Lệnh nào sẽ hiển thị kết quả dưới đây: Proto Local Address Foreign Address State TCP 0.0.0.0:7 nam-PC:0 LISTENING TCP 0.0.0.0:9 nam-PC:0 LISTENING TCP 0.0.0.0:13 nam-PC:0 LISTENING TCP 0.0.0.0:17 nam-PC:0 LISTENING",
+    "options": [
+      "Ping",
+      "Tracert",
+      "Netstat",
+      "Ipconfig"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-036",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "Trường Length trong phần tiêu đề của gói tin IP của một ứng dụng web có giá trị là 1000 byte. Vậy tổng chiều dài thực tối đa có thể có của thông điệp ứng dụng web là:",
+    "options": [
+      "1040 byte",
+      "960 byte",
+      "1080 byte",
+      "968 byte"
+    ],
+    "correctIndex": 1,
+    "explanation": "Gói IP 1000 byte trừ tiêu đề IP 20 byte và tiêu đề TCP 20 byte còn 960 byte dữ liệu ứng dụng."
+  },
+  {
+    "id": "ptit-ch3-037",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "Trường \"receive window\" trong phần tiêu đề (header) của TCP segment liên quan đến",
+    "options": [
+      "Lượng dữ liệu tối đa mà bên nhận có thể nhận được",
+      "Kích thước bộ đệm của bên gửi",
+      "Lượng dữ liệu tối đa mà bên gửi có thể gửi được",
+      "Kích thước bộ đệm của bên nhận"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-038",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "Gói tin TCP yêu cầu kết nối sẽ có giá trị của các cờ",
+    "options": [
+      "RST=1, SYN=1",
+      "FIN=1, SYN=0",
+      "ACK=1, SYN=1",
+      "ACK=0, SYN=1"
+    ],
+    "correctIndex": 3,
+    "explanation": "Gói yêu cầu kết nối (SYN) có SYN=1 và ACK=0."
+  },
+  {
+    "id": "ptit-ch3-039",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "Giả sử trường Length của một gói dữ liệu UDP có giá trị 1024. Phần dữ liệu thực sự sẽ có:",
+    "options": [
+      "1032 byte",
+      "1008 byte",
+      "1024 byte",
+      "1016 byte"
+    ],
+    "correctIndex": 3,
+    "explanation": "Length gồm cả header UDP 8 byte nên dữ liệu = 1024 - 8 = 1016 byte."
+  },
+  {
+    "id": "ptit-ch3-040",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "Quan sát một người đang truy nhập một trang web, thấy người này gõ đường dẫn như sau: http://www.minhminh.net:3333. Hãy cho biết TCP port mà máy chủ web sử dụng:",
+    "options": [
+      "Port dành riêng cho máy chủ web",
+      "Port mặc định",
+      "Port chuẩn",
+      "Port tùy ý"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cổng mặc định của HTTP là 80; cổng 3333 được chỉ rõ trong URL là cổng tùy ý, không phải cổng dành riêng/chuẩn của web."
+  },
+  {
+    "id": "ptit-ch3-041",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "Giả sử thực thể tầng giao vận TCP A cần gửi 1500 byte cho thực thể giao vận TCP B. Gói thứ nhất chứa 1000 byte dữ liệu, trường Sequence Number của gói này là 200. Trường Sequence Number của gói thứ hai sẽ là:",
+    "options": [
+      "1200",
+      "1201",
+      "1700",
+      "2500"
+    ],
+    "correctIndex": 0,
+    "explanation": "200 + 1000 = 1200."
+  },
+  {
+    "id": "ptit-ch3-042",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "Sau khi thực thể TCP gửi đi gói SYN segment với trường Sequence Number = 100, nó nhận được gói ACKSYN với trường Sequence Number = 200. Trường Acknowledgment Number của gói ACKSYN này sẽ là",
+    "options": [
+      "100",
+      "101",
+      "200",
+      "201"
+    ],
+    "correctIndex": 1,
+    "explanation": "ACK number bằng số thứ tự của SYN cộng 1: 100 + 1 = 101."
+  },
+  {
+    "id": "ptit-ch3-043",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "Khi phát hiện ra có hiện tượng mất mát do timeout, để tránh tắc nghẽn, TCP thực hiện",
+    "options": [
+      "Thiết lập lại giá trị kích thước cửa sổ bằng 1/4 kích thước cửa sổ hiện tại",
+      "Thiết lập lại giá trị kích thước cửa sổ bằng 1 MSS (kích thước đoạn lớn nhất)",
+      "Thiết lập lại giá trị kích thước cửa sổ bằng 1/2 kích thước cửa sổ hiện tại",
+      "Thiết lập lại giá trị kích thước cửa sổ bằng 1/2 MSS (kích thước đoạn lớn nhất)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Khi timeout, TCP đặt cwnd = 1 MSS và vào lại pha slow start."
+  },
+  {
+    "id": "ptit-ch3-044",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "Trường số thứ tự (sequence number) trong phần tiêu đề của TCP segment là:",
+    "options": [
+      "Số dòng byte của byte đầu tiên trong segment",
+      "Số thứ tự lần lượt của segment từ 1 đến N",
+      "Số thứ tự của byte tiếp theo được mong đợi từ phía bên kia",
+      "Số ACK tích lũy"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sequence number là số thứ tự (trong dòng byte) của byte đầu tiên trong segment; phương án C mô tả Acknowledgment number."
+  },
+  {
+    "id": "ptit-ch3-045",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "Trong phân kênh hướng không kết nối, các gói tin nào sẽ được định hướng tới cùng socket tại đích?",
+    "options": [
+      "Các gói tin có cùng số hiệu cổng đích và có cùng số hiệu cổng nguồn",
+      "Các gói tin có cùng số hiệu cổng đích và có địa chỉ IP nguồn khác nhau",
+      "Các gói tin có cùng số hiệu cổng đích và có cùng địa chỉ IP nguồn",
+      "Tất cả các gói tin có cùng số hiệu cổng đích"
+    ],
+    "correctIndex": 3,
+    "explanation": "Socket UDP chỉ được xác định bởi (IP đích, cổng đích)."
+  },
+  {
+    "id": "ptit-ch3-046",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "Khi thực thể TCP gửi đi một SYNACK segment với trường Acknowledgement Number = 110, điều này có nghĩa là:",
+    "options": [
+      "Byte dữ liệu đầu tiên trong dòng dữ liệu sẽ gửi đi có số thứ tự là 110",
+      "Gói dữ liệu nó gửi đi có kích thước là 110 bytes",
+      "Nó hy vọng nhận được dữ liệu có kích thước 110 bytes",
+      "Nó hy vọng nhận được dữ liệu bằng byte có số thứ tự 110"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-047",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "Điều khiển luồng nghĩa là:",
+    "options": [
+      "Bên gửi gửi dữ liệu theo nhu cầu của người dùng",
+      "Bên gửi điều khiển bên nhận để bên nhận có thể nhận liên tục dữ liệu",
+      "Bên gửi điều khiển bên nhận để bên gửi có thể gửi liên tục dữ liệu",
+      "Bên nhận điều khiển bên gửi sẽ không làm tràn bộ đệm của bên nhận do việc gửi quá nhanh và quá nhiều dữ liệu"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-048",
+    "chapterId": 3,
+    "setName": "Chương 3",
+    "prompt": "Trường Checksum trong UDP segment có độ dài:",
+    "options": [
+      "16 bit",
+      "32 bit",
+      "8 bit",
+      "4 bit"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-001",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Kết nối liên mạng các mạng LAN, WAN, MAN độc lập với nhau bằng các thiết bị có chức năng:",
+    "options": [
+      "Kiểm soát lỗi, kiểm soát luồng",
+      "Định tuyến",
+      "Điều khiển liên kết",
+      "Điều khiển lưu lượng và đồng bộ hoá"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-002",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Byte đầu tiên của một địa chỉ IP có dạng: 11100001. Vậy nó thuộc lớp nào:",
+    "options": [
+      "Lớp B",
+      "Lớp C",
+      "Lớp D",
+      "Lớp E"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-003",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Trong mạng máy tính dùng giao thức TCP/IP và đều dùng Subnet Mask là 255.255.255.0 thì cặp máy tính nào sau đây liên thông:",
+    "options": [
+      "192.168.1.3 và 192.168.100.1",
+      "192.168.15.1 và 192.168.15.254",
+      "192.168.100.15 và 192.186.100.16",
+      "172.25.11.1 và 172.26.11.2"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-004",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Cho địa chỉ 192.64.10.0/28. Hãy cho biết số lượng mạng con và số lượng máy trên mỗi mạng con:",
+    "options": [
+      "6 mạng con, mỗi mạng con có 30 máy",
+      "14 mạng con, mỗi mạng con có 14 máy",
+      "16 mạng con, mỗi mạng con có 16 máy",
+      "8 mạng con, mỗi mạng con có 32 máy"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lớp C /28: mượn 4 bit cho mạng con nên có 16 - 2 = 14 mạng con; còn 4 bit host nên 16 - 2 = 14 máy mỗi mạng con."
+  },
+  {
+    "id": "ptit-ch4-005",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Một mạng lớp B cần chia thành 3 mạng con sử dụng Subnet mask nào sau đây:",
+    "options": [
+      "255.255.224.0",
+      "255.0.0.255",
+      "255.255.192.0",
+      "255.255.255.224"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cần chia 3 mạng con (loại bỏ mạng con toàn 0 và toàn 1 theo quy ước cũ) nên mượn 3 bit: 255.255.224.0."
+  },
+  {
+    "id": "ptit-ch4-006",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Cho kết xuất lệnh route print trên máy X như sau: Network Destination | Netmask | Gateway | Interface | Metric 0.0.0.0 | 0.0.0.0 | 172.16.9.1 | 172.16.9.12 | 20 127.0.0.0 | 255.0.0.0 | 127.0.0.1 | 127.0.0.1 | 1 172.16.9.0 | 255.255.255.0 | 172.16.9.12 | 172.16.9.12 | 20 172.16.9.12 | 255.255.255.255 | 127.0.0.1 | 127.0.0.1 | 20 Máy X có địa chỉ IP:",
+    "options": [
+      "0.0.0.0",
+      "172.16.9.12",
+      "127.0.0.1",
+      "172.16.9.0"
+    ],
+    "correctIndex": 1,
+    "explanation": "Dòng 172.16.9.12/255.255.255.255 qua 127.0.0.1 là đường tới chính máy X, nên IP của máy X là 172.16.9.12."
+  },
+  {
+    "id": "ptit-ch4-007",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Các địa chỉ IP cùng mạng con với địa chỉ 131.107.2.56/28:",
+    "options": [
+      "Từ 131.107.2.48 đến 131.107.2.63",
+      "Từ 131.107.2.49 đến 131.107.2.63",
+      "Từ 131.107.2.48 đến 131.107.2.62",
+      "Từ 131.107.2.55 đến 131.107.2.126"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mặt nạ /28 có kích thước khối 16 (2^4): 56 thuộc khối 48–63 nên tất cả địa chỉ IP thuộc cùng mạng con 131.107.2.48/28 là từ 131.107.2.48 đến 131.107.2.63 (trong đó .48 là địa chỉ mạng, .49–.62 là địa chỉ host, .63 là broadcast)."
+  },
+  {
+    "id": "ptit-ch4-008",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Địa chỉ IP nào sau đây cùng địa chỉ mạng (Subnet) với địa chỉ IP 192.168.1.10/24:",
+    "options": [
+      "192.168.10.1/24",
+      "192.168.1.256/24",
+      "192.168.11.12/24",
+      "192.168.1.33/24"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-009",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Để biết một địa chỉ IP thuộc lớp địa chỉ nào, căn cứ vào:",
+    "options": [
+      "Giá trị của octet (byte) đầu",
+      "Giao thức ARP",
+      "Số dấu chấm trong địa chỉ",
+      "Địa chỉ của DHCP"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-010",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Một địa chỉ mạng lớp C được chia thành 5 mạng con (subnet). Mặt nạ mạng (subnet mask) cần dùng:",
+    "options": [
+      "255.255.255.224",
+      "255.255.255.252",
+      "255.255.255.240",
+      "255.255.255.248"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cần 5 mạng con nên mượn 3 bit (8 mạng con): mask 255.255.255.224."
+  },
+  {
+    "id": "ptit-ch4-011",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Trong địa chỉ IPv4, có 5 lớp tất cả: A, B, C, D, E. Lớp C là lớp có dãy địa chỉ:",
+    "options": [
+      "224.0.0.0 tới 239.255.255.255",
+      "192.0.0.0 tới 223.255.255.255",
+      "128.0.0.0 tới 191.255.255.255",
+      "240.0.0.0 tới 255.255.255.255"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-012",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Địa chỉ IP nào sau đây là hợp lệ:",
+    "options": [
+      "230.20.30.40",
+      "192.168.1.2",
+      "255.255.255.255",
+      "Tất cả các câu trên"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-013",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Cho địa chỉ IP: 192.168.5.39/28. Cho biết địa chỉ mạng của địa chỉ IP này:",
+    "options": [
+      "192.168.5.39",
+      "192.168.5.32",
+      "192.168.5.0",
+      "Tất cả đều sai"
+    ],
+    "correctIndex": 1,
+    "explanation": "/28 có bước nhảy 16: 39 thuộc khối 32-47 nên địa chỉ mạng là 192.168.5.32."
+  },
+  {
+    "id": "ptit-ch4-014",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "IPv4 có bao nhiêu địa chỉ IP:",
+    "options": [
+      "2^12",
+      "2^22",
+      "2^32",
+      "2^42"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-015",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "IPv4, lớp B có số NetIDs/HostIDs sử dụng tương ứng là:",
+    "options": [
+      "2^11 / 2^21 - 2",
+      "2^14 / 2^16 - 2",
+      "2^13 / 2^19 - 2",
+      "2^10 / 2^22 - 2"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-016",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Giao thức OSPF sử dụng thuật toán tìm đường đi nào:",
+    "options": [
+      "Flooding",
+      "Distance vector routing",
+      "Link state",
+      "Bellman-Ford"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-017",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Giao thức RIP sử dụng thuật toán tìm đường đi nào:",
+    "options": [
+      "Flooding",
+      "Distance vector routing",
+      "Link state",
+      "Bellman-Ford"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-018",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Thông điệp ICMP được đặt trong gói dữ liệu:",
+    "options": [
+      "UDP",
+      "TCP",
+      "IP",
+      "Không xác định"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-019",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Địa chỉ lớp nào cho phép mượn 15 bits để chia subnets:",
+    "options": [
+      "Lớp A",
+      "Lớp B",
+      "Lớp C",
+      "Không câu nào đúng"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-020",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Giao thức nào sau đây thuộc tầng mạng (Internet Layer) trong mô hình TCP/IP:",
+    "options": [
+      "FTP",
+      "IP",
+      "ARP",
+      "Cả B và C đều đúng"
+    ],
+    "correctIndex": 1,
+    "explanation": "IP là giao thức tầng mạng (Internet Layer). Theo slide thầy Điệp (Chương 5 mục 5.4.1), ARP được xếp vào chương Tầng liên kết và mạng LAN nên đáp án là B."
+  },
+  {
+    "id": "ptit-ch4-021",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Việt Nam được trung tâm thông tin Châu Á Thái bình dương APNIC phân địa chỉ IP thuộc lớp nào:",
+    "options": [
+      "Lớp A",
+      "Lớp B",
+      "Lớp C",
+      "Lớp D"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-022",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Địa chỉ IP 203.162.0.11 thuộc địa chỉ lớp nào:",
+    "options": [
+      "Lớp A",
+      "Lớp B",
+      "Lớp C",
+      "Lớp D"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-023",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Những thuật ngữ nào dùng để mô tả các đơn vị dữ liệu tại tầng mạng:",
+    "options": [
+      "Datagram",
+      "Khung (Frame)",
+      "Gói tin (Packed).",
+      "Cả A và C đều đúng"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-024",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Giao thức IP là giao thức:",
+    "options": [
+      "Hướng liên kết",
+      "Không liên kết",
+      "Đòi hỏi độ tin cậy cao trong quá trình trao đổi thông tin",
+      "Yêu cầu kiểm soát luồng và kiểm soát lỗi"
+    ],
+    "correctIndex": 1,
+    "explanation": "IP là giao thức không liên kết (connectionless), không đảm bảo tin cậy, không kiểm soát luồng/lỗi."
+  },
+  {
+    "id": "ptit-ch4-025",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Cấu trúc khuôn dạng của địa chỉ IP lớp A là:",
+    "options": [
+      "Bit 1: 0, bit 2- 8: NetID, 9-32: HostID",
+      "Bit 1: 0, bit 2- 16: NetID, 17-32: HostID",
+      "Bit 1-2: 10, bit 3- 8: NetID, 9 - 32: HostID",
+      "Bit 1-2: 10, bit 3- 16: NetID, 17 - 32: HostID"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-026",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Cấu trúc khuôn dạng của địa chỉ IP lớp B là:",
+    "options": [
+      "Bit 1: 0, bit 2-8: NetID, 9-32: HostID",
+      "Bit 1: 0, bit 2- 16: NetID, 17-32: HostID",
+      "Bit 1-2: 10, bit 3- 8: NetID, 9 - 32: HostID",
+      "Bit 1-2: 10, bit 3- 16: NetID, 17 - 32: HostID"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-027",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Địa chỉ mạng NetID: 192.168.0.32/27 có dãy địa chỉ máy HostIDs sử dụng tương ứng là:",
+    "options": [
+      "192.168.0.33 => 192.168.0.63",
+      "192.168.0.32 => 192.168.0.64",
+      "192.168.0.32 => 192.168.0.62",
+      "192.168.0.33 => 192.168.0.62"
+    ],
+    "correctIndex": 3,
+    "explanation": "Mạng 192.168.0.32/27 có dải host từ .33 đến .62 (.63 là broadcast)."
+  },
+  {
+    "id": "ptit-ch4-028",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Trong Header của IP Packet có chứa:",
+    "options": [
+      "Địa chỉ nguồn",
+      "Địa chỉ đích",
+      "Không chứa địa chỉ nào cả",
+      "Cả địa chỉ nguồn và địa chỉ đích"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-029",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Giao thức nào được router hay máy tính sử dụng để thông báo cho các máy tính khác về tình trạng lỗi:",
+    "options": [
+      "TCP",
+      "UDP",
+      "IP",
+      "ICMP"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-030",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Dịch vụ mạng nào sau đây phải dựa trên ICMP:",
+    "options": [
+      "DNS",
+      "Ping",
+      "SMTP",
+      "X Windows"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ping (echo request/reply) dựa trên ICMP; DNS, SMTP chạy trên UDP/TCP."
+  },
+  {
+    "id": "ptit-ch4-031",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Giải pháp nào sau đây có thể giải quyết tình trạng khan hiếm địa chỉ IP:",
+    "options": [
+      "IPv6",
+      "Network Address Translation",
+      "Subnet mask",
+      "Tất cả các phương án trên"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-032",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Giao thức RIP được triển khai tại:",
+    "options": [
+      "Máy tính đầu cuối",
+      "Router",
+      "Hub",
+      "Switch"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-033",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Giao thức nào trong số các giao thức sau thuộc tầng mạng:",
+    "options": [
+      "TCP",
+      "Telnet",
+      "FTP",
+      "IP"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-034",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Trong mạng máy tính dùng giao thức TCP/IP và Subnet Mask là 255.255.255.224 hãy xác định địa chỉ broadcast của mạng nếu biết rằng một máy tính trong mạng có địa chỉ là 192.168.1.1:",
+    "options": [
+      "192.168.1.31",
+      "192.168.1.255",
+      "192.168.1.15",
+      "192.168.1.96"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mask /27 (bước nhảy 32): máy 192.168.1.1 thuộc mạng .0-.31 nên broadcast là 192.168.1.31."
+  },
+  {
+    "id": "ptit-ch4-035",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Router hoạt động tại tầng nào trong mô hình OSI:",
+    "options": [
+      "Network Layer",
+      "Data Link Layer",
+      "Transport Layer",
+      "Application Layer"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-036",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Nếu 4 PCs kết nối với nhau thông qua HUB thì cần bao nhiêu địa chỉ IP cho 5 trang thiếi bị mạng này:",
+    "options": [
+      "1",
+      "3",
+      "4",
+      "2"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-037",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Các thiết bị mạng nào sau đây có khả năng duy trì và trao đổi thông tin với nhau về hiện trạng kết nối của toàn bộ mạng trong một xí nghiệp hoặc một khuôn viên:",
+    "options": [
+      "Bridge",
+      "Router",
+      "Repeater",
+      "Connector"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-038",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Router là một thiết bị dùng để:",
+    "options": [
+      "Định tuyến giữa các mạng",
+      "Lọc các gói tin dư thừa",
+      "Mở rộng một hệ thống mạng",
+      "Cả 3 đều đúng"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-039",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Thiết bị Router cho phép:",
+    "options": [
+      "Kéo dài 1 nhánh LAN thông qua việc khuyếch đại tín hiệu truyền đến nó",
+      "Kết nối nhiều máy tính lại với nhau",
+      "Liên kết nhiều mạng LAN lại với nhau, đồng thời ngăn không cho các packet thuộc loại broadcast đi qua nó và giúp việc định tuyến cho các packet",
+      "Định tuyến cho các packet, chia nhỏ các Collision Domain nhưng không chia nhỏ các Broadcast Domain"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-040",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Tầng Network chịu trách nhiệm:",
+    "options": [
+      "Dựa trên địa chỉ IP đích có trong packet mà quyết định chọn đường thích hợp cho packet",
+      "Quyết định đích đến của packet",
+      "Phát hiện packet bị mất và cho gửi lại packet mất",
+      "Chia nhỏ packet thành các frame"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-041",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Các thiết bị mạng nào sau đây có khả năng định tuyến cho một gói tin (chuyển gói tin sang một mạng kế khác nằm trên đường đến mạng đích) bằng cách dựa vào địa chỉ IP của máy đích có trong gói tin và thông tin hiện thời về tình trạng mạng được thể hiện trong bảng định tuyến có trong thiết bị:",
+    "options": [
+      "Bridge",
+      "Router",
+      "Switch",
+      "Cả A, B và C"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-042",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Địa chỉ nào thuộc về lớp A:",
+    "options": [
+      "10001100 11001100 11111111 01011010",
+      "11001111 11110000 10101010 01010101",
+      "01111010 10100101 11000011 11100011",
+      "11011010 10101010 01010101 11110011"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-043",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Nếu lấy một địa chỉ lớp B để chia subnet với netmask là 255.255.240.0 thì có bao nhiêu subnets có thể sử dụng được:",
+    "options": [
+      "2",
+      "6",
+      "30",
+      "16"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-044",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Địa chỉ nào sau đây thuộc lớp A:",
+    "options": [
+      "172.29.14.10",
+      "10.1.1.1",
+      "140.8.8.8",
+      "203.5.6.7"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-045",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Máy tính đóng vai trò Router có bao nhiêu địa chỉ IP:",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-046",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Chức năng chính của router là:",
+    "options": [
+      "Kết nối network với network",
+      "Chia nhỏ broadcast domain",
+      "A và B đều đúng",
+      "A và B đều sai"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-047",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Trong các địa chỉ sau, chọn địa chỉ không nằm cùng mạng với các địa chỉ còn lại:",
+    "options": [
+      "203.29.100.100/255.255.255.240",
+      "203.29.100.110/255.255.255.240",
+      "203.29.103.113/255.255.255.240",
+      "203.29.100.98/255.255.255.240"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mask /28: 203.29.103.113 khác octet thứ ba nên không cùng mạng với các địa chỉ còn lại."
+  },
+  {
+    "id": "ptit-ch4-048",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Địa chỉ nào sau đây là địa chỉ broadcast của mạng lớp B:",
+    "options": [
+      "149.6.255.0",
+      "149.6.255.255",
+      "149.6.7.255",
+      "Tất cả đều đúng"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mạng lớp B dùng 16 bit đầu cho phần mạng (mặt nạ mặc định 255.255.0.0), nên địa chỉ broadcast của mạng 149.6.0.0 là 149.6.255.255 (toàn bộ phần host bằng 1). 149.6.7.255 và 149.6.255.0 vẫn còn bit 0 trong phần host nên không phải broadcast của mạng lớp B."
+  },
+  {
+    "id": "ptit-ch4-049",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Thuật toán chạy trên gateway router là:",
+    "options": [
+      "Inter-routing",
+      "Intra-routing",
+      "Cả hai đều sai",
+      "Cả hai đều đúng"
+    ],
+    "correctIndex": 3,
+    "explanation": "Theo slide Chương 4 (4-94, 4-95), bảng chuyển tiếp của gateway router được cấu hình bởi cả hai giải thuật định tuyến nội vùng (intra-AS) và liên vùng (inter-AS)."
+  },
+  {
+    "id": "ptit-ch4-050",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Chức năng chính của Router:",
+    "options": [
+      "Đẩy các gói tin từ kết nối vào đến kết nối ra",
+      "Thực hiện các giao thức/giải thuật định tuyến",
+      "Cả hai chức năng A và B",
+      "Không thực hiện chức năng nào ở trên"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-051",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Kết nối mạng có giá trị MTU là 1500 bytes. Kích thước gói dữ liệu lớn nhất có thể truyền qua kết nối này là:",
+    "options": [
+      "1400 bytes",
+      "1480 bytes",
+      "1500 bytes",
+      "1600 bytes"
+    ],
+    "correctIndex": 2,
+    "explanation": "MTU là kích thước lớn nhất của gói (datagram) có thể truyền qua liên kết: 1500 byte (phần dữ liệu tối đa là 1480 byte do tiêu đề IP 20 byte)."
+  },
+  {
+    "id": "ptit-ch4-052",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Có địa chỉ 200.23.16.0/23, giá trị 23 là:",
+    "options": [
+      "Số bit trong phần subnet của địa chỉ",
+      "Số bit trong phần hostID của địa chỉ",
+      "Số bit xác định lớp A, B, C, D, E",
+      "Không là giá trị nào trong các trường hợp trên"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-053",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "IPv6 có không gian địa chỉ là:",
+    "options": [
+      "32 bit",
+      "64 bit",
+      "128 bit",
+      "256 bit"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-054",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Gói tin IPv6 có bao nhiêu byte trong phần tiêu đề:",
+    "options": [
+      "20 byte",
+      "30 byte",
+      "40 byte",
+      "50 byte"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-055",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Đâu là biểu diễn của một địa chỉ IPv6:",
+    "options": [
+      "1080:0000:0000:0000:0008:0800:200C:417A",
+      "1080:0000:0000:0008:0800:200C:417A",
+      "1080:0000:0000:0000:0000:0008:0800:200C:417A",
+      "1080::0008:0800:200C::417A"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-056",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Đâu là biểu diễn dạng rút gọn của địa chỉ IPv6: 2001:0F68:0000:0000:0000:0000:1986:69AF",
+    "options": [
+      "2001:F68:0:0:0:0:1986:69AF",
+      "2001:F68::1986:69AF",
+      "Cả hai biểu diễn trên đều đúng",
+      "Cả hai biểu diễn trên đều sai"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-057",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Tiến trình cho phép host tự động lấy địa chỉ IP cho nó từ server khi kết nối vào mạng:",
+    "options": [
+      "Host broadcasts thông điệp \"DHCP discover\" --> DHCP server đáp ứng với \"DHCP offer\" --> host gửi thông điệp \"DHCP request\" --> DHCP server gửi \"DHCP ack\"",
+      "Host gửi thông điệp \"DHCP request\" --> DHCP server gửi \"DHCP ack\" --> host broadcasts thông điệp \"DHCP discover\" --> DHCP server đáp ứng với \"DHCP offer\"",
+      "Host broadcasts thông điệp \"DHCP discover\"--> DHCP server gửi \"DHCP ack\" --> host gửi thông điệp \"DHCP request\" --> DHCP server đáp ứng với \"DHCP offer\"",
+      "Host gửi thông điệp \"DHCP request\" --> DHCP server đáp ứng với \"DHCP offer\" --> host broadcasts thông điệp \"DHCP discover\" --> DHCP server gửi \"DHCP ack\""
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-058",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Trang thiết bị mạng nào dùng để nối các mạng và kiểm soát được broadcast:",
+    "options": [
+      "Ethernet switch",
+      "Bridge",
+      "Router",
+      "Hub"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-059",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Giả sử có một Hệ thống 2 LAN segment được nối với nhau qua một router là máy tính. Máy tính đóng vai trò Router có bao nhiêu card mạng:",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-060",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Sử dụng lệnh IPconfig khi muốn:",
+    "options": [
+      "Xác định đường đi của các gói tin từ nguồn đến đích",
+      "Biết trạng thái cấu hình TCP/IP của máy tính (cấu hình về các card mạng)",
+      "Phân tích gói tin nhằm giải quyết một vấn đề cụ thể của mạng",
+      "Kiểm tra lỗi mạng"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-061",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Lệnh Tracert dùng để:",
+    "options": [
+      "Xác định đường đi của các gói tin từ nguồn đến đích (qua các nút mạng nào)",
+      "Biết trạng thái cấu hình TCP/IP của máy tính (cấu hình về các card mạng)",
+      "Phân tích gói tin nhằm giải quyết một vấn đề cụ thể của mạng",
+      "Kiểm tra lỗi mạng"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-062",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Lệnh nào sẽ hiển thị kết quả dưới đây: Reply from 74.125.128.102: byte=32 time=50ms TTL=45 Reply from 74.125.128.102: byte=32 time=51ms TTL=45 Reply from 74.125.128.102: byte=32 time=56ms TTL=45 Reply from 74.125.128.102: byte=32 time=52ms TTL=45 Packets: Sent = 4, Received = 4, Lost = 0 <0% lost>",
+    "options": [
+      "Ping",
+      "Tracert",
+      "Telnet",
+      "Ipconfig"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-063",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Lệnh nào sẽ hiển thị kết quả dưới đây: 1 <1 ms <1 ms <1 ms routerA [172.16.9.1] 2 1 ms 1 ms 1 ms routerB [203.162.39.97] 3 30 ms 9 ms 47 ms serverX [203.162.204.21]",
+    "options": [
+      "Ping",
+      "Ping –a",
+      "Tracert",
+      "Netstat"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-064",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Lệnh nào sau đây cho biết địa chỉ IP của máy tính:",
+    "options": [
+      "IP",
+      "IPCONFIG",
+      "TCP_IP",
+      "FTP"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-065",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Lệnh PING dùng để:",
+    "options": [
+      "Kiểm tra các máy tính có đĩa cứng hay không",
+      "Kiểm tra các máy tính trong mạng có liên thông không",
+      "Kiểm tra các máy tính có hoạt động tốt hay không",
+      "Kiểm tra các máy tính có truy cập vào Internet không"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-066",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Lệnh nào dưới đây được dùng để xác định đường truyền (trong hệ điều hành Windows):",
+    "options": [
+      "Nslookup",
+      "ipconfig",
+      "Route",
+      "Tracert"
+    ],
+    "correctIndex": 3,
+    "explanation": "Tracert (Windows) hiển thị đường đi (các router) từ nguồn đến đích."
+  },
+  {
+    "id": "ptit-ch4-067",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Tiện ích TCP/IP nào dùng để kiểm tra sự kết nối mạng:",
+    "options": [
+      "Route",
+      "ARP",
+      "Ping",
+      "Netstat"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-068",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Chương trình Traceroute sử dụng các giao thức nào:",
+    "options": [
+      "UDP",
+      "UDP và ICMP",
+      "TCP và ICMP",
+      "IGMP"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-069",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Tầng mạng chịu trách nhiệm:",
+    "options": [
+      "Chia nhỏ gói tin thành các khung (frame)",
+      "Quyết định đích đến của gói tin",
+      "Phát hiện gói tin bị mất và cho gửi lại gói tin mất",
+      "Dựa trên địa chỉ IP đích có trong gói tin để quyết định chọn đường thích hợp cho gói tin"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-070",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Mục đích của giao thức ICMP",
+    "options": [
+      "Phản hồi các yêu cầu của người dùng mạng",
+      "Định tuyến cho các gói tin tại tầng mạng",
+      "Trao đổi các thông điệp thông thường (như trong các ứng dụng)",
+      "Báo cáo lỗi trong quá trình truyền thông tin tại tầng mạng"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-071",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Quá trình cho phép host tự động xin cấp phát địa chỉ IP từ DHCP server khi kết nối vào mạng theo trình tự các bước như sau:",
+    "options": [
+      "(1) Host gửi thông điệp \"DHCP request\" → (2) DHCP server gửi \"DHCP ack\" → (3) Host broadcasts thông điệp \"DHCP discover\" → (4) DHCP server đáp ứng với \"DHCP offer\"",
+      "(1) Host gửi thông điệp \"DHCP request\" → (2) DHCP đáp ứng với \"DHCP offer\" → (3) Host broadcasts thông điệp \"DHCP discover\" → (4) DHCP server gửi \"DHCP ack\"",
+      "(1) Host broadcasts thông điệp \"DHCP discover\" → (2) DHCP server gửi \"DHCP ack\" → (3) Host gửi thông điệp \"DHCP request\" → (4) DHCP server đáp ứng với \"DHCP offer\"",
+      "(1) Host broadcasts thông điệp \"DHCP discover\" → (2) DHCP server đáp ứng với \"DHCP offer\" → (3) Host gửi thông điệp \"DHCP request\" → (4) DHCP server gửi \"DHCP ack\""
+    ],
+    "correctIndex": 3,
+    "explanation": "Thứ tự: DHCP discover → DHCP offer → DHCP request → DHCP ack."
+  },
+  {
+    "id": "ptit-ch4-072",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "MTU (maximum transfer unit) là:",
+    "options": [
+      "Kích thước dữ liệu lớn nhất mà bên nhận có thể nhận được",
+      "Kích thước khung (frame) lớn nhất có thể được truyền từ nguồn đến đích",
+      "Kích thước dữ liệu lớn nhất mà bên gửi có thể gửi đi",
+      "Kích thước khung (frame) lớn nhất có thể được truyền trên một liên kết"
+    ],
+    "correctIndex": 3,
+    "explanation": "Theo giáo trình/slide, MTU là kích thước khung (frame) lớn nhất có thể truyền trên một liên kết."
+  },
+  {
+    "id": "ptit-ch4-073",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Địa chỉ IP nào sau đây cùng địa chỉ mạng con (subnet) với địa chỉ IP 192.168.1.10/24",
+    "options": [
+      "192.168.1.30/24",
+      "192.168.1.256/24",
+      "192/168.10.5/24",
+      "192.168.15.12/24"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-074",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Các trường nào trong phần tiêu đề IPv4 có liên quan đến việc phân mảnh/tập hợp lại gói tin:",
+    "options": [
+      "Định danh (identifier), cờ (flags), vị trí tương đối của đoạn (fragment offset)",
+      "Định danh (identifier), độ dài gói tin (length), vị trí tương đối của đoạn (fragment offset)",
+      "Địa chỉ đích (destination IP address), cờ (flags), vị trí tương đối của đoạn (fragment offset)",
+      "Địa chỉ nguồn (source IP address), cờ (flags), vị trí tương đối của đoạn (fragment offset)"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-075",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "DHCP server định dạng thông điệp DHCP ACK để gửi các thông tin về cho client yêu cầu bao gồm:",
+    "options": [
+      "Địa chỉ IP của client và tên của máy chủ DNS",
+      "Địa chỉ IP của client, địa chỉ IP của bộ định tuyến đầu tiên mà client tiếp xúc, và tên và địa chỉ của máy chủ DNS",
+      "Địa chỉ IP của bộ định tuyến đầu tiên mà client tiếp xúc và tên và địa chỉ của máy chủ DNS",
+      "Địa chỉ IP của client, địa chỉ IP của bộ định tuyến đầu tiên mà client tiếp xúc"
+    ],
+    "correctIndex": 1,
+    "explanation": "DHCP trả về địa chỉ IP của client, địa chỉ router đầu tiên (default gateway), tên và địa chỉ máy chủ DNS (và mặt nạ mạng)."
+  },
+  {
+    "id": "ptit-ch4-076",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Trong giải thuật định tuyến trạng thái đường (Link state)",
+    "options": [
+      "Mỗi nút chỉ biết thông tin về các nút lân cận với số",
+      "Tất cả các nút đều biết được cấu trúc mạng nhưng không biết về chi phí của các liên kết trên mạng",
+      "Tất cả các nút đều biết được cấu trúc mạng và chi phí của các liên kết trên mạng",
+      "Mỗi nút chỉ biết thông tin về các nút trên đường đi hướng với đích"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-077",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Trong IPv4, lớp B có số NetIDs/HostIDs sử dụng tương ứng là:",
+    "options": [
+      "2^10 / 2^22 - 2",
+      "2^14 / 2^16 - 2",
+      "2^13 / 2^19 - 2",
+      "2^11 / 2^21 - 2"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-078",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Cấu trúc định dạng của địa chỉ IPv4 lớp A là",
+    "options": [
+      "Bit 1:0, bit 2-16: NetID, 17-32: HostID",
+      "Bit 1:0, bit 2-8: NetID, 9-32: Host ID",
+      "Bit 1-2: 10, bit 3-8: NetID, 9-32: HostID",
+      "Bit 1-2: 10, bit 3-16: NetID, 17-32: HostID"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-079",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Kết nối mạng có giá trị MTU (Maximum Transfer Unit) là 2024 byte. Kích thước gói dữ liệu lớn nhất có thể truyền qua kết nối này là:",
+    "options": [
+      "2000 byte",
+      "2008 byte",
+      "2024 byte",
+      "2032 byte"
+    ],
+    "correctIndex": 2,
+    "explanation": "MTU (Maximum Transfer Unit) là kích thước khung/gói lớn nhất có thể truyền trên liên kết nên giá trị là 2024 byte."
+  },
+  {
+    "id": "ptit-ch4-080",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Trường Hop limit trong phần tiêu đề gói tin IPv6 có ý nghĩa là:",
+    "options": [
+      "Số bước (hop) tối đa còn lại, được tăng dần tại mỗi bộ định tuyến",
+      "Số bước (hop) tối thiểu còn lại, được tăng dần tại mỗi bộ định tuyến",
+      "Số bước (hop) tối đa còn lại, được giảm dần tại mỗi bộ định tuyến",
+      "Số bước (hop) tối thiểu còn lại, được giảm dần tại mỗi bộ định tuyến"
+    ],
+    "correctIndex": 2,
+    "explanation": "Hop limit giảm 1 tại mỗi router; về 0 thì gói bị hủy."
+  },
+  {
+    "id": "ptit-ch4-081",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "IPv6 có không gian địa chỉ bao gồm:",
+    "options": [
+      "64 bit",
+      "32 bit",
+      "256 bit",
+      "128 bit"
+    ],
+    "correctIndex": 3,
+    "explanation": "Địa chỉ IPv6 dài 128 bit (256 bit không đúng)."
+  },
+  {
+    "id": "ptit-ch4-082",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Giao thức OSPF sử dụng thuật toán tìm đường đi nào?",
+    "options": [
+      "Bellman-Ford",
+      "Link state",
+      "Distance vector",
+      "Flooding"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-083",
+    "chapterId": 4,
+    "setName": "Chương 4",
+    "prompt": "Bảng chuyển tiếp tại bộ định tuyến xác định:",
+    "options": [
+      "Giá trị liên kết ra trong phần tiêu đề của gói tin",
+      "Đích đến của gói tin",
+      "Đầu ra phù hợp của gói tin tại bộ định tuyến",
+      "Đường đi từ đầu cuối này đến đầu cuối kia trên mạng"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bảng chuyển tiếp (forwarding table) cho biết cổng/liên kết ra phù hợp tại router; đường đi đầu cuối-đầu cuối do thuật toán định tuyến (routing) xác định."
+  },
+  {
+    "id": "ptit-ch5-001",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Chiều dài tối đa của một đoạn trong kiến trúc 100Base-TX:",
+    "options": [
+      "3 km",
+      "100 mét",
+      "550 mét",
+      "25 mét"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-002",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Giao thức mạng nào dưới đây được sử dụng trong mạng cục bộ LAN:",
+    "options": [
+      "TCP/IP",
+      "NetBIOS",
+      "IPX",
+      "Tất cả các câu trên"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-003",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Khẳng định nào sau đây là đúng khi nói về giao thức sử dụng trên cáp sợi quang:",
+    "options": [
+      "Frame Relay",
+      "FDDI",
+      "SONET",
+      "Cả B và C đều đúng"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cả FDDI và SONET đều chạy trên cáp sợi quang; Frame Relay không đặc trưng cho cáp quang."
+  },
+  {
+    "id": "ptit-ch5-004",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Frame là dữ liệu ở tầng:",
+    "options": [
+      "Physical",
+      "Network",
+      "Data Link",
+      "Transport"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-005",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Kiểm soát lỗi và kiểm soát luồng dữ liệu được thực hiện bởi:",
+    "options": [
+      "Tầng mạng",
+      "Tầng liên kết dữ liệu",
+      "Tầng vật lý",
+      "Tầng phiên"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-006",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Giao thức nào dùng để chuyển đổi từ địa chỉ IP sang địa chỉ vật lý MAC:",
+    "options": [
+      "ARP",
+      "RARP",
+      "ICMP",
+      "TCP"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-007",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "CSMA/CD là phương pháp truy nhập ngẫu nhiên sử dụng cho mạng có cấu trúc hình:",
+    "options": [
+      "Sao (STAR)",
+      "BUS",
+      "Vòng (RING)",
+      "Lai ghép BUS-STAR"
+    ],
+    "correctIndex": 1,
+    "explanation": "CSMA/CD dùng cho mạng Ethernet cấu trúc bus (hoặc star-bus); Token Ring dùng thẻ bài chứ không dùng CSMA/CD."
+  },
+  {
+    "id": "ptit-ch5-008",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "CSMA/CD là viết tắt của:",
+    "options": [
+      "Collision Sense Multiple Access/ Collision Detection",
+      "Carrier Sense Multiple Access/ Collision Deterence",
+      "Carrier Sense Multiple Access/ Collision Detection",
+      "Collision Sense Multiple Access/ Carrier Detection"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-009",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Ba byte đầu tiên của địa chỉ MAC cho biết thông tin gì:",
+    "options": [
+      "Tên nhà sản xuất card mạng (NIC)",
+      "Vùng địa lý của card mạng",
+      "Số hiệu phiên bản của card mạng",
+      "Tất cả các câu trên đều sai"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-010",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Địa chỉ nào dưới đây là địa chỉ tầng 2 (địa chỉ MAC):",
+    "options": [
+      "192.201.63.251",
+      "0000.1234.FEG",
+      "19-22-01-63-25",
+      "00-00-12-34-FE-AA"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-011",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "CSMA/CD là kiểu truy cập nào trong các kiểu sau đây:",
+    "options": [
+      "Phân chia kênh truyền (channel partitioning)",
+      "Truy cập ngẫu nhiên (random access)",
+      "Lần lượt (taking turn)",
+      "Tất cả đều sai"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-012",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Phương pháp truy nhập nào dưới đây lắng nghe lưu thông mạng trên đường truyền trước khi truyền dữ liệu:",
+    "options": [
+      "CSMA/CD",
+      "CSMA/CA",
+      "Token RING",
+      "Token BUS"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-013",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Chuẩn nào dưới đây đặc tả về chuẩn kiến trúc mạng cục bộ cho Ethernet, bao gồm các chuẩn tầng vật lý và tầng con MAC:",
+    "options": [
+      "IEEE802.2",
+      "IEEE802.3",
+      "Token Bus",
+      "Token Ring"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-014",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Địa chỉ vật lý (MAC Address) nào sau đây là không đúng:",
+    "options": [
+      "00-2A-43-16-23-A8",
+      "00-2A-43-3E-33-A0",
+      "00-4G-43-26-36-0D",
+      "00-C0-9F-C3-27-F6"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-015",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Thiết bị Hub cho phép:",
+    "options": [
+      "Kéo dài 1 nhánh LAN thông qua việc khuyếch đại tín hiệu truyền đến nó",
+      "Ngăn không cho các packet thuộc loại Broadcast đi qua nó",
+      "Giúp định tuyến cho các packet",
+      "Kết nối nhiều máy tính lại với nhau để tạo thành một nhánh LAN (segment)"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-016",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Máy tính A và Z có địa chỉ trên 2 SUBNET khác nhau. Điều gì xảy ra khi máy tính A gửi broadcasts (ARP request) đi tìm địa chỉ MAC của máy tính Z:",
+    "options": [
+      "Không có trả lời (no response)",
+      "Router sẽ trả lời với địa chỉ MAC của Z",
+      "Router sẽ trả lời với địa chỉ MAC của mình",
+      "Router sẽ gửi tiếp yêu cầu (ARP request) tới subnet của Z và lúc đó Z có thể trả lời A"
+    ],
+    "correctIndex": 2,
+    "explanation": "Giữ đáp án C theo ngân hàng câu hỏi (trường hợp router bật Proxy ARP sẽ trả lời bằng địa chỉ MAC của mình). Lưu ý: theo lý thuyết cơ bản trong slide (không bật Proxy ARP), router không chuyển tiếp broadcast nên không có trả lời (A)."
+  },
+  {
+    "id": "ptit-ch5-017",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Điều gì xảy ra khi máy tính A gửi broadcasts (ARP request) đi tìm địa chỉ MAC của máy tính B trên cùng một mạng:",
+    "options": [
+      "Máy chủ DNS sẽ trả lời A với địa chỉ MAC của B",
+      "Tất cả các máy tính trong mạng đều nhận được yêu cầu (ARP request) và tất cả sẽ trả lời A với địa chỉ MAC của B",
+      "Tất cả các máy tính trong mạng đều nhận được yêu cầu (ARP request) nhưng chỉ có B mới trả lời A với địa chỉ MAC của mình",
+      "Các Router gần nhất nhận được yêu cầu (ARP request) sẽ trả lời A với địa chỉ MAC của B hoặc sẽ gửi tiếp yêu cầu này tới các router khác (forwards the request to another router)"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-018",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Trong mô hình OSI, việc xác định địa chỉ vật lý từ địa chỉ logic là trách nhiệm của:",
+    "options": [
+      "Tầng ứng dụng",
+      "Tầng liên kết dữ liệu",
+      "Tầng mạng",
+      "Tầng giao vận"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-019",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Dịch vụ nào sau đây mà tầng liên kết dữ liệu phải cung cấp:",
+    "options": [
+      "Đặt gói tin tầng mạng vào các Frame",
+      "Mã hoá các bit thành các tín hiệu vật lý",
+      "Tạo đường truyền tin cậy",
+      "Câu A và B đều đúng"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dịch vụ của tầng liên kết là đóng gói gói tin tầng mạng vào frame; mã hóa bit thành tín hiệu là việc của tầng vật lý."
+  },
+  {
+    "id": "ptit-ch5-020",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Giả sử người ta sẽ bổ sung 1 bit kiểm tra vào cuối của dòng dữ liệu gửi đi sao cho tổng số bit 1 trong chuỗi mới là một số lẻ. Bên nhận nhận được chuỗi 1000101010001 thì:",
+    "options": [
+      "Chuỗi nhận được bị lỗi",
+      "Chuỗi nhận được đúng hoàn toàn",
+      "Có thể phát hiện và sửa được lỗi trong chuỗi bit này",
+      "Không xác định lỗi trong chuỗi nhận được"
+    ],
+    "correctIndex": 3,
+    "explanation": "Chuỗi 1000101010001 có 5 bit 1 (số lẻ), khớp với quy ước parity lẻ. Tuy nhiên kiểm tra chẵn lẻ 1 bit không phát hiện được lỗi chẵn bit (2, 4, ... bit bị đảo) nên không thể kết luận chuỗi đúng hoàn toàn, chỉ kết luận không xác định được lỗi."
+  },
+  {
+    "id": "ptit-ch5-021",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Switch là thiết bị hoạt động ở tầng:",
+    "options": [
+      "Vật lý",
+      "Liên kết dữ liệu",
+      "Mạng",
+      "Vận chuyển"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-022",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Công nghệ Ethernet sử dụng phương pháp truy nhập đường truyền nào sau đây:",
+    "options": [
+      "CSMA",
+      "ALOHA",
+      "CSMA/CD",
+      "TDMA"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-023",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Phát biểu nào sau đây là đúng nhất cho Switch:",
+    "options": [
+      "Sử dụng địa chỉ vật lý và hoạt động tại tầng Physical của mô hình OSI",
+      "Sử dụng địa chỉ vật lý và hoạt động tại tầng Network của mô hình OSI",
+      "Sử dụng địa chỉ vật lý và hoạt động tại tầng DataLink của mô hình OSI",
+      "Sử dụng địa chỉ IP và hoạt động tại tầng Network của mô hình OSI"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-024",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Điều gì sẽ xảy ra với dữ liệu khi có xung đột (collision) trong quá trình truyền dữ liệu:",
+    "options": [
+      "Hub/Switch sẽ gửi lại dữ liệu",
+      "Dữ liệu sẽ bị phá hỏng",
+      "Dữ liệu sẽ được khôi phục lại tại máy nhận",
+      "Cả A và C đúng"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-025",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Công nghệ LAN nào sử dụng kỹ thuật CSMA/CD:",
+    "options": [
+      "Token Ring",
+      "Ethernet",
+      "FDDI",
+      "Tất cả các câu trên"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-026",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Trang thiết bị mạng nào sau đây làm giảm bớt sự xung đột (collisions):",
+    "options": [
+      "Hub",
+      "NIC",
+      "Switch",
+      "Transceiver"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-027",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Để hạn chế sự đụng độ (collision) của các gói tin trên mạng, người ta chia mạng thành các mạng nhỏ hơn và nối kết chúng lại bằng các thiết bị:",
+    "options": [
+      "Repeater",
+      "Hub",
+      "Switch",
+      "Card mạng (NIC)"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-028",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Chuỗi số \"00-08-ac-41-5d-9f\" có thể là:",
+    "options": [
+      "Địa chỉ IP",
+      "Địa chỉ port",
+      "Địa chỉ MAC",
+      "Tất cả đều sai"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-029",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Địa chỉ nào được Switch sử dụng khi quyết định gửi data sang cổng (port) nào:",
+    "options": [
+      "Source MAC address",
+      "Destination MAC address",
+      "Network address",
+      "Subnetwork address"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-030",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Chọn định nghĩa đúng về địa chỉ MAC:",
+    "options": [
+      "Được ghi sẵn trên card mạng (NIC)",
+      "Do người quản trị mạng khai báo",
+      "Câu A và B đúng",
+      "Tất cả đều đúng"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-031",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Công nghệ nào sau đây có độ đài của khung dữ liệu cố định:",
+    "options": [
+      "X25",
+      "Frame Relay",
+      "ISDN",
+      "ATM"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-032",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Độ dài của khung dữ liệu của ATM là:",
+    "options": [
+      "53 byte",
+      "128 byte",
+      "512 byte",
+      "1500 byte"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-033",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "ATM có tốc độ trao đổi thông tin từ:",
+    "options": [
+      "2 Mbps đến 8 Mbps",
+      "155 Mbps đến 1 Gbps",
+      "100 Mbps đến 155 Mbps",
+      "155 Mbps đến 622 Mbps"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-034",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Chuẩn IEEE 802 chia tầng Liên kết dữ liệu của mô hình OSI thành 2 tầng con:",
+    "options": [
+      "LLC và MAC",
+      "TCP và UDP",
+      "TCP và IP",
+      "ARP và RARP"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-035",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Fast Ethernet còn được gọi là:",
+    "options": [
+      "10BaseT",
+      "100BaseFX",
+      "10BaseFX",
+      "100BaseT"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-036",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Tốc độ truyền dữ liệu của topology 1000Base-FX là:",
+    "options": [
+      "10 Mbps",
+      "100 Mbps",
+      "1000 Mbps",
+      "10 Gbps"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-037",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Kỹ thuật mạng LAN Fast Ethernet có tốc độ truyền dữ liệu cơ bản là:",
+    "options": [
+      "10 Mbps",
+      "100 Mbps",
+      "1.000 Mbps",
+      "10.000 Mbps"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-038",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Chuẩn WLAN 802.11b/g có tốc độ truyền dữ liệu tương ứng là:",
+    "options": [
+      "11/100 Mbps",
+      "11/54 Mbps",
+      "11/108 Mbps",
+      "2/54 Mbps"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-039",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Tần số hoạt động của chuẩn WLAN 802.11g là:",
+    "options": [
+      "5 Ghz",
+      "2,3 Ghz",
+      "2,4 Ghz",
+      "2,5 Ghz"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-040",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Giao thức nào trong các giao thức sau dùng trong mô hình mạng LAN:",
+    "options": [
+      "TCP/IP",
+      "IPX/SPX",
+      "NetBEUI",
+      "Tất cả"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-041",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Thiết bị Bridge cho phép:",
+    "options": [
+      "Giúp định tuyến cho các packet",
+      "Kết nối 2 mạng LAN lại với nhau đồng thời đóng vai trò như một bộ lọc (filter): chỉ cho phép các packet, mà địa chỉ đích nằm ngoài nhánh LAN mà packet xuất phát, đi qua.",
+      "Tăng cường tín hiệu điện để mở rộng đoạn mạng",
+      "Cả A, B, C đều đúng"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-042",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Sợi cáp xoắn nối giữa card mạng với hub thì:",
+    "options": [
+      "Bấm thứ tự 2 đầu cáp giống nhau",
+      "Đổi vị trí các sợi 1, 2 với sợi 3, 6",
+      "Một đầu bấm theo chuẩn TIA/EIA T-568A, đầu kia theo chuẩn TIA/EIA T568-B",
+      "Tất cả đều sai"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-043",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Địa chỉ nào dưới đây là địa chỉ MAC?",
+    "options": [
+      "192.201.63.251",
+      "0000.1234.FEG",
+      "00-00-12-34-FE-AA",
+      "19-22-01-63-25"
+    ],
+    "correctIndex": 2,
+    "explanation": "Địa chỉ MAC có 6 byte hex (A-F, 0-9); phương án B chứa ký tự G, phương án D chỉ có 5 byte."
+  },
+  {
+    "id": "ptit-ch5-044",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Đơn vị dữ liệu ở tầng Liên kết dữ liệu là:",
+    "options": [
+      "Segment",
+      "Message",
+      "Frame",
+      "Datagram"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-045",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Việc cập nhật thông tin bảng chuyển tiếp trong các bộ chuyển mạch (switch):",
+    "options": [
+      "Được thực hiện bởi người quản trị mạng",
+      "Tự động hoàn toàn do bộ chuyển mạch có khả năng tự học",
+      "Được thực hiện bởi người dùng từ các hệ thống đầu cuối (host)",
+      "Một phần tự động bởi bộ chuyển mạch và một phần được thực hiện bởi người quản trị mạng"
+    ],
+    "correctIndex": 1,
+    "explanation": "Switch tự học địa chỉ MAC nguồn của các frame đi qua (self-learning), không cần cấu hình thủ công."
+  },
+  {
+    "id": "ptit-ch5-046",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Trong cấu trúc khung (frame) của Ethernet, trường địa chỉ nguồn và địa chỉ đích là:",
+    "options": [
+      "Các địa chỉ MAC",
+      "Các địa chỉ IPv4",
+      "Các địa chỉ IPv6",
+      "Một địa chỉ là IPv4, một địa chỉ là IPv6"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-047",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Bộ chuyển mạch (switch) hoạt động tại tầng nào trong mô hình TCP/IP?",
+    "options": [
+      "Tầng giao vận (Transport Layer)",
+      "Tầng liên kết dữ liệu (Data Link Layer)",
+      "Tầng mạng (Network Layer)",
+      "Tầng ứng dụng (Application Layer)"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-048",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Điều gì xảy ra khi máy tính A gửi quảng bá (broadcast) thông điệp ARP request đi tìm địa chỉ MAC của máy tính B trên cùng một mạng?",
+    "options": [
+      "Tất cả các máy tính trong mạng đều nhận được yêu cầu (ARP request) nhưng chỉ có B mới trả lời A với địa chỉ MAC của mình",
+      "Các router gần nhất nhận được yêu cầu (ARP request) sẽ trả lời A với địa chỉ MAC của B hoặc sẽ gửi tiếp yêu cầu này tới các router khác",
+      "Tất cả các máy tính trong mạng đều nhận được yêu cầu (ARP request) và tất cả sẽ trả lời với địa chỉ MAC của B",
+      "Máy chủ DNS sẽ trả lời A với địa chỉ MAC của B"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-049",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Đâu là các trường dữ liệu trong mỗi bảng ARP?",
+    "options": [
+      "(địa chỉ IP nguồn, địa chỉ IP đích)",
+      "(địa chỉ IP nguồn, địa chỉ MAC, TTL)",
+      "(địa chỉ IP, địa chỉ MAC, TTL)",
+      "(địa chỉ IP, địa chỉ MAC)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mỗi dòng của bảng ARP có dạng <địa chỉ IP; địa chỉ MAC; TTL>."
+  },
+  {
+    "id": "ptit-ch5-050",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Các phương pháp truy nhập đường truyền phân chia kênh cố định:",
+    "options": [
+      "TDMA, FDMA, ALOHA, CSMA",
+      "ALOHA, CSMA, CSMA/CD",
+      "TDMA, FDMA",
+      "CSMA, CSMA/CD, CSMA/CA"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-051",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "Giao thức nào dùng để chuyển đổi từ địa chỉ IP sang địa chỉ vật lý MAC?",
+    "options": [
+      "IP",
+      "TCP",
+      "ICMP",
+      "ARP"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-052",
+    "chapterId": 5,
+    "setName": "Chương 5",
+    "prompt": "CSMA/CD là kiểu truy nhập đường truyền nào trong các kiểu sau đây?",
+    "options": [
+      "Mời tuần tự (polling)",
+      "Truy nhập ngẫu nhiên (random access)",
+      "Chuyển thẻ bài (token passing)",
+      "Phân chia kênh truyền (channel partitioning)"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch6-001",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "prompt": "Đơn vị cơ bản đo tốc độ truyền dữ liệu là:",
+    "options": [
+      "Bit",
+      "Byte",
+      "Bps (bit per second)",
+      "Hz"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bps (bit per second) là đơn vị cơ bản đo tốc độ truyền dữ liệu."
+  },
+  {
+    "id": "ptit-ch6-002",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "prompt": "Đặc điểm quan trọng của kiến trúc mạng client/server (khách/chủ):",
+    "options": [
+      "Client/server là kiến trúc phân cấp, client đóng vai trò yêu cầu và server đáp ứng lại các yêu cầu đó.",
+      "Server là host luôn hoạt động, thường có địa chỉ IP cố định, có nhóm các server để chia sẻ công việc. Client không cần kết nối liên tục, địa chỉ IP có thể thay đổi, truyền thông với server và thường không truyền thông trực tiếp với các client khác.",
+      "Câu A và B đều đúng",
+      "Câu A và B đều sai"
+    ],
+    "correctIndex": 2,
+    "explanation": "Cả hai mô tả về vai trò yêu cầu/đáp ứng và đặc tính của server/client đều đúng."
+  },
+  {
+    "id": "ptit-ch6-003",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "prompt": "Mạng LAN cấu trúc hình sao (star) khi có sự cố:",
+    "options": [
+      "Sẽ ngừng hoạt động toàn bộ hệ thống",
+      "Không ảnh hưởng tới hoạt động toàn bộ hệ thống",
+      "Chỉ ảnh hướng đến trạm có sự cố",
+      "Chỉ ảnh hướng đến một phần của hệ thống"
+    ],
+    "correctIndex": 2,
+    "explanation": "Trong mạng hình sao (star), mỗi trạm nối riêng với nút trung tâm nên sự cố ở một trạm/nhánh chỉ ảnh hưởng đến trạm đó."
+  },
+  {
+    "id": "ptit-ch6-004",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "prompt": "Thứ tự các tầng từ cao đến thấp trong mô hình TCP/IP:",
+    "options": [
+      "Application, Internet, Transport, Network Access",
+      "Application, Network Access, Transport, Internet",
+      "Application, Transport, Internet, Network Access",
+      "Transport, Internet, Application, Network Access"
+    ],
+    "correctIndex": 2,
+    "explanation": "Thứ tự 4 tầng từ cao đến thấp trong mô hình TCP/IP là Application, Transport, Internet, Network Access."
+  },
+  {
+    "id": "ptit-ch6-005",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "prompt": "Chức năng của tầng mạng là:",
+    "options": [
+      "Thực hiện chuyển mạch",
+      "Kiểm soát lỗi và luồng dữ liệu",
+      "Đóng gói dữ liệu",
+      "Thực hiện chọn đường và chuyển tiếp gói tin"
+    ],
+    "correctIndex": 3,
+    "explanation": "Hai chức năng chính của tầng mạng là định tuyến (chọn đường) và chuyển tiếp gói tin."
+  },
+  {
+    "id": "ptit-ch6-006",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "prompt": "FTP là từ viết tắt của:",
+    "options": [
+      "File Transfer Protocol",
+      "Folder Transfer Protocol",
+      "Protocol Transfer Program",
+      "Protocol Transfer Folder"
+    ],
+    "correctIndex": 0,
+    "explanation": "FTP là viết tắt của File Transfer Protocol (Giao thức truyền tệp)."
+  },
+  {
+    "id": "ptit-ch6-007",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "prompt": "Giao thức POP3 sử dụng cổng dịch vụ số:",
+    "options": [
+      "53",
+      "23",
+      "25",
+      "110"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cổng mặc định: POP3 = 110, SMTP = 25, Telnet = 23, DNS = 53."
+  },
+  {
+    "id": "ptit-ch6-008",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "prompt": "Đơn vị dữ liệu của tầng Ứng dụng (Application layer) là:",
+    "options": [
+      "Message (Thông điệp)",
+      "Segment (Đoạn dữ liệu)",
+      "Datagram (Gói dữ liệu)",
+      "Frame (Khung dữ liệu)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Đơn vị dữ liệu (PDU) tầng Ứng dụng là Message; Giao vận là Segment; Mạng là Datagram; Liên kết là Frame."
+  },
+  {
+    "id": "ptit-ch6-009",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "prompt": "Giao thức được sử dụng để hai hệ thống thực hiện việc truyền tệp là:",
+    "options": [
+      "HTTP",
+      "FTP",
+      "SMTP",
+      "SNMP"
+    ],
+    "correctIndex": 1,
+    "explanation": "FTP (File Transfer Protocol) là giao thức truyền tệp giữa hai hệ thống."
+  },
+  {
+    "id": "ptit-ch6-010",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "prompt": "Giả sử 3 trường dữ liệu đầu tiên trong một bản ghi DNS là (cnn.com, r1.infor.cnn.com, CNAME)",
+    "options": [
+      "cnn.com là bí danh của tên đầy đủ r1.infor.cnn.com",
+      "r1.infor.cnn.com là bí danh của của cnn.com",
+      "Cả cnn.com và r1.infor.cnn.com đều là tên đầy đủ",
+      "Cả cnn.com và r1.infor.cnn.com đều là các bí danh"
+    ],
+    "correctIndex": 0,
+    "explanation": "Trong bản ghi CNAME (Name, Value, Type), Name (cnn.com) là bí danh của tên chính tắc Value (r1.infor.cnn.com)."
+  },
+  {
+    "id": "ptit-ch6-011",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "prompt": "Giao thức nào cung cấp chức năng truyền gói tin có độ tin cậy cao?",
+    "options": [
+      "UDP và TCP",
+      "TCP",
+      "UDP",
+      "TCP và IP"
+    ],
+    "correctIndex": 1,
+    "explanation": "TCP cung cấp dịch vụ truyền dữ liệu tin cậy, hướng kết nối."
+  },
+  {
+    "id": "ptit-ch6-012",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "prompt": "Trường “receive window” trong phần tiêu đề (header) của TCP segment liên quan đến:",
+    "options": [
+      "Kích thước bộ đệm của bên gửi",
+      "Kích thước bộ đệm của bên nhận",
+      "Lượng dữ liệu tối đa mà bên gửi có thể gửi được",
+      "Lượng dữ liệu tối đa mà bên nhận có thể nhận được"
+    ],
+    "correctIndex": 3,
+    "explanation": "Trường Receive Window (rwnd) cho biết lượng dữ liệu (số byte) trống tối đa mà bên nhận có thể tiếp nhận để điều khiển luồng."
+  },
+  {
+    "id": "ptit-ch6-013",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "prompt": "Giao thức UDP được sử dụng cho những ứng dụng:",
+    "options": [
+      "Có yêu cầu liên kết",
+      "Đòi hỏi độ tin cậy cao",
+      "Yêu cầu độ trễ nhỏ",
+      "Không đòi hỏi độ tin cậy cao"
+    ],
+    "correctIndex": 3,
+    "explanation": "UDP không thiết lập kết nối và không bảo đảm tin cậy, dùng cho các ứng dụng không đòi hỏi độ tin cậy cao."
+  },
+  {
+    "id": "ptit-ch6-014",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "prompt": "Để phát hiện lỗi trong gói tin, người ta sử dụng kỹ thuật:",
+    "options": [
+      "Số thứ tự gói tin (sequence number)",
+      "Số báo nhận (acknowledgement number)",
+      "Bộ định thời (timer)",
+      "Checksum"
+    ],
+    "correctIndex": 3,
+    "explanation": "Checksum được dùng để phát hiện lỗi bit trong gói tin."
+  },
+  {
+    "id": "ptit-ch6-015",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "prompt": "TCP port mặc định được sử dụng cho FTP server có giá trị là bao nhiêu:",
+    "options": [
+      "20 và 21",
+      "80 và 8080",
+      "110 và 80",
+      "8080 và 1080"
+    ],
+    "correctIndex": 0,
+    "explanation": "FTP dùng TCP cổng 21 cho kết nối điều khiển và cổng 20 cho kết nối dữ liệu."
+  },
+  {
+    "id": "ptit-ch6-016",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "prompt": "Byte đầu tiên của một địa chỉ IPv4 là 11100001, vậy địa chỉ này thuộc lớp nào:",
+    "options": [
+      "Lớp B",
+      "Lớp C",
+      "Lớp D",
+      "Lớp E"
+    ],
+    "correctIndex": 2,
+    "explanation": "Octet đầu `11100001` có 4 bit đầu là `1110` (giá trị 225, nằm trong 224–239) thuộc lớp D."
+  },
+  {
+    "id": "ptit-ch6-017",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "prompt": "Địa chỉ IP nào sau đây cùng địa chỉ mạng con (subnet) với địa chỉ IP 192.168.1.10/24:",
+    "options": [
+      "192.168.10.1/24",
+      "192.168.1.256/24",
+      "192.168.11.12/24",
+      "192.168.1.33/24"
+    ],
+    "correctIndex": 3,
+    "explanation": "Với prefix `/24`, địa chỉ mạng là `192.168.1.0`; `192.168.1.33/24` thuộc cùng mạng con (`192.168.1.256` không hợp lệ vì octet vượt quá 255)."
+  },
+  {
+    "id": "ptit-ch6-018",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "prompt": "Để biết một địa chỉ IPv4 thuộc lớp địa chỉ nào, căn cứ vào:",
+    "options": [
+      "Giá trị của octet (byte) đầu",
+      "Giao thức ARP",
+      "Số dấu chấm trong địa chỉ",
+      "Địa chỉ của DHCP"
+    ],
+    "correctIndex": 0,
+    "explanation": "Lớp địa chỉ IPv4 được xác định dựa vào các bit đầu (giá trị) của octet thứ nhất."
+  },
+  {
+    "id": "ptit-ch6-019",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "tag": "Đề thi mẫu - CLO1",
+    "prompt": "IPv4 có bao nhiêu địa chỉ IP?",
+    "options": [
+      "2^12",
+      "2^22",
+      "2^32",
+      "2^42"
+    ],
+    "correctIndex": 2,
+    "explanation": "Địa chỉ IPv4 dài 32 bit nên có tối đa 2^32 địa chỉ IP."
+  },
+  {
+    "id": "ptit-ch6-020",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "prompt": "Giao thức OSPF sử dụng thuật toán tìm đường đi nào?",
+    "options": [
+      "Flooding",
+      "Distance vector",
+      "Link state",
+      "Bellman-Ford"
+    ],
+    "correctIndex": 2,
+    "explanation": "OSPF là giao thức định tuyến sử dụng thuật toán trạng thái liên kết (Link state / Dijkstra)."
+  },
+  {
+    "id": "ptit-ch6-021",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "prompt": "Khung (Frame) là đơn vị dữ liệu ở:",
+    "options": [
+      "Tầng vật lý",
+      "Tầng mạng",
+      "Tầng liên kết dữ liệu",
+      "Tầng giao vận"
+    ],
+    "correctIndex": 2,
+    "explanation": "Khung (Frame) là đơn vị dữ liệu ở tầng Liên kết dữ liệu (Data Link)."
+  },
+  {
+    "id": "ptit-ch6-022",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "prompt": "Giao thức nào dùng để chuyển đổi từ địa chỉ IP sang địa chỉ vật lý MAC?",
+    "options": [
+      "ARP",
+      "IP",
+      "ICMP",
+      "TCP"
+    ],
+    "correctIndex": 0,
+    "explanation": "ARP (Address Resolution Protocol) phân giải địa chỉ IP sang địa chỉ vật lý MAC."
+  },
+  {
+    "id": "ptit-ch6-023",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "prompt": "CSMA/CD là phương pháp truy nhập đường truyền ngẫu nhiên sử dụng cho mạng có cấu trúc dạng:",
+    "options": [
+      "Sao (STAR)",
+      "BUS",
+      "Vòng (RING)",
+      "Lai ghép BUS-STAR"
+    ],
+    "correctIndex": 1,
+    "explanation": "CSMA/CD được sử dụng cho mạng chia sẻ đường truyền chung dạng BUS (Ethernet truyền thống)."
+  },
+  {
+    "id": "ptit-ch6-024",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "prompt": "Địa chỉ nào dưới đây là địa chỉ MAC?",
+    "options": [
+      "192.201.63.251",
+      "0000.1234.FEG",
+      "19-22-01-63-25",
+      "00-00-12-34-FE-AA"
+    ],
+    "correctIndex": 3,
+    "explanation": "Địa chỉ MAC gồm 48 bit biểu diễn bằng 6 cặp chữ số thập lục phân (0–9, A–F), ví dụ `00-00-12-34-FE-AA` (`FEG` sai vì có ký tự `G`, `19-22-01-63-25` thiếu 1 byte)."
+  },
+  {
+    "id": "ptit-ch6-025",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "prompt": "CSMA/CD là kiểu truy nhập đường truyền nào trong các kiểu sau đây?",
+    "options": [
+      "Phân chia kênh truyền (channel partitioning)",
+      "Truy nhập ngẫu nhiên (random access)",
+      "Mời tuần tự (polling)",
+      "Chuyển thẻ bài (token passing)"
+    ],
+    "correctIndex": 1,
+    "explanation": "CSMA/CD thuộc nhóm giao thức đa truy nhập ngẫu nhiên (Random Access)."
+  },
+  {
+    "id": "ptit-ch6-026",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "prompt": "Nhược điểm của mạng có cấu trúc dạng hình sao (star) là:",
+    "options": [
+      "Khó cài đặt và bảo trì",
+      "Khó khắc phục khi lỗi cáp xảy ra và làm ảnh hưởng tới các nút mạng khác",
+      "Cần nhiều cáp để kết nối tới nút mạng trung tâm",
+      "Không có khả năng thay đổi khi đã lắp đặt"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mạng hình sao đòi hỏi nhiều cáp nối từ từng nút về nút trung tâm."
+  },
+  {
+    "id": "ptit-ch6-027",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "prompt": "Khẳng định nào sau đây là đúng khi nói về mạng có cấu trúc điểm- điểm?",
+    "options": [
+      "Mạng quảng bá",
+      "Nối từng cặp node lại với nhau theo một hình học xác định",
+      "Mạng lưu và chuyển tiếp (store-and-forward)",
+      "Các nút mạng trung gian: tiếp nhận, lưu trữ tạm thời và chuyển tiếp thông tin"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mạng điểm-điểm hoạt động theo cơ chế lưu và chuyển tiếp (store-and-forward)."
+  },
+  {
+    "id": "ptit-ch6-028",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "prompt": "Với kiểu kết nối mạng theo dạng hình sao (star), khi một trạm trong mạng ngừng hoạt động thì các trạm còn lại:",
+    "options": [
+      "Vẫn hoạt động bình thường",
+      "Tất cả đều ngưng hoạt động",
+      "Hoạt động không ổn định",
+      "Có trạm hoạt động, có trạm không hoạt động"
+    ],
+    "correctIndex": 0,
+    "explanation": "Trong topo hình sao, khi một trạm ngừng hoạt động thì các trạm còn lại vẫn hoạt động bình thường."
+  },
+  {
+    "id": "ptit-ch6-029",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "prompt": "Giải thông (bandwidth) là:",
+    "options": [
+      "Tốc độ truyền dữ liệu trên đường truyền",
+      "Độ đo phạm vi tần số mà đường truyền có thể đáp ứng được",
+      "Độ đo sự yếu đi của tín hiệu trên đường truyền",
+      "Độ đo sự ảnh hưởng của tiếng ồn điện từ bên ngoài đến tín hiệu đường truyền"
+    ],
+    "correctIndex": 1,
+    "explanation": "Dải thông (bandwidth) là độ đo phạm vi tần số mà đường truyền có thể đáp ứng."
+  },
+  {
+    "id": "ptit-ch6-030",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "prompt": "Theo mô hình OSI, định dạng ảnh JPG nằm ở tầng:",
+    "options": [
+      "Ứng dụng",
+      "Phiên",
+      "Trình diễn",
+      "Mạng"
+    ],
+    "correctIndex": 2,
+    "explanation": "Định dạng, mã hóa, nén dữ liệu (như ảnh JPG) thuộc tầng Trình diễn (Presentation) trong mô hình OSI."
+  },
+  {
+    "id": "ptit-ch6-031",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "tag": "Đề thi mẫu - CLO2",
+    "prompt": "Giả sử cần truyền một gói tin có độ dài L=7,5 Mb trên 2 liên kết liền nhau, thông qua một bộ định tuyến, có tốc độ R=1,5 Mbps. Trễ truyền từ đầu cuối này đến đầu cuối kia là:",
+    "options": [
+      "7,5s",
+      "1,5s",
+      "5s",
+      "10s"
+    ],
+    "correctIndex": 3,
+    "explanation": "Truyền lưu và chuyển tiếp qua 2 liên kết (1 bộ định tuyến ở giữa) có tổng trễ truyền là 2 × (L / R) = 2 × (7,5 / 1,5) = 10 s."
+  },
+  {
+    "id": "ptit-ch6-032",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "tag": "Đề thi mẫu - CLO2",
+    "prompt": "Lệnh nào sẽ hiển thị kết quả dưới đây:\nReply from 74.125.128.102: byte=32 time=50ms TTL=45\nReply from 74.125.128.102: byte=32 time=51ms TTL=45\nReply from 74.125.128.102: byte=32 time=56ms TTL=45\nReply from 74.125.128.102: byte=32 time=52ms TTL=45\nPackets: Sent = 4, Received = 4, Lost = 0 \nApproximate round trip times in milli-seconds:\nMinimum = 50ms, Maximum = 56ms, Average = 52ms",
+    "options": [
+      "Ping",
+      "Tracert",
+      "Telnet",
+      "Ipconfig"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kết quả hiển thị các dòng `Reply from ... byte=32 time=... TTL=...` và thống kê RTT là đầu ra của lệnh `ping`."
+  },
+  {
+    "id": "ptit-ch6-033",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "prompt": "Sử dụng lệnh IPconfig khi muốn:",
+    "options": [
+      "Xác định đường đi của các gói tin từ nguồn đến đích",
+      "Biết trạng thái cấu hình TCP/IP của máy tính (cấu hình về các card mạng)",
+      "Phân tích gói tin nhằm giải quyết một vấn đề cụ thể của mạng",
+      "Kiểm tra lỗi mạng"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lệnh `ipconfig` hiển thị trạng thái cấu hình TCP/IP của các card mạng trên máy tính."
+  },
+  {
+    "id": "ptit-ch6-034",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "tag": "Đề thi mẫu - CLO2",
+    "prompt": "Trong những thông điệp HTTP trả lời dưới đây, thông điệp nào đúng?",
+    "options": [
+      "200 \"OK\"",
+      "201 \"Moved Permanently\"",
+      "404 \"Not Modified\"",
+      "20 \"Not Implemented\""
+    ],
+    "correctIndex": 0,
+    "explanation": "Mã trạng thái HTTP chuẩn: `200 OK`, `301 Moved Permanently`, `304 Not Modified`, `404 Not Found`, `501 Not Implemented`."
+  },
+  {
+    "id": "ptit-ch6-035",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "tag": "Đề thi mẫu - CLO2",
+    "prompt": "Các ứng dụng dùng giao thức TCP tại tầng giao vận:",
+    "options": [
+      "Web, truyền file, email",
+      "Web, DNS, điện thoại Internet",
+      "Hội thảo từ xa, điện thoại Internet, streaming media",
+      "Telnet, DNS, Email"
+    ],
+    "correctIndex": 0,
+    "explanation": "Web (HTTP), truyền tệp (FTP) và email (SMTP/POP3/IMAP) sử dụng TCP tại tầng giao vận."
+  },
+  {
+    "id": "ptit-ch6-036",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "tag": "Đề thi mẫu - CLO2",
+    "prompt": "Đâu là một URL?",
+    "options": [
+      "www.someschool.edu",
+      "192.168.1.1",
+      "…/someDept/pic.gif",
+      "www.someschool.edu/someDept/pic.gif"
+    ],
+    "correctIndex": 3,
+    "explanation": "URL đầy đủ gồm tên máy chủ (host) và đường dẫn đến đối tượng: `www.someschool.edu/someDept/pic.gif`."
+  },
+  {
+    "id": "ptit-ch6-037",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "tag": "Đề thi mẫu - CLO2",
+    "prompt": "Web là ứng dụng hoạt động theo mô hình client/server, trong đó client là trình duyệt web, có nhiệm vụ:",
+    "options": [
+      "Gửi yêu cầu và nhận đáp ứng HTTP",
+      "Gửi yêu cầu HTTP, nhận đáp ứng HTTP và hiển thị các đối tượng web",
+      "Hiển thị các đối tượng web",
+      "Gửi các đối tượng đáp ứng HTTP cho yêu cầu"
+    ],
+    "correctIndex": 1,
+    "explanation": "Trình duyệt web (client) gửi yêu cầu HTTP, nhận thông điệp đáp ứng HTTP và hiển thị các đối tượng web."
+  },
+  {
+    "id": "ptit-ch6-038",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "tag": "Đề thi mẫu - CLO2",
+    "prompt": "Trong ứng dụng truyền tệp FTP, sau khi phía server nhận được lệnh truyền tệp, nó sẽ mở cổng nào để thực hiện kết nối dữ liệu?",
+    "options": [
+      "20",
+      "21",
+      "80",
+      "8080"
+    ],
+    "correctIndex": 0,
+    "explanation": "Trong FTP, cổng 21 dùng cho kết nối điều khiển và cổng 20 dùng cho kết nối truyền dữ liệu."
+  },
+  {
+    "id": "ptit-ch6-039",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "tag": "Đề thi mẫu - CLO2",
+    "prompt": "Các loại phương thức của HTTP 1.1:",
+    "options": [
+      "GET, POST, HEAD, URL, DELETE",
+      "GET, POST, HEAD, PUT, DELETE",
+      "GET, REQUEST, HEAD, PUT, DELETE",
+      "GET, POST, REPLY, PUT, DELETE"
+    ],
+    "correctIndex": 1,
+    "explanation": "HTTP/1.1 hỗ trợ các phương thức GET, POST, HEAD, PUT, DELETE."
+  },
+  {
+    "id": "ptit-ch6-040",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "tag": "Đề thi mẫu - CLO2",
+    "prompt": "Các giao thức trích xuất thư từ server:",
+    "options": [
+      "HTTP, POP, IMAP",
+      "HTTP, SMTP, POP",
+      "POP, IMAP, SMTP",
+      "HTTP, POP, IMAP, SMTP"
+    ],
+    "correctIndex": 0,
+    "explanation": "Các giao thức trích xuất (lấy) thư từ mail server là HTTP (Webmail), POP (POP3) và IMAP; SMTP dùng để gửi thư."
+  },
+  {
+    "id": "ptit-ch6-041",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "tag": "Đề thi mẫu - CLO2",
+    "prompt": "Gói tin TCP yêu cầu kết nối sẽ có giá trị của các cờ:",
+    "options": [
+      "RST=1, SYN=1",
+      "ACK=1, SYN=1",
+      "ACK=0, SYN=1",
+      "FIN=1, SYN=0"
+    ],
+    "correctIndex": 2,
+    "explanation": "Gói tin TCP yêu cầu thiết lập kết nối (bước 1 bắt tay 3 bước) có cờ `SYN = 1`, `ACK = 0`."
+  },
+  {
+    "id": "ptit-ch6-042",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "tag": "Đề thi mẫu - CLO2",
+    "prompt": "Khi thực thể TCP gửi đi một SYNACK segment với trường Acknowledgement Number = 100, điều này có nghĩa là:",
+    "options": [
+      "Gói dữ liệu nó gửi đi bắt đầu bằng byte thứ 100 trong dòng dữ liệu",
+      "Byte dữ liệu đầu tiên trong dòng dữ liệu sẽ gửi đi có số thứ tự là 100",
+      "Nó sẽ gửi từ byte thứ 100",
+      "Nó hy vọng nhận được dữ liệu bắt đầu bằng byte có số thứ tự 100"
+    ],
+    "correctIndex": 3,
+    "explanation": "Trường Acknowledgement Number = 100 cho biết bên gửi ACK kỳ vọng nhận được byte dữ liệu tiếp theo có số thứ tự là 100."
+  },
+  {
+    "id": "ptit-ch6-043",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "tag": "Đề thi mẫu - CLO2",
+    "prompt": "Giả sử thực thể tầng giao vận TCP A cần gửi 1500 byte cho thực thể giao vận TCP B. Gói thứ nhất chứa 1000 byte dữ liệu, trường Sequence Number của gói này là 100. Trường Sequence Number của gói thứ hai sẽ là:",
+    "options": [
+      "1101",
+      "1100",
+      "2500",
+      "2600"
+    ],
+    "correctIndex": 1,
+    "explanation": "Gói thứ nhất bắt đầu từ byte 100 và chứa 1000 byte (byte 100 đến 1099), nên gói thứ hai bắt đầu từ byte 100+1000=1100."
+  },
+  {
+    "id": "ptit-ch6-044",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "tag": "Đề thi mẫu - CLO2",
+    "prompt": "Giả sử ứng dụng tạo ra một thông điệp 60 byte. Thông điệp này được đặt trong TCP segment rồi sau đó là IP datagram. Giả sử cả gói TCP lẫn gói IP không có trường dữ liệu tùy chọn (Option = 0). Trong mỗi IP datagram sẽ chứa bao nhiêu phần trăm dữ liệu thật sự:",
+    "options": [
+      "20%",
+      "40%",
+      "60%",
+      "80%"
+    ],
+    "correctIndex": 2,
+    "explanation": "Header TCP tối thiểu 20 byte + header IP tối thiểu 20 byte = 40 byte. Tổng kích thước IP datagram là 60+40=100 byte, nên dữ liệu thật sự chiếm (60) / (100)=60%."
+  },
+  {
+    "id": "ptit-ch6-045",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "tag": "Đề thi mẫu - CLO2",
+    "prompt": "Quan sát một người đang truy nhập một trang web, thấy người này gõ đường dẫn như sau: http://www.tomang.net:3000. Hãy cho biết TCP port mà máy chủ web sử dụng:",
+    "options": [
+      "Port mặc định",
+      "Port tùy ý",
+      "Port chuẩn",
+      "Port dành riêng cho máy chủ web"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cổng mặc định của HTTP là 80; cổng `3000` được chỉ định riêng là cổng tùy ý."
+  },
+  {
+    "id": "ptit-ch6-046",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "tag": "Đề thi mẫu - CLO2",
+    "prompt": "Kết nối mạng có giá trị MTU là 1500 byte. Kích thước gói dữ liệu lớn nhất có thể truyền qua kết nối này là:",
+    "options": [
+      "1400 byte",
+      "1480 byte",
+      "1500 byte",
+      "1600 byte"
+    ],
+    "correctIndex": 2,
+    "explanation": "MTU (Maximum Transmission Unit) là kích thước gói dữ liệu (frame/datagram) lớn nhất có thể truyền qua liên kết, bằng 1500 byte."
+  },
+  {
+    "id": "ptit-ch6-047",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "tag": "Đề thi mẫu - CLO2",
+    "prompt": "Có địa chỉ 200.23.16.0/23, giá trị 23 là:",
+    "options": [
+      "Số bit trong phần subnet của địa chỉ",
+      "Số bit trong phần hostID của địa chỉ",
+      "Số bit xác định lớp A, B, C, D, E",
+      "Không là có ý nghĩa gì cả"
+    ],
+    "correctIndex": 0,
+    "explanation": "Trong ký pháp CIDR `200.23.16.0/23`, giá trị `23` là số bit thuộc phần mạng con (subnet/network prefix)."
+  },
+  {
+    "id": "ptit-ch6-048",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "tag": "Đề thi mẫu - CLO2",
+    "prompt": "Đâu là biểu diễn của một địa chỉ IPv6:",
+    "options": [
+      "1080:0000:0000:0000:0008:0800:200C:417A",
+      "1080:0000:0000:0008:0800:200C:417A",
+      "1080:0000:0000:0000:0000:0008:0800:200C:417A",
+      "1080::0008:0800:200C::417A"
+    ],
+    "correctIndex": 0,
+    "explanation": "Địa chỉ IPv6 gồm 128 bit chia thành 8 nhóm 16-bit (nhóm 4 ký tự hex); B thiếu 1 nhóm, C thừa 1 nhóm, D dùng `::` hai lần (không hợp lệ)."
+  },
+  {
+    "id": "ptit-ch6-049",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "tag": "Đề thi mẫu - CLO2",
+    "prompt": "Trường length trong phần tiêu đề của gói tin IP của một ứng dụng web có giá trị là 1500 byte. Vậy tổng chiều dài thực tối đa có thể có của thông điệp ứng dụng web là:",
+    "options": [
+      "1440 byte",
+      "1460 byte",
+      "1480 byte",
+      "1500 byte"
+    ],
+    "correctIndex": 1,
+    "explanation": "Header IP tối thiểu 20 byte và header TCP tối thiểu 20 byte (ứng dụng web chạy trên TCP), nên chiều dài tối đa của thông điệp ứng dụng là 1500−20−20=1460 byte."
+  },
+  {
+    "id": "ptit-ch6-050",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "tag": "Đề thi mẫu - CLO2",
+    "prompt": "Cho kết xuất lệnh `route print` trên máy X như hình dưới đây. Máy X có địa chỉ IP là:",
+    "options": [
+      "0.0.0.0",
+      "172.16.9.12",
+      "127.0.0.1",
+      "172.16.9.0"
+    ],
+    "correctIndex": 1,
+    "explanation": "Trong bảng định tuyến `route print`, mục `172.16.9.12` với Netmask `255.255.255.255` qua `127.0.0.1` và cột Interface `172.16.9.12` xác định địa chỉ IP của máy X là `172.16.9.12`.",
+    "imgs": [
+      "/quiz-imgs/ptit-ch6-050.webp"
+    ]
+  },
+  {
+    "id": "ptit-ch6-051",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "tag": "Đề thi mẫu - CLO2",
+    "prompt": "Quá trình cho phép host tự động xin cấp phát địa chỉ IP từ server khi kết nối vào mạng theo trình tự các bước như sau:",
+    "options": [
+      "(1) Host broadcasts thông điệp \"DHCP discover\" → (2) DHCP server đáp ứng với \"DHCP offer\" → (3) Host gửi thông điệp \"DHCP request\" → (4) DHCP server gửi \"DHCP ack\"",
+      "(1) Host gửi thông điệp \"DHCP request\" → (2) DHCP server gửi \"DHCP ack\" → (3) Host broadcasts thông điệp \"DHCP discover\" → (4) DHCP server đáp ứng với \"DHCP offer\"",
+      "(1) Host broadcasts thông điệp \"DHCP discover\" → (2) DHCP server gửi \"DHCP ack\" → (3) Host gửi thông điệp \"DHCP request\" → (4) DHCP server đáp ứng với \"DHCP offer\"",
+      "(1) Host gửi thông điệp \"DHCP request\" → (2) DHCP server đáp ứng với \"DHCP offer\" → (3) Host broadcasts thông điệp \"DHCP discover\" → (4) DHCP server gửi \"DHCP ack\""
+    ],
+    "correctIndex": 0,
+    "explanation": "Quy trình cấp phát IP tự động của DHCP gồm 4 bước (DORA): Discover → Offer → Request → ACK."
+  },
+  {
+    "id": "ptit-ch6-052",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "tag": "Đề thi mẫu - CLO2",
+    "prompt": "Tại tầng liên kết, việc phát hiện lỗi được thực hiện bằng cách tính toán trường EDC (các bit dùng để phát hiện và sửa lỗi) và gán trường này vào trong gói tin rồi gửi sang bên nhận. Bên nhận thực hiện tính toán giá trị EDC’ tương tự như bên gửi, so sánh giá trị này với giá trị trường EDC vừa nhận được.",
+    "options": [
+      "Nếu hai giá trị giống nhau thì khẳng định là 100% không có lỗi",
+      "Nếu hai giá trị giống nhau thì khẳng định là chưa phát hiện ra lỗi",
+      "Nếu hai giá trị khác nhau thì khẳng định là 100% không có lỗi",
+      "Nếu hai giá trị khác nhau thì khẳng định là chưa phát hiện ra lỗi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Các kỹ thuật phát hiện lỗi tầng liên kết không đạt xác suất 100% (vẫn có thể sót lỗi nếu nhiều bit đổi cùng lúc), nên khi `EDC' = EDC` chỉ kết luận là chưa phát hiện ra lỗi."
+  },
+  {
+    "id": "ptit-ch6-053",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "tag": "Đề thi mẫu - CLO2",
+    "prompt": "Kích thước (số bit) của trường EDC (các bit dùng để phát hiện và sửa lỗi) có liên quan gì đến khả năng phát hiện và sửa lỗi tại tầng liên kết?",
+    "options": [
+      "Không liên quan gì",
+      "Trường EDC càng nhỏ thì càng tốt cho việc phát hiện và sửa lỗi",
+      "Trường EDC càng lớn thì càng tốt cho việc phát hiện và sửa lỗi",
+      "Tốt nhất là 1 bit"
+    ],
+    "correctIndex": 2,
+    "explanation": "Trường EDC càng lớn (nhiều bit dư hơn) thì khả năng phát hiện và sửa lỗi càng tốt, đổi lại tăng chi phí băng thông/tính toán."
+  },
+  {
+    "id": "ptit-ch6-054",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "tag": "Đề thi mẫu - CLO2",
+    "prompt": "Công cụ nào sẽ hiển thị các thông tin như dưới đây:",
+    "options": [
+      "Ping",
+      "Tracert",
+      "Netstat",
+      "Wireshark"
+    ],
+    "correctIndex": 3,
+    "explanation": "Giao diện phân tích chi tiết các tầng gói tin (Frame, Ethernet II, IP, UDP, NetBIOS) là của công cụ bắt gói tin Wireshark.",
+    "imgs": [
+      "/quiz-imgs/ptit-ch6-054.webp"
+    ]
+  },
+  {
+    "id": "ptit-ch6-055",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "tag": "Đề thi mẫu - CLO2",
+    "prompt": "Lệnh nào sẽ hiển thị kết quả dưới đây:",
+    "options": [
+      "Ping",
+      "Ping –a",
+      "Tracert",
+      "Netstat"
+    ],
+    "correctIndex": 2,
+    "explanation": "Kết quả liệt kê từng chặng (hop 1, 2, 3) cùng thời gian trễ 3 lần đo và địa chỉ các router trung gian là đầu ra của lệnh `tracert`.",
+    "imgs": [
+      "/quiz-imgs/ptit-ch6-055.webp"
+    ]
+  },
+  {
+    "id": "ptit-ch6-056",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "tag": "Đề thi mẫu - CLO2",
+    "prompt": "Trong UDP segment, địa chỉ dùng để xác định tiến trình nhận nằm ở:",
+    "options": [
+      "Byte thứ nhất và byte thứ hai",
+      "Byte thứ ba và byte thứ tư",
+      "Byte thứ năm và byte thứ sáu",
+      "Không xác định"
+    ],
+    "correctIndex": 1,
+    "explanation": "Header UDP dài 8 byte: byte 1–2 là cổng nguồn (Source Port), byte 3–4 là cổng đích (Destination Port xác định tiến trình nhận), byte 5–6 là Length, byte 7–8 là Checksum."
+  },
+  {
+    "id": "ptit-ch6-057",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "tag": "Đề thi mẫu - CLO2",
+    "prompt": "Giao thức truyền tin cậy (rdt-reliable data transfer protocol) được sử dụng trên:",
+    "options": [
+      "Các kênh truyền có độ tin cậy cao",
+      "Các kênh truyền không tin cậy",
+      "Các kênh truyền sử dụng phương tiện truyền dẫn có dây",
+      "Các kênh truyền sử dụng phương tiện truyền dẫn không dây"
+    ],
+    "correctIndex": 1,
+    "explanation": "Giao thức truyền tin cậy (rdt) được thiết kế để cung cấp dịch vụ truyền tin cậy trên nền các kênh truyền không tin cậy ở tầng dưới."
+  },
+  {
+    "id": "ptit-ch6-058",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "tag": "Đề thi mẫu - CLO2",
+    "prompt": "Phân kênh dữ liệu tại tầng giao vận được thực hiện tại:",
+    "options": [
+      "Bên gửi dữ liệu",
+      "Bên nhận dữ liệu",
+      "Cả bên gửi và bên nhận dữ liệu",
+      "Tất cả các host và các bộ định tuyến đi qua"
+    ],
+    "correctIndex": 1,
+    "explanation": "Phân kênh (demultiplexing) là việc chuyển dữ liệu trong segment đến đúng socket đích, được thực hiện tại bên nhận."
+  },
+  {
+    "id": "ptit-ch6-059",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "tag": "Đề thi mẫu - CLO2",
+    "prompt": "Trước khi trao đổi dữ liệu, TCP bên gửi và TCP bên nhận cần trao đổi với nhau thông tin gì?",
+    "options": [
+      "Đồng ý thiết lập kết nối",
+      "Đồng ý các tham số kết nối (số thứ tự, kích thước cửa sổ nhận,…)",
+      "Đồng ý thiết lập kết nối và đồng ý các tham số kết nối (số thứ tự, kích thước cửa sổ nhận,…)",
+      "Đồng ý thiết lập kết nối, đồng ý các tham số kết nối (số thứ tự, kích thước cửa sổ nhận,…) và quy định về việc đóng kết nối"
+    ],
+    "correctIndex": 2,
+    "explanation": "Trong quá trình bắt tay 3 bước trước khi truyền dữ liệu, hai bên TCP đồng ý thiết lập kết nối và trao đổi các tham số khởi tạo (số thứ tự ban đầu, kích thước cửa sổ nhận...)."
+  },
+  {
+    "id": "ptit-ch6-060",
+    "chapterId": 6,
+    "setName": "Đề thi mẫu",
+    "tag": "Đề thi mẫu - CLO2",
+    "prompt": "Phần tiêu đề của một TCP segment, không kể phần tùy chọn (options), có bao nhiêu byte?",
+    "options": [
+      "10",
+      "20",
+      "30",
+      "40"
+    ],
+    "correctIndex": 1,
+    "explanation": "Phần tiêu đề chuẩn của một TCP segment (không tính Options) có độ dài 20 byte."
+  }
+]

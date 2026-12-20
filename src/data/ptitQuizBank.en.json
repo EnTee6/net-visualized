@@ -1,0 +1,5753 @@
+[
+  {
+    "id": "ptit-ch1-001",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which design approach is used to implement computer networks?",
+    "options": [
+      "A structured, multilayer architecture",
+      "Multiple layers",
+      "A layer-based approach",
+      "A collection of components"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-002",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "What benefits do computer networks offer?",
+    "options": [
+      "Sharing resources such as hard drives, databases, printers, and utility software",
+      "Centralized management",
+      "Combining the processing power of idle computers to perform large tasks",
+      "All of the above"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-003",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "What is the basic unit of data transmission rate?",
+    "options": [
+      "Bit",
+      "Byte",
+      "Bits per second (bps)",
+      "Hz"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-004",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which process must data undergo when moving from one computer system to another?",
+    "options": [
+      "Data analysis",
+      "Data compression",
+      "Encapsulation",
+      "Data filtering"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-005",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which devices interconnect networks that use different protocols?",
+    "options": [
+      "Repeaters",
+      "Gateways",
+      "SONET devices",
+      "Routers"
+    ],
+    "correctIndex": 1,
+    "explanation": "A gateway translates between protocols to interconnect networks that use different protocols. A router connects networks that use the same network-layer protocol (IP)."
+  },
+  {
+    "id": "ptit-ch1-006",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "What is a disadvantage of a star topology?",
+    "options": [
+      "It is difficult to install and maintain.",
+      "Cable faults are difficult to resolve and affect other nodes.",
+      "Connecting all nodes to the central node requires a large amount of cable.",
+      "The topology cannot be modified after installation."
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-007",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "What characterizes a bus topology?",
+    "options": [
+      "All nodes connect to a central node such as a hub.",
+      "All nodes share a single physical transmission medium.",
+      "Every node connects directly to every other node.",
+      "Each node connects to 2 other nodes."
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-008",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "In circuit switching, what does the system establish between 2 communicating entities before they exchange information?",
+    "options": [
+      "A physical path",
+      "A virtual connection",
+      "A virtual path",
+      "A logical path"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-009",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which connector does Cat5e UTP cable use?",
+    "options": [
+      "RJ-58",
+      "BNC",
+      "RJ-45",
+      "ST"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-010",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "How many wire pairs does a Cat 5 UTP cable contain?",
+    "options": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-011",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which statement describes a point-to-point network?",
+    "options": [
+      "It is a broadcast network.",
+      "Pairs of nodes are linked in a specific geometric pattern.",
+      "It is a store-and-forward network.",
+      "Intermediate nodes receive, temporarily store, and forward information."
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-012",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which is a disadvantage of a point-to-point network?",
+    "options": [
+      "Low probability of collisions",
+      "Low link utilization and high resource consumption",
+      "High delay due to lengthy path setup and processing at each node",
+      "Low data transfer rate"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-013",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "What characterizes a broadcast network?",
+    "options": [
+      "All nodes share access to a single physical medium.",
+      "Pairs of nodes are linked in a specific geometric pattern.",
+      "Intermediate nodes receive, temporarily store, and forward information.",
+      "Collisions are unlikely."
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-014",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which sequence describes communication in a circuit-switched network?",
+    "options": [
+      "Establish a physical connection between 2 entities, transfer data, and release the connection",
+      "Establish a logical connection between 2 entities, transfer data, and release the connection",
+      "Transfer data between 2 entities",
+      "Establish and release a connection between 2 entities"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-015",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which statement describes a packet-switched network?",
+    "options": [
+      "Packets travel over logical connections.",
+      "Packets travel over physical connections.",
+      "Packets travel independently toward their destinations.",
+      "Packets follow logical connections toward their destinations, and multiple packets can travel along the same path at once."
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-016",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "How does packet fragmentation affect a network?",
+    "options": [
+      "It reduces processing time.",
+      "It increases network flexibility.",
+      "It affects the data transfer rate.",
+      "It increases the data transfer rate."
+    ],
+    "correctIndex": 2,
+    "explanation": "Fragmentation increases the number of packets and headers to process. The destination must reassemble the fragments, and losing one fragment requires retransmission of the entire packet. This affects the data transfer rate. Fragmentation neither increases the rate nor reduces processing time."
+  },
+  {
+    "id": "ptit-ch1-017",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which statement describes connection-oriented data transfer?",
+    "options": [
+      "It provides high reliability, quality-of-service guarantees, and acknowledgments.",
+      "It requires little reliability and provides low quality of service.",
+      "It uses acknowledgments but provides no error control or flow control.",
+      "It provides high reliability without acknowledgments."
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-018",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which term describes the physical layout of a network?",
+    "options": [
+      "Network protocol",
+      "Network topology",
+      "Transmission medium",
+      "Network services"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-019",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "What is the Internet?",
+    "options": [
+      "A worldwide network of computers interconnected using TCP/IP",
+      "A wide area network",
+      "A global computer network",
+      "A network of interconnected subnetworks"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-020",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "In a bus topology, what do all stations access using a random access method?",
+    "options": [
+      "The shared medium",
+      "The network server",
+      "The buffer",
+      "Network interconnection devices"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-021",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "What happens when a station fails in a star LAN?",
+    "options": [
+      "The entire system shuts down.",
+      "The system as a whole is unaffected.",
+      "Only the faulty station is affected.",
+      "Only part of the system is affected."
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-022",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "In a star topology, what happens to the other stations when one station stops working?",
+    "options": [
+      "They continue to operate normally.",
+      "They all stop working.",
+      "They operate erratically.",
+      "None of the above"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-023",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which topology provides 1 direct physical link between every pair of devices?",
+    "options": [
+      "Star",
+      "Bus",
+      "Mesh",
+      "Hierarchical"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-024",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Under traditional Ethernet cabling rules, which Cat5e UTP cable connects 2 PCs directly?",
+    "options": [
+      "Straight-through cable",
+      "Crossover cable",
+      "Rollover cable",
+      "All 3 types"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-025",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which decimal-to-binary conversion is incorrect?",
+    "options": [
+      "163 = 10100011",
+      "111 = 01110011",
+      "125 = 01111101",
+      "178 = 10110010"
+    ],
+    "correctIndex": 1,
+    "explanation": "The 8-bit binary representation of 111 is 01101111. Option B gives 01110011, so it is incorrect."
+  },
+  {
+    "id": "ptit-ch1-026",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which type of network is limited to a building or an office?",
+    "options": [
+      "GAN",
+      "WAN",
+      "MAN",
+      "LAN"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-027",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which type of network has the highest transmission error rate?",
+    "options": [
+      "MAN",
+      "WAN",
+      "Internet",
+      "LAN"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-028",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "What is the maximum permitted length of a UTP network cable in meters?",
+    "options": [
+      "100",
+      "200",
+      "350",
+      "400"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-029",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which cable is traditionally used to connect 2 computers directly?",
+    "options": [
+      "Fiber-optic cable",
+      "Straight-through UTP cable",
+      "STP cable",
+      "Crossover UTP cable"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-030",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "What are the rules governing communication between computers called?",
+    "options": [
+      "Protocols",
+      "Services",
+      "Network operating systems",
+      "Carrier devices"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-031",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Under which condition can two different types of computers communicate?",
+    "options": [
+      "They run the same network operating system.",
+      "They conform to the OSI model.",
+      "They both use TCP/IP.",
+      "They have identical hardware."
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-032",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "How can two computers be connected?",
+    "options": [
+      "Through a hub",
+      "Through a switch",
+      "With a direct cable connection",
+      "All of the above"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-033",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "What is the binary representation of decimal 125?",
+    "options": [
+      "01111101",
+      "01101111",
+      "01011111",
+      "1111011"
+    ],
+    "correctIndex": 0,
+    "explanation": "125 = 64 + 32 + 16 + 8 + 4 + 1 → 1111101, or 01111101 in 8 bits. The value of 1111011 is 123, and neither of the other alternatives equals 125."
+  },
+  {
+    "id": "ptit-ch1-034",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which binary number equals decimal 164?",
+    "options": [
+      "10100100",
+      "10010010",
+      "11000100",
+      "10101010"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-035",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which devices operate at the physical layer?",
+    "options": [
+      "Switches",
+      "Network interface cards",
+      "Hubs and repeaters",
+      "Routers"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-036",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which transmission media are commonly used in computer networks?",
+    "options": [
+      "Cables such as UTP, STP, telephone, and fiber-optic cables",
+      "Infrared waves",
+      "All of the above",
+      "None of the above"
+    ],
+    "correctIndex": 2,
+    "explanation": "Transmission media include cables (UTP, STP, fiber optics, etc.) as well as radio and infrared waves. All the listed media are therefore correct."
+  },
+  {
+    "id": "ptit-ch1-037",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which components make up a network?",
+    "options": [
+      "Computers, hubs, and switches",
+      "Network adapters and cables",
+      "Protocols",
+      "All of the above"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-038",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which property distinguishes a cell from a packet?",
+    "options": [
+      "Cells are smaller than packets.",
+      "Cells have no physical addresses.",
+      "Cells have a fixed length.",
+      "Packets have a fixed length."
+    ],
+    "correctIndex": 2,
+    "explanation": "Cells have a fixed length (for example, 53 bytes for an ATM cell). Packets vary in length."
+  },
+  {
+    "id": "ptit-ch1-039",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "What is a protocol?",
+    "options": [
+      "A set of rules that enables computers to communicate",
+      "An essential component of a network",
+      "Neither A nor B",
+      "Both A and B"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-040",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which devices can serve as the central device in a star topology?",
+    "options": [
+      "Switch or bridge",
+      "Network interface card",
+      "Port",
+      "Repeater"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-041",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which topologies can a LAN use?",
+    "options": [
+      "Ring",
+      "Bus",
+      "Star",
+      "Any of A, B, and C, individually or in combination"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-042",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "What is the hexadecimal (base 16) equivalent of the binary number 11101101?",
+    "options": [
+      "CB",
+      "ED",
+      "CF",
+      "EC"
+    ],
+    "correctIndex": 1,
+    "explanation": "Grouping the bits gives 1110 1101 = E D, so the hexadecimal value is ED."
+  },
+  {
+    "id": "ptit-ch1-043",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which statement describes a star topology?",
+    "options": [
+      "Data travels over coaxial cable.",
+      "Each node connects directly to every other node.",
+      "All other nodes connect to a central node.",
+      "All nodes share a single cable."
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-044",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which type of cable is most widely used today?",
+    "options": [
+      "Coaxial cable",
+      "STP cable",
+      "UTP cable (CAT 5)",
+      "Fiber-optic cable"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-045",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which pair is associated with Internet standardization?",
+    "options": [
+      "TCP and UDP",
+      "ACK and NAK",
+      "RFC and IETF",
+      "FDM and TDM"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-046",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "What is bandwidth?",
+    "options": [
+      "The rate at which data travels over a link",
+      "A measure of the range of frequencies a link can support",
+      "A measure of the loss of signal strength along a link",
+      "A measure of how much external electromagnetic noise affects the signal on a link"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-047",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "What is throughput?",
+    "options": [
+      "The rate at which data travels over a link",
+      "A measure of the range of frequencies a link can support",
+      "A measure of the loss of signal strength along a link",
+      "A measure of how much external electromagnetic noise affects the signal on a link"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-048",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "What is attenuation?",
+    "options": [
+      "The rate at which data travels over a link",
+      "A measure of the range of frequencies a link can support",
+      "A measure of the loss of signal strength along a link",
+      "A measure of how much external electromagnetic noise affects the signal on a link"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-049",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "What is electromagnetic interference?",
+    "options": [
+      "The rate at which data travels over a link",
+      "A measure of the range of frequencies a link can support",
+      "A measure of the loss of signal strength along a link",
+      "A measure of how much external electromagnetic noise affects the signal on a link"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-050",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "How is link capacity allocated in baseband transmission?",
+    "options": [
+      "A single communication channel uses the entire link capacity.",
+      "Two channels share the link bandwidth.",
+      "Three channels share the link bandwidth.",
+      "Multiple channels share the link bandwidth."
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-051",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "How is link capacity allocated in broadband transmission?",
+    "options": [
+      "A single communication channel uses the entire link capacity.",
+      "Two channels share the link bandwidth.",
+      "Three channels share the link bandwidth.",
+      "Multiple channels share the link bandwidth."
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-052",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which sequence lists the OSI reference model layers in the correct order from bottom to top?",
+    "options": [
+      "Physical, Data Link, Network, Transport, System, Presentation, Application",
+      "Physical, Data Link, Network, Transport, Session, Presentation, Application",
+      "Physical, Data Link, Network, Transform, Session, Presentation, Application",
+      "Presentation, Data Link, Network, Transport, Session, Physical, Application"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-053",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which sequence lists the TCP/IP layers from highest to lowest?",
+    "options": [
+      "Application, Internet, Transport, Network Access",
+      "Application, Network Access, Transport, Internet",
+      "Application, Transport, Internet, Network Access",
+      "Transport, Internet, Application, Network Access"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-054",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which sequence lists the data units in order as data moves down the TCP/IP stack?",
+    "options": [
+      "Data, Frame, Segment, Packet, Bit",
+      "Data, Segment, Frame, Packet, Bit",
+      "Data, Packet, Frame, Segment, Bit",
+      "Data, Segment, Packet, Frame, Bit"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-055",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which sequence lists the OSI layers from top to bottom?",
+    "options": [
+      "Application, Presentation, Session, Transport, Data Link, Network, Physical",
+      "Application, Presentation, Session, Network, Transport, Data Link, Physical",
+      "Application, Presentation, Session, Transport, Network, Data Link, Physical",
+      "Application, Presentation, Transport, Session, Data Link, Network, Physical"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-056",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "What does the presentation layer convert?",
+    "options": [
+      "The user's data representation into a common network representation",
+      "The structure of the information into a frame structure",
+      "The format of a packet",
+      "Communication sessions between entities"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-057",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "What is the function of the transport layer?",
+    "options": [
+      "End-to-end data transfer between hosts",
+      "Error control and flow control",
+      "Data encapsulation and transfer",
+      "Data fragmentation and encapsulation"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-058",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "What is the function of the network layer?",
+    "options": [
+      "Routing",
+      "Switching",
+      "Error control and flow control",
+      "Data encapsulation"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-059",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "What is the function of the data link layer?",
+    "options": [
+      "Framing",
+      "Data encapsulation",
+      "Routing",
+      "End-to-end data transfer between hosts"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-060",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "What is the function of the physical layer?",
+    "options": [
+      "Transmitting and receiving bit streams over physical media",
+      "Error control and flow control",
+      "Framing",
+      "Data fragmentation and encapsulation"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-061",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "When a home computer connects to an ISP over a telephone line, which layer handles the signals on the line?",
+    "options": [
+      "Transport",
+      "Network",
+      "Data Link",
+      "Physical"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-062",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which OSI layer handles the JPG image format?",
+    "options": [
+      "Application",
+      "Session",
+      "Presentation",
+      "Network"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-063",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "How many layers does the OSI model use to organize communication?",
+    "options": [
+      "7 layers",
+      "5 layers",
+      "4 layers",
+      "3 layers"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-064",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which sequence lists the OSI layers from bottom to top?",
+    "options": [
+      "Physical, TCP, IP, Network, Transport, Session, Presentation, Application",
+      "Physical, Data Link, Transport, Network, Session, Presentation, Application",
+      "Physical, Data Link, Network, Transport, Session, Presentation, Application",
+      "Physical, Data Link, Network, TCP, IP, Session, Application"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-065",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which layer defines the interface between the user and the OSI environment?",
+    "options": [
+      "Application",
+      "Presentation",
+      "Session",
+      "Transport"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-066",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which layer establishes, maintains, and terminates transactions between end systems?",
+    "options": [
+      "Network",
+      "Data Link",
+      "Session",
+      "Physical"
+    ],
+    "correctIndex": 2,
+    "explanation": "The session layer establishes, maintains, synchronizes, and terminates sessions or transactions between end systems."
+  },
+  {
+    "id": "ptit-ch1-067",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which layer transfers messages between processes running on different devices?",
+    "options": [
+      "Network",
+      "Transport",
+      "Data Link",
+      "Session"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-068",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which layer controls the dialogue between communicating parties?",
+    "options": [
+      "Physical",
+      "Network",
+      "Session",
+      "Presentation"
+    ],
+    "correctIndex": 2,
+    "explanation": "The session layer provides dialogue control between communicating parties."
+  },
+  {
+    "id": "ptit-ch1-069",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which OSI layer handles routing and forwarding?",
+    "options": [
+      "Network",
+      "Transport",
+      "Session",
+      "Data link"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-070",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which OSI layer opens and closes dialogues between computers?",
+    "options": [
+      "Session",
+      "Transport",
+      "Data Link",
+      "Physical"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-071",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "In the OSI model, how does layer N relate to the layer immediately above it (N+1)?",
+    "options": [
+      "Layer N provides services to layer N+1.",
+      "Layer N+1 adds a header to the information it receives from layer N.",
+      "Layer N uses the services provided by layer N+1.",
+      "Layer N has no effect on layer N+1."
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-072",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which layer of the Internet protocol stack handles the Unicode character encoding standard?",
+    "options": [
+      "Application",
+      "Transport",
+      "Network",
+      "Data Link"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-073",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "What is the data unit at the presentation layer?",
+    "options": [
+      "Byte",
+      "Data",
+      "Frame",
+      "Packet"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-074",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which is a function of the presentation layer?",
+    "options": [
+      "Data encryption and compression",
+      "Providing network services to users",
+      "Addressing",
+      "None of the above"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-075",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which OSI layer is responsible for data encryption?",
+    "options": [
+      "Application",
+      "Presentation",
+      "Session",
+      "Transport"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-076",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which OSI layer handles electrical signals?",
+    "options": [
+      "Data Link",
+      "Network",
+      "Physical",
+      "Transport"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-077",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "How many layers does the TCP/IP model use to organize communication?",
+    "options": [
+      "7 layers",
+      "6 layers",
+      "4 layers",
+      "3 layers"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-078",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which sequence lists the TCP/IP layers from lowest to highest?",
+    "options": [
+      "Application, Internet, Transport, Network Access",
+      "Internet, Transport, Network Access, Application",
+      "Network Access, Internet, Transport, Application",
+      "Network Access, Transport, Internet, Application"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-079",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "What is the data unit at the data link layer?",
+    "options": [
+      "Byte",
+      "Data",
+      "Frame",
+      "Packet"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-080",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "What is the data unit at the Internet layer?",
+    "options": [
+      "Byte",
+      "Data",
+      "Frame",
+      "Datagram"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-081",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "What is the function of the application layer?",
+    "options": [
+      "Framing",
+      "Data encapsulation",
+      "Providing users with access to the network",
+      "End-to-end data transfer between hosts"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-082",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "What type of connection uses a standard analog voice line for telephone communication?",
+    "options": [
+      "Dial-up",
+      "Direct digital",
+      "Any-to-any",
+      "Dedicated (leased) line"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-083",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "What is a device driver?",
+    "options": [
+      "Hardware",
+      "Software",
+      "A peripheral device",
+      "An expansion card"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-084",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which protocol or protocol suite can be used in a WAN?",
+    "options": [
+      "TCP/IP",
+      "NetBEUI",
+      "DLC",
+      "All of the above"
+    ],
+    "correctIndex": 0,
+    "explanation": "TCP/IP is a routable protocol suite, so it can be used in a WAN. NetBEUI and DLC are nonroutable."
+  },
+  {
+    "id": "ptit-ch1-085",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Why is protecting information resources on a network particularly urgent?",
+    "options": [
+      "Computers are interconnected.",
+      "The network serves many users across physically dispersed locations.",
+      "Servers need protection.",
+      "Eavesdropping must be prevented."
+    ],
+    "correctIndex": 1,
+    "explanation": "The large number of users and the physical distribution of the network make information resources vulnerable to unauthorized access."
+  },
+  {
+    "id": "ptit-ch1-086",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "What does network security aim to protect?",
+    "options": [
+      "Network software",
+      "Network resources",
+      "Network hardware",
+      "Data repositories"
+    ],
+    "correctIndex": 1,
+    "explanation": "Network security safeguards network resources."
+  },
+  {
+    "id": "ptit-ch1-087",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "What constitutes a breach of information security?",
+    "options": [
+      "Interference with network operations",
+      "Interference with user activities",
+      "Alteration of the content and flow of information",
+      "Denial of service"
+    ],
+    "correctIndex": 2,
+    "explanation": "A breach of information security involves changes to the content and flow of information."
+  },
+  {
+    "id": "ptit-ch1-088",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "What does encryption convert plaintext into?",
+    "options": [
+      "Ciphertext",
+      "Denial of service",
+      "Repudiation",
+      "Unauthorized access"
+    ],
+    "correctIndex": 0,
+    "explanation": "Encryption transforms plaintext into ciphertext."
+  },
+  {
+    "id": "ptit-ch1-089",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "What does a firewall monitor and prevent?",
+    "options": [
+      "Unauthorized intrusion into a system from outside the network",
+      "Use of network resources",
+      "Access to information",
+      "Espionage"
+    ],
+    "correctIndex": 0,
+    "explanation": "A firewall monitors traffic to prevent unauthorized access to the system from outside the network."
+  },
+  {
+    "id": "ptit-ch1-090",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "What can a packet filter on a firewall do?",
+    "options": [
+      "Allow only internal hosts to initiate TCP connections between internal and external hosts",
+      "Allow internal FTP clients to access external FTP servers while guaranteeing that internal hosts cannot be compromised",
+      "Allow external FTP clients to access internal FTP servers while guaranteeing that internal hosts cannot be compromised",
+      "All of the above"
+    ],
+    "correctIndex": 0,
+    "explanation": "A packet filter can use the TCP SYN/ACK flags to allow only connections initiated by internal hosts toward external hosts."
+  },
+  {
+    "id": "ptit-ch1-091",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "What does authentication mean?",
+    "options": [
+      "The sender encrypts the message and the receiver decrypts it.",
+      "The sender and receiver verify each other's identities.",
+      "The sender and receiver want to ensure that the message remains unchanged.",
+      "Services must be accessible and available to users."
+    ],
+    "correctIndex": 1,
+    "explanation": "Authentication allows the two parties to verify each other's identities."
+  },
+  {
+    "id": "ptit-ch1-092",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "What does message integrity mean?",
+    "options": [
+      "The sender encrypts the message and the receiver decrypts it.",
+      "The sender and receiver verify each other's identities.",
+      "The sender and receiver want to ensure that the message remains unchanged.",
+      "Services must be accessible and available to users."
+    ],
+    "correctIndex": 2,
+    "explanation": "Message integrity ensures that a message remains unchanged during transmission."
+  },
+  {
+    "id": "ptit-ch1-093",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which type of encryption uses DES (Data Encryption Standard)?",
+    "options": [
+      "Symmetric-key encryption",
+      "Public-key encryption",
+      "Both symmetric-key and public-key encryption",
+      "None of the above"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-094",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which type of encryption uses the RSA algorithm?",
+    "options": [
+      "Symmetric-key encryption",
+      "Public-key encryption",
+      "Both symmetric-key and public-key encryption",
+      "None of the above"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-095",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "What is Wireshark used for?",
+    "options": [
+      "Displaying the current network configuration",
+      "Tracing the path of packets from source to destination",
+      "Analyzing packets to diagnose a specific network problem",
+      "Accessing a remote system"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-096",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which tool displays the following layer-by-layer packet analysis? [+] Frame 2 (228 bytes on wire, 228 bytes captured) [+] Ethernet II, Src: Microsof_2a:45:d2 (00:03:ff:2a:45:d2), Dst: Broadcast (ff:ff:ff:ff:ff:ff) [+] Internet Protocol, Src: 192.168.0.122, Dst: 192.168.0.255 [+] User Datagram Protocol, Src Port: netbios-dgm (138), Dst Port: netbios-dgm (138) [-] NetBIOS Datagram Service",
+    "options": [
+      "Ping",
+      "Tracert",
+      "Netstat",
+      "Wireshark"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-097",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which connection models does ADSL support?",
+    "options": [
+      "PPPoA (Point-to-Point Protocol over ATM)",
+      "PPPoE (Point-to-Point Protocol over Ethernet), RFC 2516",
+      "IP over ATM (RFC 1483R)",
+      "All of the above"
+    ],
+    "correctIndex": 3,
+    "explanation": "ADSL supports PPPoA, PPPoE, and IP over ATM (RFC 1483)."
+  },
+  {
+    "id": "ptit-ch1-098",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "What type of digital subscriber line access does ADSL provide?",
+    "options": [
+      "Asymmetric",
+      "Random",
+      "Sequential",
+      "Symmetric"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-099",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "If you forget the password for an ADSL router, how can you restore the default password?",
+    "options": [
+      "Look it up in the manufacturer's manual.",
+      "Power on the ADSL router and hold down the Reset button for the required time.",
+      "Use software to discover the username and password.",
+      "The default password cannot be restored."
+    ],
+    "correctIndex": 1,
+    "explanation": "Holding down the Reset button on the ADSL router for the required time restores the default settings and password."
+  },
+  {
+    "id": "ptit-ch1-100",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which basic settings must you configure on an ADSL router for Internet access?",
+    "options": [
+      "VCI/VPI, LAN IP address, and ISP account credentials (username and password)",
+      "DHCP service",
+      "Both A and B",
+      "None of the above"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-101",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which device connects computers at the center of a star network?",
+    "options": [
+      "Switch or hub",
+      "Router",
+      "Repeater",
+      "NIC"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-102",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "What is a modem used for?",
+    "options": [
+      "Interfacing with a network",
+      "Transmitting data over long distances",
+      "Transmitting data within a LAN",
+      "Both A and B"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-103",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "What determines transmission delay?",
+    "options": [
+      "The length of the physical link",
+      "Checking for errors and determining the outgoing link for the packet",
+      "The level of congestion at the router",
+      "The packet length and link bandwidth"
+    ],
+    "correctIndex": 3,
+    "explanation": "Transmission delay = L/R (packet length divided by link transmission rate)."
+  },
+  {
+    "id": "ptit-ch1-104",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which access networks can connect end systems to the Internet?",
+    "options": [
+      "Residential, institutional (schools, companies, etc.), or mobile access networks",
+      "Residential or institutional (schools, companies, etc.) access networks",
+      "Residential, institutional (schools, companies, etc.), or mobile access networks, or cable networks",
+      "Mobile access networks"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-105",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "Which devices forward packets (or data segments) through a network?",
+    "options": [
+      "Routers, switches, and servers",
+      "Switches",
+      "Routers and switches",
+      "Routers"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-106",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "How is the Internet generally structured?",
+    "options": [
+      "All network elements are organized according to the hierarchy of the agencies, organizations, and companies that subscribe to the network.",
+      "It is a network of networks comprising many ISPs interconnected in a hierarchy.",
+      "It is a network of networks in which all ISPs peer with one another.",
+      "All network elements connect to one another as peers."
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-107",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "What types of communication links does a network include?",
+    "options": [
+      "Wired links (fiber and copper), wireless links (radio and satellite), and network devices (routers and switches)",
+      "Wired links (fiber and copper)",
+      "Wired links (fiber and copper) and wireless links (radio and satellite)",
+      "Wireless links (radio and satellite)"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-108",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "What determines processing delay at a network node?",
+    "options": [
+      "The packet length and link bandwidth",
+      "Checking for errors and determining the outgoing link for the packet",
+      "The length of the physical link",
+      "The level of congestion at the router"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-109",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "What happens if the arrival rate at a link exceeds its transmission rate for a period of time?",
+    "options": [
+      "Packets move through the link normally.",
+      "Packets are redirected to another link.",
+      "Packets cannot proceed because they are lost as soon as they arrive.",
+      "Packets queue for transmission, and some may be lost if the buffer fills up."
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch1-110",
+    "chapterId": 1,
+    "setName": "Chapter 1",
+    "prompt": "A packet of length L = 18 Mb travels over 2 consecutive links through a router. Each link has a transmission rate of R = 1.5 Mbps. What is the end-to-end transmission delay?",
+    "options": [
+      "12 s",
+      "1.5 s",
+      "6 s",
+      "18 s"
+    ],
+    "correctIndex": 0,
+    "explanation": "The figures in the original exam appear inconsistent. With store-and-forward transmission over 2 links (slide 1-26), the end-to-end delay is 2L/R = 2×18/1.5 = 24 s. No option gives this value. The delay on 1 link is L/R = 12 s. Option A is retained provisionally."
+  },
+  {
+    "id": "ptit-ch2-001",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "Which statements describe the client/server architecture?",
+    "options": [
+      "The architecture is hierarchical. Clients send requests, and servers respond to them.",
+      "A server is an always-on host, typically with a fixed IP address. Multiple servers can share the workload. Clients may connect intermittently and change IP addresses. They communicate with the server and generally do not communicate directly with one another.",
+      "Both A and B",
+      "Neither A nor B"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-002",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "What does FTP stand for?",
+    "options": [
+      "File Transfer Protocol",
+      "Folder Transfer Protocol",
+      "Protocol Transfer Program",
+      "Protocol Transfer Folder"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-003",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "What does HTTP stand for?",
+    "options": [
+      "HyperText Transmission Protocol",
+      "HyperText Transit Protocol",
+      "HyperText Transfer Protocol",
+      "HyperText Treat Protocol"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-004",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "Which port does POP3 use?",
+    "options": [
+      "53",
+      "23",
+      "25",
+      "110"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-005",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "What is the primary function of DNS?",
+    "options": [
+      "Resolving NetBIOS names",
+      "Mapping domain names to IP addresses and vice versa",
+      "Resolving MAC addresses",
+      "None of the above"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-006",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "What would be a drawback of a centralized Domain Name System (DNS)?",
+    "options": [
+      "Failure of the central server would bring down the entire system.",
+      "A single server would have to handle an enormous volume of queries.",
+      "The system would be very costly to maintain.",
+      "All of the above"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-007",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "Which port does SMTP use for mail transfer?",
+    "options": [
+      "23",
+      "25",
+      "21",
+      "110"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-008",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "Which port does DNS use?",
+    "options": [
+      "21",
+      "25",
+      "53",
+      "110"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-009",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "Which protocol and port pairing is incorrect?",
+    "options": [
+      "SMTP over TCP, port 25",
+      "FTP over UDP, port 22",
+      "HTTP over TCP, port 80",
+      "DNS over UDP, port 53"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-010",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "Which of the following protocols runs over UDP?",
+    "options": [
+      "ARP",
+      "DNS",
+      "Telnet",
+      "All of the above"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-011",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "Which description of HyperText Markup Language (HTML) is correct?",
+    "options": [
+      "A World Wide Web procedure",
+      "A method for linking text files",
+      "A tool for creating web pages",
+      "A web interface"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-012",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "What type of server provides email services?",
+    "options": [
+      "Web server",
+      "Mail server",
+      "FTP server",
+      "Proxy server"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-013",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "What is the application-layer data unit called?",
+    "options": [
+      "Message",
+      "Segment/datagram",
+      "Packet",
+      "Frame"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-014",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "What is HTTP (HyperText Transfer Protocol)?",
+    "options": [
+      "An application-layer protocol that enables computers to communicate over the Web and supports links between web pages",
+      "A transport-layer protocol for transferring web pages",
+      "A component of a domain name",
+      "A web interface"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-015",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "At which layer do application protocols operate?",
+    "options": [
+      "Presentation layer",
+      "Session layer",
+      "Application layer",
+      "Data link layer"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-016",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "What is the role of HTTP?",
+    "options": [
+      "To provide a mechanism for clients to retrieve data from servers",
+      "To display remote web pages and let users interact with them",
+      "To provide user interface elements such as buttons and sliders",
+      "To deliver data from a server using the File Transport Protocol"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-017",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "To send email over the Internet, a source host establishes a TCP connection to which port on the destination host?",
+    "options": [
+      "80",
+      "110",
+      "25",
+      "404"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-018",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "What does the DNS record (cnn.com, r1.infor.cnn.com, CNAME) indicate?",
+    "options": [
+      "cnn.com is an alias for r1.infor.cnn.com.",
+      "r1.infor.cnn.com is an alias for cnn.com.",
+      "Both A and B",
+      "Neither A nor B"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-019",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "Which protocol is designed for file transfer between two hosts?",
+    "options": [
+      "HTTP",
+      "FTP",
+      "SMTP",
+      "SNMP"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-020",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "Given the DNS record (alpha.com, 123.4.5.7, NS), which statement is correct?",
+    "options": [
+      "123.4.5.7 is the IP address of the host alpha.com.",
+      "alpha.com denotes a domain rather than an individual host.",
+      "123.4.5.7 is the IP address of the mail server for google.com.",
+      "None of the above"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-021",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "All FPT Internet subscribers are redirected to another website when they try to visit google.com. Subscribers of other ISPs are unaffected. What is the most likely cause?",
+    "options": [
+      "A virus on the subscribers' computers",
+      "A problem with Google's website",
+      "A faulty FPT DNS server",
+      "A faulty border router at FPT"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-022",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "What are web clients commonly called?",
+    "options": [
+      "Netscape Navigator",
+      "Browsers",
+      "Mosaic",
+      "HTML interpreters"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-023",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "On which port does web server software typically listen?",
+    "options": [
+      "Port 25",
+      "Port 404",
+      "Port 125",
+      "Port 80"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-024",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "Which standard markup format was developed to describe web pages, including fonts, colors, graphical effects, and hyperlinks?",
+    "options": [
+      "HTTP",
+      "Mosaic",
+      "HTML",
+      "Netscape"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-025",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "Which statements about HTTP are correct?",
+    "options": [
+      "Every message includes the protocol version.",
+      "All headers are in text format.",
+      "All data is transmitted as text.",
+      "Both A and B"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-026",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "Which HTTP response code is correctly paired with its reason phrase?",
+    "options": [
+      "200 \"OK\"",
+      "201 \"Moved Permanently\"",
+      "404 \"Not Modified\"",
+      "20 \"Not Implemented\""
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-027",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "Which operations does POP3 support?",
+    "options": [
+      "Authorization",
+      "Retrieving a message",
+      "Deleting a message",
+      "All of the above"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-028",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "Which protocol operates at the application layer?",
+    "options": [
+      "IP",
+      "HTTP",
+      "NFS",
+      "TCP"
+    ],
+    "correctIndex": 1,
+    "explanation": "HTTP is an application-layer protocol. NFS also operates at the application layer in the TCP/IP model, but the question bank and course slides identify HTTP as the intended answer."
+  },
+  {
+    "id": "ptit-ch2-029",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "Which application uses a client/server architecture?",
+    "options": [
+      "WinWord",
+      "WWW (World Wide Web)",
+      "Excel",
+      "Photoshop"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-030",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "What does status code 404 in an HTTP response from a web server mean?",
+    "options": [
+      "The server could not understand the client's request.",
+      "The requested object was not found.",
+      "None of the above",
+      "The client's request was invalid."
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-031",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "Which protocol transfers email between mail servers?",
+    "options": [
+      "HTTP",
+      "FTP",
+      "SMTP",
+      "POP"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-032",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "Which applications use the client/server model?",
+    "options": [
+      "BitTorrent",
+      "Email and the Web",
+      "Skype",
+      "KaZaA"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-033",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "Which application uses the peer-to-peer (P2P) model?",
+    "options": [
+      "Telnet",
+      "Email",
+      "Web",
+      "Skype"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-034",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "Which group of applications uses TCP?",
+    "options": [
+      "Web, file transfer, email",
+      "Web, DNS, Internet telephony",
+      "Teleconferencing, Internet telephony, streaming media",
+      "Telnet, DNS, email"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-035",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "Which group of applications uses UDP?",
+    "options": [
+      "Web, file transfer, email",
+      "Web, DNS, Internet telephony",
+      "Teleconferencing, Internet telephony, streaming media",
+      "Telnet, DNS, email"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-036",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "What information identifies a process on a network?",
+    "options": [
+      "The host's IP address",
+      "The host's IP address and the port number associated with the process",
+      "The source and destination IP addresses",
+      "The source IP address, source port number, destination IP address, and destination port number"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-037",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "Which of the following is a URL?",
+    "options": [
+      "www.someschool.edu",
+      "192.168.1.1",
+      "…/someDept/pic.gif",
+      "www.someschool.edu/someDept/pic.gif"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-038",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "What is round-trip time (RTT)?",
+    "options": [
+      "The time required to establish a TCP connection",
+      "The time for a small packet to travel from client to server",
+      "The time for a small packet to travel from client to server and back",
+      "The time required to transfer a file"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-039",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "What is the format of a resource record (RR) in the DNS database?",
+    "options": [
+      "(name, value, type, ttl)",
+      "(value, name, ttl, type)",
+      "(value, ttl, name, type)",
+      "(name, type, ttl, value)"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-040",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "Which TCP ports does an FTP server use by default?",
+    "options": [
+      "20 and 21",
+      "80 and 8080",
+      "110 and 80",
+      "8080 and 1080"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-041",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "What is the function of a proxy?",
+    "options": [
+      "To act on behalf of a group of hosts when requesting a service",
+      "To collect network traffic statistics",
+      "Both A and B",
+      "Neither A nor B"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-042",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "What do the parameters in the command telnet ip/host port represent?",
+    "options": [
+      "ip is the source IP address, host is the remote host name, and port is the remote port.",
+      "ip is the remote IP address, host is the remote host name, and port is the remote port.",
+      "ip is the source IP address, host is the source host name, and port is the source port.",
+      "ip is the source IP address, host is the remote host name, and port is the source port."
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-043",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "You are using FTP at the Windows command prompt. Which command creates a directory named \"Test\" on your local computer without exiting FTP?",
+    "options": [
+      "#md test",
+      "!md test",
+      "Md Test",
+      "Mkdir test"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-044",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "Which mechanism is used to implement web caching?",
+    "options": [
+      "Authentication and the 401 Authorization Required response",
+      "The \"Last-Modified\" and \"If-Modified-Since\" header fields",
+      "The POST request method",
+      "Both A and B"
+    ],
+    "correctIndex": 1,
+    "explanation": "A web cache uses the Last-Modified value in the If-Modified-Since header of a conditional GET request."
+  },
+  {
+    "id": "ptit-ch2-045",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "All subscribers of ISP A are redirected to another website when they try to visit nhalaxanh.com. Subscribers of other ISPs are unaffected. What is the most likely cause?",
+    "options": [
+      "A faulty border router at ISP A",
+      "A virus on the subscribers' computers",
+      "A faulty DNS server at ISP A",
+      "A problem with nhalaxanh.com"
+    ],
+    "correctIndex": 2,
+    "explanation": "Only subscribers of ISP A are affected, which points to its DNS server."
+  },
+  {
+    "id": "ptit-ch2-046",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "The first 3 fields of a DNS record are (rice.com, 126.6.8.16, A). Which statement is correct?",
+    "options": [
+      "rice.com is a domain name, and 126.6.8.16 is the IP address of its authoritative name server.",
+      "rice.com is an alias for the host at 126.6.8.16.",
+      "rice.com is a host name, and 126.6.8.16 is that host's IP address.",
+      "rice.com is a domain name, and 126.6.8.16 is the IP address of the name server authoritative for this host."
+    ],
+    "correctIndex": 2,
+    "explanation": "In an A record, Name is the host name and Value is the host's IP address."
+  },
+  {
+    "id": "ptit-ch2-047",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "Which protocols are used to retrieve messages from a mail server?",
+    "options": [
+      "POP, IMAP, SMTP",
+      "HTTP, POP, IMAP, SMTP",
+      "HTTP, POP, IMAP",
+      "HTTP, SMTP, POP"
+    ],
+    "correctIndex": 2,
+    "explanation": "SMTP sends mail. POP3, IMAP, and HTTP (webmail) retrieve mail from a mail server."
+  },
+  {
+    "id": "ptit-ch2-048",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "The Web uses a client/server architecture. What does the web browser do as the client?",
+    "options": [
+      "Sends objects in HTTP responses to requests",
+      "Sends HTTP requests and receives HTTP responses",
+      "Sends HTTP requests, receives HTTP responses, and displays web objects",
+      "Displays web objects"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-049",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "What is the general structure of an HTTP request message?",
+    "options": [
+      "Request line, command code, header lines, and message body",
+      "Request line and message body",
+      "Header lines and message body",
+      "Request line, header lines, and message body"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-050",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "On which port does an HTTP client normally initiate a TCP connection to an HTTP server?",
+    "options": [
+      "80",
+      "404",
+      "125",
+      "25"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-051",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "Which statement describes a client/server application architecture?",
+    "options": [
+      "The server is always on and has a fixed IP address. Clients have dynamic IP addresses and can communicate with the server or other clients.",
+      "The server is always on and has a fixed IP address. Clients communicate only with the server and may change IP addresses.",
+      "The server has a fixed IP address and need not be always on. Clients communicate only with the server and may change IP addresses.",
+      "The server has a fixed IP address and need not be always on. Clients have dynamic IP addresses and can communicate with the server or other clients."
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-052",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "Which applications are built on the client/server model?",
+    "options": [
+      "BitTorrent",
+      "Email and the Web",
+      "Skype",
+      "KaZaA"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-053",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "Which statement describes a peer-to-peer (P2P) application architecture?",
+    "options": [
+      "Peers connect intermittently and may change IP addresses. Each peer only requests services from selected peers.",
+      "Peers are always connected and have fixed IP addresses. Each peer requests services from another peer and provides services to others.",
+      "Peers are always connected and have fixed IP addresses. Each peer only requests services from selected peers.",
+      "Peers connect intermittently and may change IP addresses. Each peer requests services from another peer and provides services to others."
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-054",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "Which applications use UDP at the transport layer?",
+    "options": [
+      "Teleconferencing, Internet telephony, streaming media",
+      "Web, file transfer, email",
+      "Telnet, DNS, email",
+      "Web, DNS, Internet telephony"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch2-055",
+    "chapterId": 2,
+    "setName": "Chapter 2",
+    "prompt": "To send email over the Internet, a source host establishes a TCP connection to which port on the destination host?",
+    "options": [
+      "25",
+      "110",
+      "404",
+      "80"
+    ],
+    "correctIndex": 0,
+    "explanation": "SMTP uses port 25."
+  },
+  {
+    "id": "ptit-ch3-001",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "Which protocols operate at the transport layer of the TCP/IP model?",
+    "options": [
+      "UDP",
+      "IP",
+      "TCP",
+      "Both A and C"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-002",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "Which protocol provides reliable data transfer?",
+    "options": [
+      "UDP",
+      "TCP",
+      "ARP",
+      "IP"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-003",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "What does the Window field in a TCP header indicate?",
+    "options": [
+      "The amount of available buffer space",
+      "The operating system",
+      "The screen size",
+      "None of the above"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-004",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "Which flag values appear in the initial TCP connection request?",
+    "options": [
+      "RST=1, SYN=1",
+      "ACK=1, SYN=1",
+      "ACK=0, SYN=1",
+      "FIN=1, SYN=0"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-005",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "At which layer of the OSI model do TCP and UDP operate?",
+    "options": [
+      "Session (Layer 5)",
+      "Transport (Layer 4)",
+      "Network (Layer 3)",
+      "Data link (Layer 2)"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-006",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "Which flow control technique makes efficient use of bandwidth?",
+    "options": [
+      "Fixed-window flow control",
+      "Guaranteed-rate flow control",
+      "Dynamic-window flow control",
+      "Dynamic-rate flow control"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-007",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "Which protocol or protocols operate at the same layer as TCP?",
+    "options": [
+      "ARP, RARP",
+      "UDP",
+      "TELNET, FTP",
+      "IP, ARP"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-008",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "At which layer do TCP and UDP operate?",
+    "options": [
+      "Application",
+      "Network",
+      "Transport",
+      "Presentation"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-009",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "What type of application typically uses UDP?",
+    "options": [
+      "One that requires connection establishment",
+      "One that requires high reliability",
+      "One that requires low delay",
+      "One that does not require high reliability"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-010",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "Which protocol operates at the host-to-host transport layer?",
+    "options": [
+      "TCP",
+      "IP",
+      "ICMP",
+      "ARP"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-011",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "Counting from byte 1, at which byte of a UDP segment does the payload begin?",
+    "options": [
+      "4",
+      "5",
+      "8",
+      "9"
+    ],
+    "correctIndex": 3,
+    "explanation": "The UDP header is 8 bytes long, so the payload begins at byte 9."
+  },
+  {
+    "id": "ptit-ch3-012",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "Which equation best describes UDP?",
+    "options": [
+      "UDP = IP",
+      "UDP = TCP - (reliability)",
+      "UDP = ICMP + (demultiplexing by port number)",
+      "UDP = TCP – IP"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-013",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "Which mechanism detects errors in a packet?",
+    "options": [
+      "Sequence number",
+      "Acknowledgment number",
+      "Timer",
+      "Checksum"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-014",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "A TCP host sends a SYNACK segment with Acknowledgment Number = 100. What does this mean?",
+    "options": [
+      "The segment it sends starts with the 100th byte of the data stream.",
+      "The first data byte in its outgoing stream has sequence number 100.",
+      "It will start sending at the 100th byte.",
+      "It expects to receive data starting with the byte numbered 100."
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-015",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "Which transport protocol runs over IP without establishing a connection before sending data?",
+    "options": [
+      "UDP",
+      "TCP",
+      "HTTP",
+      "FTP"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-016",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "Which conditions can TCP handle?",
+    "options": [
+      "Packet loss",
+      "Duplicate packets",
+      "Out-of-order packets",
+      "All of the above"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-017",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "How long is the UDP checksum field?",
+    "options": [
+      "4 bits",
+      "8 bits",
+      "16 bits",
+      "32 bits"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-018",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "At which byte does the payload of a TCP segment begin?",
+    "options": [
+      "40",
+      "32",
+      "5",
+      "It depends on the header length."
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-019",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "TCP host A needs to send 1500 bytes to host B. The first segment carries 1000 bytes of data and has a sequence number of 100. What is the sequence number of the second segment?",
+    "options": [
+      "1101",
+      "1100",
+      "500",
+      "501"
+    ],
+    "correctIndex": 1,
+    "explanation": "The next segment's sequence number = 100 + 1000 = 1100."
+  },
+  {
+    "id": "ptit-ch3-020",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "Which TCP field tells the sender the maximum amount of data the receiver can accept?",
+    "options": [
+      "Sequence Number",
+      "Acknowledgement Number",
+      "Rcvr Number",
+      "Header length"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-021",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "A TCP host sends a SYN segment with Sequence Number = 100 and receives a SYN-ACK segment with Sequence Number = 200. What is the Acknowledgment Number in the SYN-ACK segment?",
+    "options": [
+      "100",
+      "101",
+      "200",
+      "201"
+    ],
+    "correctIndex": 1,
+    "explanation": "ACK number = received sequence number + 1 = 100 + 1 = 101."
+  },
+  {
+    "id": "ptit-ch3-022",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "An application generates a 60-byte message that is encapsulated in a TCP segment and then in an IP datagram. Neither header contains options (Optional = 0). What percentage of the IP datagram is application data?",
+    "options": [
+      "20%",
+      "40%",
+      "60%",
+      "80%"
+    ],
+    "correctIndex": 2,
+    "explanation": "The total size is 60 bytes of data + 20 bytes of TCP header + 20 bytes of IP header = 100 bytes. Application data accounts for 60%."
+  },
+  {
+    "id": "ptit-ch3-023",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "Which bytes of a UDP segment contain the port number that identifies the receiving process?",
+    "options": [
+      "Bytes 1 and 2",
+      "Bytes 3 and 4",
+      "Bytes 5 and 6",
+      "Cannot be determined"
+    ],
+    "correctIndex": 1,
+    "explanation": "In the UDP header, bytes 1-2 contain the source port, bytes 3-4 the destination port identifying the receiving process, bytes 5-6 the length, and bytes 7-8 the checksum."
+  },
+  {
+    "id": "ptit-ch3-024",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "At which layer do TCP and UDP operate?",
+    "options": [
+      "Transport",
+      "Network",
+      "Application",
+      "Presentation"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-025",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "At which layer of the OSI model does TCP operate?",
+    "options": [
+      "Application layer",
+      "Transport layer",
+      "Network layer",
+      "Data link layer"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-026",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "Which protocol does not guarantee that all transmitted data reaches the receiver?",
+    "options": [
+      "TCP",
+      "ASP",
+      "UDP",
+      "ARP"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-027",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "What do transport-layer protocols do?",
+    "options": [
+      "Control data transfer between two processes on a network",
+      "Define the contents of messages exchanged between two processes and how each process responds to incoming messages",
+      "Control data transfer between two hosts on a network",
+      "Control data transfer between two hosts sharing a transmission medium"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-028",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "The Length field of a UDP segment is 150. How much data does the segment carry?",
+    "options": [
+      "67 bytes",
+      "142 bytes",
+      "150 bytes",
+      "158 bytes"
+    ],
+    "correctIndex": 1,
+    "explanation": "The UDP Length field includes the 8-byte header, so the payload size = 150 - 8 = 142 bytes."
+  },
+  {
+    "id": "ptit-ch3-029",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "A user enters http://www.tomang.net:3000 in a browser. Which statement describes the TCP port used by the web server?",
+    "options": [
+      "It is the default port.",
+      "It is a non-default port.",
+      "It is the standard port.",
+      "It is a port reserved for web servers."
+    ],
+    "correctIndex": 1,
+    "explanation": "The default HTTP port is 80. The suffix :3000 specifies a non-default port."
+  },
+  {
+    "id": "ptit-ch3-030",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "What identifies a UDP socket?",
+    "options": [
+      "Source IP address and destination IP address",
+      "Source IP address and source port number",
+      "Destination IP address and destination port number",
+      "Source IP address, destination IP address, source port number, and destination port number"
+    ],
+    "correctIndex": 2,
+    "explanation": "A UDP socket is identified solely by the pair (destination IP address, destination port number)."
+  },
+  {
+    "id": "ptit-ch3-031",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "What identifies a connected TCP socket?",
+    "options": [
+      "Source IP address and destination IP address",
+      "Source IP address, source port number, and destination IP address",
+      "Source IP address, destination IP address, and destination port number",
+      "Source IP address, source port number, destination IP address, and destination port number"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-032",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "Which channels require a reliable data transfer (rdt) protocol?",
+    "options": [
+      "Highly reliable channels",
+      "Unreliable channels",
+      "Both A and B",
+      "Neither A nor B"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-033",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "What determines the complexity of a reliable data transfer (rdt) protocol?",
+    "options": [
+      "The network architecture",
+      "The network devices (routers, switches, hubs, etc.)",
+      "The characteristics of the underlying channel",
+      "The distance between hosts"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-034",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "What is the Netstat command used for?",
+    "options": [
+      "Displaying the computer's TCP/IP configuration, including network adapter settings",
+      "Analyzing packets to troubleshoot a specific network problem",
+      "Tracing the route packets take from source to destination",
+      "Listing all incoming and outgoing connections on the computer"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-035",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "Which command produces the following output?\nProto Local Address Foreign Address State\nTCP 0.0.0.0:7 nam-PC:0 LISTENING\nTCP 0.0.0.0:9 nam-PC:0 LISTENING\nTCP 0.0.0.0:13 nam-PC:0 LISTENING\nTCP 0.0.0.0:17 nam-PC:0 LISTENING",
+    "options": [
+      "Ping",
+      "Tracert",
+      "Netstat",
+      "Ipconfig"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-036",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "The Total Length field in the IP header of a packet carrying web traffic is 1000 bytes. What is the maximum size of the web application message in this packet?",
+    "options": [
+      "1040 bytes",
+      "960 bytes",
+      "1080 bytes",
+      "968 bytes"
+    ],
+    "correctIndex": 1,
+    "explanation": "Subtracting the 20-byte IP header and the 20-byte TCP header from the 1000-byte IP packet leaves 960 bytes of application data."
+  },
+  {
+    "id": "ptit-ch3-037",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "What does the receive window field in a TCP segment header indicate?",
+    "options": [
+      "The maximum amount of data the receiver can currently accept",
+      "The size of the sender's buffer",
+      "The maximum amount of data the sender can transmit",
+      "The size of the receiver's buffer"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-038",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "Which flag values appear in the initial TCP connection request?",
+    "options": [
+      "RST=1, SYN=1",
+      "FIN=1, SYN=0",
+      "ACK=1, SYN=1",
+      "ACK=0, SYN=1"
+    ],
+    "correctIndex": 3,
+    "explanation": "The initial connection request (SYN) has SYN=1 and ACK=0."
+  },
+  {
+    "id": "ptit-ch3-039",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "The Length field of a UDP segment is 1024. How much data does the segment carry?",
+    "options": [
+      "1032 bytes",
+      "1008 bytes",
+      "1024 bytes",
+      "1016 bytes"
+    ],
+    "correctIndex": 3,
+    "explanation": "Length includes the 8-byte UDP header, so the payload size = 1024 - 8 = 1016 bytes."
+  },
+  {
+    "id": "ptit-ch3-040",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "A user enters http://www.minhminh.net:3333 in a browser. What type of TCP port is the web server using?",
+    "options": [
+      "A port reserved for web servers",
+      "The default port",
+      "The standard port",
+      "A custom port"
+    ],
+    "correctIndex": 3,
+    "explanation": "The default HTTP port is 80. The URL explicitly specifies port 3333, a custom port with no standard web server assignment."
+  },
+  {
+    "id": "ptit-ch3-041",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "TCP host A needs to send 1500 bytes to TCP host B. The first segment carries 1000 bytes of data and has a sequence number of 200. What is the sequence number of the second segment?",
+    "options": [
+      "1200",
+      "1201",
+      "1700",
+      "2500"
+    ],
+    "correctIndex": 0,
+    "explanation": "200 + 1000 = 1200."
+  },
+  {
+    "id": "ptit-ch3-042",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "A TCP host sends a SYN segment with Sequence Number = 100 and receives a SYN-ACK segment with Sequence Number = 200. What is the Acknowledgment Number in the SYN-ACK segment?",
+    "options": [
+      "100",
+      "101",
+      "200",
+      "201"
+    ],
+    "correctIndex": 1,
+    "explanation": "The ACK number is the SYN sequence number plus 1, giving 100 + 1 = 101."
+  },
+  {
+    "id": "ptit-ch3-043",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "How does TCP adjust its congestion window when it detects packet loss through a timeout?",
+    "options": [
+      "Resets it to 1/4 of its current size",
+      "Resets it to 1 MSS (maximum segment size)",
+      "Resets it to 1/2 of its current size",
+      "Resets it to 1/2 MSS (maximum segment size)"
+    ],
+    "correctIndex": 1,
+    "explanation": "After a timeout, TCP sets cwnd = 1 MSS and reenters slow start."
+  },
+  {
+    "id": "ptit-ch3-044",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "What does the sequence number field in a TCP segment header represent?",
+    "options": [
+      "The position of the segment's first data byte in the byte stream",
+      "The segment's ordinal number from 1 to N",
+      "The sequence number of the next byte expected from the other host",
+      "The cumulative ACK number"
+    ],
+    "correctIndex": 0,
+    "explanation": "The sequence number identifies the first data byte of the segment in the byte stream. Option C describes the acknowledgment number."
+  },
+  {
+    "id": "ptit-ch3-045",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "In connectionless demultiplexing, which packets are delivered to the same socket at a given destination IP address?",
+    "options": [
+      "Packets with the same destination port and the same source port",
+      "Packets with the same destination port and different source IP addresses",
+      "Packets with the same destination port and the same source IP address",
+      "All packets with the same destination port"
+    ],
+    "correctIndex": 3,
+    "explanation": "A UDP socket is identified solely by (destination IP address, destination port)."
+  },
+  {
+    "id": "ptit-ch3-046",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "A TCP host sends a SYNACK segment with Acknowledgment Number = 110. What does this mean?",
+    "options": [
+      "The first data byte in its outgoing stream has sequence number 110.",
+      "The segment it sends is 110 bytes long.",
+      "It expects to receive 110 bytes of data.",
+      "It expects the next data byte to have sequence number 110."
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-047",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "What is flow control?",
+    "options": [
+      "The sender transmits data according to user demand.",
+      "The sender regulates the receiver so that the receiver can receive data continuously.",
+      "The sender regulates the receiver so that the sender can transmit data continuously.",
+      "The receiver limits the sender's transmission rate and volume to prevent its receive buffer from overflowing."
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch3-048",
+    "chapterId": 3,
+    "setName": "Chapter 3",
+    "prompt": "How long is the Checksum field in a UDP segment?",
+    "options": [
+      "16 bits",
+      "32 bits",
+      "8 bits",
+      "4 bits"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-001",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Which function must a device perform to interconnect independent LANs, WANs, and MANs?",
+    "options": [
+      "Error control and flow control",
+      "Routing",
+      "Link control",
+      "Traffic control and synchronization"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-002",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "The first byte of an IP address is 11100001. Which class does the address belong to?",
+    "options": [
+      "Class B",
+      "Class C",
+      "Class D",
+      "Class E"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-003",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "All hosts on a TCP/IP network use the subnet mask 255.255.255.0. Which pair can communicate directly on the same subnet?",
+    "options": [
+      "192.168.1.3 and 192.168.100.1",
+      "192.168.15.1 and 192.168.15.254",
+      "192.168.100.15 and 192.186.100.16",
+      "172.25.11.1 and 172.26.11.2"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-004",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Given the Class C address 192.64.10.0/28, how many usable subnets and hosts per subnet are there under the traditional subnetting convention?",
+    "options": [
+      "6 subnets with 30 hosts each",
+      "14 subnets with 14 hosts each",
+      "16 subnets with 16 hosts each",
+      "8 subnets with 32 hosts each"
+    ],
+    "correctIndex": 1,
+    "explanation": "A /28 prefix borrows 4 bits from the Class C host field. Excluding the all-zeros and all-ones subnets leaves 16 - 2 = 14 usable subnets. The remaining 4 host bits allow 16 - 2 = 14 hosts per subnet."
+  },
+  {
+    "id": "ptit-ch4-005",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Which subnet mask borrows the fewest bits needed to create 3 usable subnets from a Class B network under the traditional subnetting convention?",
+    "options": [
+      "255.255.224.0",
+      "255.0.0.255",
+      "255.255.192.0",
+      "255.255.255.224"
+    ],
+    "correctIndex": 0,
+    "explanation": "The traditional convention excludes subnets whose subnet bits are all 0 or all 1. To obtain at least 3 usable subnets, borrow 3 bits, giving a mask of 255.255.224.0."
+  },
+  {
+    "id": "ptit-ch4-006",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "What is the IP address of host X, given the following output of `route print` on that host?\n\nNetwork Destination | Netmask | Gateway | Interface | Metric\n0.0.0.0 | 0.0.0.0 | 172.16.9.1 | 172.16.9.12 | 20\n127.0.0.0 | 255.0.0.0 | 127.0.0.1 | 127.0.0.1 | 1\n172.16.9.0 | 255.255.255.0 | 172.16.9.12 | 172.16.9.12 | 20\n172.16.9.12 | 255.255.255.255 | 127.0.0.1 | 127.0.0.1 | 20",
+    "options": [
+      "0.0.0.0",
+      "172.16.9.12",
+      "127.0.0.1",
+      "172.16.9.0"
+    ],
+    "correctIndex": 1,
+    "explanation": "The route to 172.16.9.12/255.255.255.255 via 127.0.0.1 points to host X itself, so its IP address is 172.16.9.12."
+  },
+  {
+    "id": "ptit-ch4-007",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Which range includes all IP addresses on the subnet containing 131.107.2.56/28?",
+    "options": [
+      "131.107.2.48 to 131.107.2.63",
+      "131.107.2.49 to 131.107.2.63",
+      "131.107.2.48 to 131.107.2.62",
+      "131.107.2.55 to 131.107.2.126"
+    ],
+    "correctIndex": 0,
+    "explanation": "A /28 mask gives a block size of 16 (2^4). Since 56 falls in the block 48–63, the subnet 131.107.2.48/28 spans 131.107.2.48 through 131.107.2.63. The network address ends in .48, usable host addresses range from .49 to .62, and the broadcast address ends in .63."
+  },
+  {
+    "id": "ptit-ch4-008",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Which IP address is on the same subnet as 192.168.1.10/24?",
+    "options": [
+      "192.168.10.1/24",
+      "192.168.1.256/24",
+      "192.168.11.12/24",
+      "192.168.1.33/24"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-009",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "What determines the class of an IP address?",
+    "options": [
+      "The value of the first octet (byte)",
+      "The ARP protocol",
+      "The number of dots in the address",
+      "The DHCP server's address"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-010",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Which subnet mask borrows the fewest bits needed to divide a Class C network into 5 subnets?",
+    "options": [
+      "255.255.255.224",
+      "255.255.255.252",
+      "255.255.255.240",
+      "255.255.255.248"
+    ],
+    "correctIndex": 0,
+    "explanation": "Borrowing 3 bits provides 8 subnets, enough for 5. The resulting mask is 255.255.255.224."
+  },
+  {
+    "id": "ptit-ch4-011",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Classful IPv4 addressing defines 5 classes (A, B, C, D, and E). Which address range belongs to Class C?",
+    "options": [
+      "224.0.0.0 to 239.255.255.255",
+      "192.0.0.0 to 223.255.255.255",
+      "128.0.0.0 to 191.255.255.255",
+      "240.0.0.0 to 255.255.255.255"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-012",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Which of the following is a valid unicast host address?",
+    "options": [
+      "230.20.30.40",
+      "192.168.1.2",
+      "255.255.255.255",
+      "All of the above"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-013",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "What is the network address for 192.168.5.39/28?",
+    "options": [
+      "192.168.5.39",
+      "192.168.5.32",
+      "192.168.5.0",
+      "None of the above"
+    ],
+    "correctIndex": 1,
+    "explanation": "A /28 prefix gives a block size of 16. Since 39 falls in the block 32-47, the network address is 192.168.5.32."
+  },
+  {
+    "id": "ptit-ch4-014",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "How many distinct IP addresses does IPv4 support?",
+    "options": [
+      "2^12",
+      "2^22",
+      "2^32",
+      "2^42"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-015",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "How many network IDs and usable host IDs per network does Class B IPv4 addressing provide, respectively?",
+    "options": [
+      "2^11 / 2^21 - 2",
+      "2^14 / 2^16 - 2",
+      "2^13 / 2^19 - 2",
+      "2^10 / 2^22 - 2"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-016",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Which routing algorithm does OSPF use?",
+    "options": [
+      "Flooding",
+      "Distance-vector routing",
+      "Link-state routing",
+      "Bellman-Ford"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-017",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Which routing algorithm does RIP use?",
+    "options": [
+      "Flooding",
+      "Distance-vector routing",
+      "Link-state routing",
+      "Bellman-Ford"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-018",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Which protocol encapsulates ICMP messages in its packets?",
+    "options": [
+      "UDP",
+      "TCP",
+      "IP",
+      "Cannot be determined"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-019",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Which IP address class allows 15 host bits to be borrowed for subnetting?",
+    "options": [
+      "Class A",
+      "Class B",
+      "Class C",
+      "None of the above"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-020",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Which protocol belongs to the Internet layer of the TCP/IP model?",
+    "options": [
+      "FTP",
+      "IP",
+      "ARP",
+      "Both B and C"
+    ],
+    "correctIndex": 1,
+    "explanation": "IP operates at the Internet layer. The course slides (Chapter 5, Section 5.4.1) cover ARP under the link layer and LANs, so B is correct."
+  },
+  {
+    "id": "ptit-ch4-021",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Which class of IP addresses did the Asia Pacific Network Information Centre (APNIC) allocate to Vietnam?",
+    "options": [
+      "Class A",
+      "Class B",
+      "Class C",
+      "Class D"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-022",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Which class does the IP address 203.162.0.11 belong to?",
+    "options": [
+      "Class A",
+      "Class B",
+      "Class C",
+      "Class D"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-023",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Which terms describe network-layer data units?",
+    "options": [
+      "Datagram",
+      "Frame",
+      "Packet",
+      "Both A and C"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-024",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Which statement describes IP?",
+    "options": [
+      "It is connection-oriented.",
+      "It is connectionless.",
+      "It requires highly reliable data transfer.",
+      "It requires flow control and error control."
+    ],
+    "correctIndex": 1,
+    "explanation": "IP is connectionless. It provides no guarantee of reliable delivery and performs neither flow control nor error recovery."
+  },
+  {
+    "id": "ptit-ch4-025",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "What is the bit layout of a Class A IP address?",
+    "options": [
+      "Bit 1 = 0, bits 2-8 = NetID, bits 9-32 = HostID",
+      "Bit 1 = 0, bits 2-16 = NetID, bits 17-32 = HostID",
+      "Bits 1-2 = 10, bits 3-8 = NetID, bits 9-32 = HostID",
+      "Bits 1-2 = 10, bits 3-16 = NetID, bits 17-32 = HostID"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-026",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "What is the bit layout of a Class B IP address?",
+    "options": [
+      "Bit 1 = 0, bits 2-8 = NetID, bits 9-32 = HostID",
+      "Bit 1 = 0, bits 2-16 = NetID, bits 17-32 = HostID",
+      "Bits 1-2 = 10, bits 3-8 = NetID, bits 9-32 = HostID",
+      "Bits 1-2 = 10, bits 3-16 = NetID, bits 17-32 = HostID"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-027",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "What is the range of usable host addresses on the network 192.168.0.32/27?",
+    "options": [
+      "192.168.0.33 to 192.168.0.63",
+      "192.168.0.32 to 192.168.0.64",
+      "192.168.0.32 to 192.168.0.62",
+      "192.168.0.33 to 192.168.0.62"
+    ],
+    "correctIndex": 3,
+    "explanation": "Usable host addresses on 192.168.0.32/27 range from .33 to .62. The broadcast address ends in .63."
+  },
+  {
+    "id": "ptit-ch4-028",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Which addresses does an IP datagram header contain?",
+    "options": [
+      "The source address only",
+      "The destination address only",
+      "Neither address",
+      "Both the source and destination addresses"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-029",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Which protocol do routers and hosts use to report errors to other hosts?",
+    "options": [
+      "TCP",
+      "UDP",
+      "IP",
+      "ICMP"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-030",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Which network service relies on ICMP?",
+    "options": [
+      "DNS",
+      "Ping",
+      "SMTP",
+      "X Windows"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ping uses ICMP Echo Request and Echo Reply messages. DNS uses UDP or TCP, and SMTP uses TCP."
+  },
+  {
+    "id": "ptit-ch4-031",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Which of the following can help address IP address scarcity?",
+    "options": [
+      "IPv6",
+      "Network Address Translation (NAT)",
+      "Subnet masks",
+      "All of the above"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-032",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Which device typically runs RIP?",
+    "options": [
+      "End host",
+      "Router",
+      "Hub",
+      "Switch"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-033",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Which of the following is a network-layer protocol?",
+    "options": [
+      "TCP",
+      "Telnet",
+      "FTP",
+      "IP"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-034",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "A host on a TCP/IP network has IP address 192.168.1.1 and subnet mask 255.255.255.224. What is the subnet's broadcast address?",
+    "options": [
+      "192.168.1.31",
+      "192.168.1.255",
+      "192.168.1.15",
+      "192.168.1.96"
+    ],
+    "correctIndex": 0,
+    "explanation": "The /27 mask gives a block size of 32. Host 192.168.1.1 lies in the block .0–.31, so the broadcast address is 192.168.1.31."
+  },
+  {
+    "id": "ptit-ch4-035",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "At which layer of the OSI model does a router make forwarding decisions?",
+    "options": [
+      "Network layer",
+      "Data link layer",
+      "Transport layer",
+      "Application layer"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-036",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "If 4 PCs connect through a hub, how many IP addresses do these 5 devices need in total?",
+    "options": [
+      "1",
+      "3",
+      "4",
+      "2"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-037",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Which type of device can maintain and exchange information about connectivity across an entire enterprise or campus network?",
+    "options": [
+      "Bridge",
+      "Router",
+      "Repeater",
+      "Connector"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-038",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "What is the primary purpose of a router?",
+    "options": [
+      "To route packets between networks",
+      "To filter out redundant packets",
+      "To extend a network",
+      "All 3 of the above"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-039",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Which statement describes what a router does?",
+    "options": [
+      "It extends 1 LAN segment by amplifying incoming signals.",
+      "It connects multiple computers to one another.",
+      "It interconnects LANs, blocks broadcast traffic between them, and routes packets.",
+      "It routes packets and separates collision domains while keeping them in a single broadcast domain."
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-040",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Which task is the responsibility of the network layer?",
+    "options": [
+      "Selecting a path for a packet based on its destination IP address",
+      "Choosing the packet's destination",
+      "Detecting lost packets and requesting retransmission",
+      "Dividing packets into frames"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-041",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Which device uses a packet's destination IP address and the current information in its routing table to forward the packet to the next network on the path to its destination?",
+    "options": [
+      "Bridge",
+      "Router",
+      "Switch",
+      "All of A, B, and C"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-042",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Which binary address belongs to Class A?",
+    "options": [
+      "10001100 11001100 11111111 01011010",
+      "11001111 11110000 10101010 01010101",
+      "01111010 10100101 11000011 11100011",
+      "11011010 10101010 01010101 11110011"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-043",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "How many usable subnets result from applying the subnet mask 255.255.240.0 to a Class B network?",
+    "options": [
+      "2",
+      "6",
+      "30",
+      "16"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-044",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Which IP address belongs to Class A?",
+    "options": [
+      "172.29.14.10",
+      "10.1.1.1",
+      "140.8.8.8",
+      "203.5.6.7"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-045",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "How many IP addresses does a computer need to act as a router between two networks, with one address per interface?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-046",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "What is the primary function of a router?",
+    "options": [
+      "Connecting networks to one another",
+      "Dividing a broadcast domain into smaller domains",
+      "Both A and B",
+      "Neither A nor B"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-047",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Which address is on a different subnet from the other three?",
+    "options": [
+      "203.29.100.100/255.255.255.240",
+      "203.29.100.110/255.255.255.240",
+      "203.29.103.113/255.255.255.240",
+      "203.29.100.98/255.255.255.240"
+    ],
+    "correctIndex": 2,
+    "explanation": "With a /28 mask, the third octet is part of the network prefix. The third octet of 203.29.103.113 differs from that of the other addresses."
+  },
+  {
+    "id": "ptit-ch4-048",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Which address is the broadcast address of a Class B network with its default mask?",
+    "options": [
+      "149.6.255.0",
+      "149.6.255.255",
+      "149.6.7.255",
+      "All of the above"
+    ],
+    "correctIndex": 1,
+    "explanation": "The first 16 bits identify the network under the default Class B mask of 255.255.0.0. Setting all host bits to 1 gives 149.6.255.255 as the broadcast address for 149.6.0.0. Both 149.6.7.255 and 149.6.255.0 have at least one 0 in the host field, so neither is the broadcast address."
+  },
+  {
+    "id": "ptit-ch4-049",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Which type of routing algorithm runs on a gateway router?",
+    "options": [
+      "Inter-AS routing",
+      "Intra-AS routing",
+      "Neither A nor B",
+      "Both A and B"
+    ],
+    "correctIndex": 3,
+    "explanation": "According to the Chapter 4 slides (4-94 and 4-95), both intra-AS and inter-AS routing algorithms contribute to a gateway router's forwarding table."
+  },
+  {
+    "id": "ptit-ch4-050",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "What are the main functions of a router?",
+    "options": [
+      "Forwarding packets from incoming links to outgoing links",
+      "Running routing protocols and algorithms",
+      "Both A and B",
+      "Neither A nor B"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-051",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "A link has an MTU of 1500 bytes. What is the largest packet that can traverse the link without fragmentation?",
+    "options": [
+      "1400 bytes",
+      "1480 bytes",
+      "1500 bytes",
+      "1600 bytes"
+    ],
+    "correctIndex": 2,
+    "explanation": "The MTU limits the size of a datagram on this link to 1500 bytes. With a 20-byte IP header, the maximum payload is 1480 bytes."
+  },
+  {
+    "id": "ptit-ch4-052",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "What does 23 represent in 200.23.16.0/23?",
+    "options": [
+      "The number of bits in the subnet prefix",
+      "The number of bits in the host ID",
+      "The number of bits that identify the address class (A, B, C, D, or E)",
+      "None of the above"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-053",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "How many bits are in an IPv6 address?",
+    "options": [
+      "32 bits",
+      "64 bits",
+      "128 bits",
+      "256 bits"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-054",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "How many bytes are in the IPv6 base header?",
+    "options": [
+      "20 bytes",
+      "30 bytes",
+      "40 bytes",
+      "50 bytes"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-055",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Which of the following is a valid IPv6 address?",
+    "options": [
+      "1080:0000:0000:0000:0008:0800:200C:417A",
+      "1080:0000:0000:0008:0800:200C:417A",
+      "1080:0000:0000:0000:0000:0008:0800:200C:417A",
+      "1080::0008:0800:200C::417A"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-056",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Which of the following is a valid abbreviated form of the IPv6 address 2001:0F68:0000:0000:0000:0000:1986:69AF?",
+    "options": [
+      "2001:F68:0:0:0:0:1986:69AF",
+      "2001:F68::1986:69AF",
+      "Both A and B",
+      "Neither A nor B"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-057",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Which sequence allows a host to obtain an IP address automatically from a DHCP server when it joins a network?",
+    "options": [
+      "Host broadcasts DHCP Discover → Server sends DHCP Offer → Host sends DHCP Request → Server sends DHCP ACK",
+      "Host sends DHCP Request → Server sends DHCP ACK → Host broadcasts DHCP Discover → Server sends DHCP Offer",
+      "Host broadcasts DHCP Discover → Server sends DHCP ACK → Host sends DHCP Request → Server sends DHCP Offer",
+      "Host sends DHCP Request → Server sends DHCP Offer → Host broadcasts DHCP Discover → Server sends DHCP ACK"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-058",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Which device interconnects networks and limits the propagation of broadcasts?",
+    "options": [
+      "Ethernet switch",
+      "Bridge",
+      "Router",
+      "Hub"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-059",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "A computer acts as a router between 2 LAN segments. How many network interface cards does it need if each segment uses a separate card?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-060",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "What is the purpose of the `ipconfig` command?",
+    "options": [
+      "To trace the path packets take from source to destination",
+      "To display the current TCP/IP configuration of the computer's network interfaces",
+      "To analyze packets to troubleshoot a specific network problem",
+      "To check for network errors"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-061",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "What is the purpose of the `tracert` command?",
+    "options": [
+      "To identify the hops along the path packets take from source to destination",
+      "To display the current TCP/IP configuration of the computer's network interfaces",
+      "To analyze packets to troubleshoot a specific network problem",
+      "To check for network errors"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-062",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Which command produces the following output?\n\nReply from 74.125.128.102: byte=32 time=50ms TTL=45\nReply from 74.125.128.102: byte=32 time=51ms TTL=45\nReply from 74.125.128.102: byte=32 time=56ms TTL=45\nReply from 74.125.128.102: byte=32 time=52ms TTL=45\nPackets: Sent = 4, Received = 4, Lost = 0 <0% lost>",
+    "options": [
+      "Ping",
+      "Tracert",
+      "Telnet",
+      "Ipconfig"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-063",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Which command produces the following output?\n\n1 <1 ms <1 ms <1 ms routerA [172.16.9.1]\n2 1 ms 1 ms 1 ms routerB [203.162.39.97]\n3 30 ms 9 ms 47 ms serverX [203.162.204.21]",
+    "options": [
+      "Ping",
+      "Ping -a",
+      "Tracert",
+      "Netstat"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-064",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Which command displays a computer's IP address?",
+    "options": [
+      "IP",
+      "IPCONFIG",
+      "TCP_IP",
+      "FTP"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-065",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "What is the purpose of the `ping` command?",
+    "options": [
+      "To check whether computers have hard drives",
+      "To test connectivity between hosts on a network",
+      "To check whether computers are functioning properly",
+      "To check whether computers have Internet access"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-066",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Which Windows command traces the path to a destination?",
+    "options": [
+      "Nslookup",
+      "ipconfig",
+      "Route",
+      "Tracert"
+    ],
+    "correctIndex": 3,
+    "explanation": "On Windows, `tracert` displays the routers along the path from source to destination."
+  },
+  {
+    "id": "ptit-ch4-067",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Which TCP/IP utility tests network connectivity?",
+    "options": [
+      "Route",
+      "ARP",
+      "Ping",
+      "Netstat"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-068",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Which protocols does the traditional traceroute utility use?",
+    "options": [
+      "UDP",
+      "UDP and ICMP",
+      "TCP and ICMP",
+      "IGMP"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-069",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Which task is the responsibility of the network layer?",
+    "options": [
+      "Dividing packets into frames",
+      "Choosing the packet's destination",
+      "Detecting lost packets and requesting retransmission",
+      "Selecting a path for a packet based on its destination IP address"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-070",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "What is the purpose of ICMP?",
+    "options": [
+      "To respond to requests from network users",
+      "To route packets at the network layer",
+      "To exchange ordinary application messages",
+      "To report errors during network-layer communication"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-071",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "In what order does a host exchange messages with a DHCP server to obtain an IP address automatically when it joins a network?",
+    "options": [
+      "(1) Host sends DHCP Request → (2) Server sends DHCP ACK → (3) Host broadcasts DHCP Discover → (4) Server sends DHCP Offer",
+      "(1) Host sends DHCP Request → (2) Server sends DHCP Offer → (3) Host broadcasts DHCP Discover → (4) Server sends DHCP ACK",
+      "(1) Host broadcasts DHCP Discover → (2) Server sends DHCP ACK → (3) Host sends DHCP Request → (4) Server sends DHCP Offer",
+      "(1) Host broadcasts DHCP Discover → (2) Server sends DHCP Offer → (3) Host sends DHCP Request → (4) Server sends DHCP ACK"
+    ],
+    "correctIndex": 3,
+    "explanation": "The sequence is DHCP Discover → DHCP Offer → DHCP Request → DHCP ACK."
+  },
+  {
+    "id": "ptit-ch4-072",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "What is the maximum transmission unit (MTU)?",
+    "options": [
+      "The maximum amount of data a receiver can accept",
+      "The maximum frame size that can travel from source to destination",
+      "The maximum amount of data a sender can transmit",
+      "The maximum frame size that can be transmitted over a link"
+    ],
+    "correctIndex": 3,
+    "explanation": "The course materials define the MTU as the maximum frame size that can be transmitted over a link."
+  },
+  {
+    "id": "ptit-ch4-073",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Which IP address is on the same subnet as 192.168.1.10/24?",
+    "options": [
+      "192.168.1.30/24",
+      "192.168.1.256/24",
+      "192/168.10.5/24",
+      "192.168.15.12/24"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-074",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Which IPv4 header fields are specifically used for datagram fragmentation and reassembly?",
+    "options": [
+      "Identification, Flags, and Fragment Offset",
+      "Identification, Total Length, and Fragment Offset",
+      "Destination IP Address, Flags, and Fragment Offset",
+      "Source IP Address, Flags, and Fragment Offset"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-075",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "What information does a DHCP server include in a DHCP ACK message to the requesting client?",
+    "options": [
+      "The client's IP address and the DNS server's name",
+      "The client's IP address, the first-hop router's IP address, and the DNS server's name and address",
+      "The first-hop router's IP address and the DNS server's name and address",
+      "The client's IP address and the first-hop router's IP address"
+    ],
+    "correctIndex": 1,
+    "explanation": "DHCP supplies the client's IP address, the IP address of the first-hop router (default gateway), the DNS server's name and address, and the subnet mask."
+  },
+  {
+    "id": "ptit-ch4-076",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "What information does each node have in a link-state routing algorithm?",
+    "options": [
+      "Each node knows only about its immediate neighbors.",
+      "All nodes know the network topology but lack information about link costs.",
+      "All nodes know the network topology and the cost of every link.",
+      "Each node knows only about the nodes along the path to the destination."
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-077",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "How many network IDs and usable host IDs per network does Class B IPv4 addressing provide, respectively?",
+    "options": [
+      "2^10 / 2^22 - 2",
+      "2^14 / 2^16 - 2",
+      "2^13 / 2^19 - 2",
+      "2^11 / 2^21 - 2"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-078",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "What is the bit layout of a Class A IPv4 address?",
+    "options": [
+      "Bit 1 = 0, bits 2-16 = NetID, bits 17-32 = HostID",
+      "Bit 1 = 0, bits 2-8 = NetID, bits 9-32 = HostID",
+      "Bits 1-2 = 10, bits 3-8 = NetID, bits 9-32 = HostID",
+      "Bits 1-2 = 10, bits 3-16 = NetID, bits 17-32 = HostID"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-079",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "A link has a maximum transmission unit (MTU) of 2024 bytes. What is the largest packet that can traverse the link without fragmentation?",
+    "options": [
+      "2000 bytes",
+      "2008 bytes",
+      "2024 bytes",
+      "2032 bytes"
+    ],
+    "correctIndex": 2,
+    "explanation": "The MTU specifies the maximum packet size the link can carry, which is 2024 bytes."
+  },
+  {
+    "id": "ptit-ch4-080",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "What does the Hop Limit field in the IPv6 header represent?",
+    "options": [
+      "The maximum number of hops remaining, incremented at each router",
+      "The minimum number of hops remaining, incremented at each router",
+      "The maximum number of hops remaining, decremented at each router",
+      "The minimum number of hops remaining, decremented at each router"
+    ],
+    "correctIndex": 2,
+    "explanation": "Each router decrements the Hop Limit by 1. When it reaches 0, the router discards the packet."
+  },
+  {
+    "id": "ptit-ch4-081",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "How many bits are in an IPv6 address?",
+    "options": [
+      "64 bits",
+      "32 bits",
+      "256 bits",
+      "128 bits"
+    ],
+    "correctIndex": 3,
+    "explanation": "An IPv6 address is 128 bits long. The 256-bit option is incorrect."
+  },
+  {
+    "id": "ptit-ch4-082",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "Which routing algorithm does OSPF use?",
+    "options": [
+      "Bellman-Ford",
+      "Link-state routing",
+      "Distance-vector routing",
+      "Flooding"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch4-083",
+    "chapterId": 4,
+    "setName": "Chapter 4",
+    "prompt": "What does a router's forwarding table determine?",
+    "options": [
+      "The outgoing link value in the packet header",
+      "The packet's destination",
+      "The appropriate output port for the packet at that router",
+      "The end-to-end path through the network"
+    ],
+    "correctIndex": 2,
+    "explanation": "The forwarding table identifies the appropriate output port or outgoing link at the router. Routing algorithms determine the end-to-end path."
+  },
+  {
+    "id": "ptit-ch5-001",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "What is the maximum segment length for 100Base-TX?",
+    "options": [
+      "3 km",
+      "100 meters",
+      "550 meters",
+      "25 meters"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-002",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "Which of the following protocols can be used on a LAN?",
+    "options": [
+      "TCP/IP",
+      "NetBIOS",
+      "IPX",
+      "All of the above"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-003",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "Which of the following technologies are specifically associated with fiber-optic links?",
+    "options": [
+      "Frame Relay",
+      "FDDI",
+      "SONET",
+      "Both B and C"
+    ],
+    "correctIndex": 3,
+    "explanation": "Both FDDI and SONET operate over optical fiber. Frame Relay is independent of the physical medium."
+  },
+  {
+    "id": "ptit-ch5-004",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "At which layer is the protocol data unit called a frame?",
+    "options": [
+      "Physical",
+      "Network",
+      "Data Link",
+      "Transport"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-005",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "Which layer provides error control and flow control over a link?",
+    "options": [
+      "Network layer",
+      "Data link layer",
+      "Physical layer",
+      "Session layer"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-006",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "Which protocol maps an IP address to a physical (MAC) address?",
+    "options": [
+      "ARP",
+      "RARP",
+      "ICMP",
+      "TCP"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-007",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "Which network topology uses CSMA/CD as a random access method?",
+    "options": [
+      "Star",
+      "Bus",
+      "Ring",
+      "Hybrid bus-star"
+    ],
+    "correctIndex": 1,
+    "explanation": "CSMA/CD is used in Ethernet networks with a bus or star-bus topology. Token Ring uses token passing instead."
+  },
+  {
+    "id": "ptit-ch5-008",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "What does CSMA/CD stand for?",
+    "options": [
+      "Collision Sense Multiple Access with Collision Detection",
+      "Carrier Sense Multiple Access with Collision Deterrence",
+      "Carrier Sense Multiple Access with Collision Detection",
+      "Collision Sense Multiple Access with Carrier Detection"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-009",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "What do the first three bytes of a globally assigned MAC address identify?",
+    "options": [
+      "The manufacturer of the network interface card (NIC)",
+      "The geographic region of the NIC",
+      "The version number of the NIC",
+      "None of the above"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-010",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "Which of the following is a Layer 2 (MAC) address?",
+    "options": [
+      "192.201.63.251",
+      "0000.1234.FEG",
+      "19-22-01-63-25",
+      "00-00-12-34-FE-AA"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-011",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "What type of multiple access protocol is CSMA/CD?",
+    "options": [
+      "Channel partitioning",
+      "Random access",
+      "Taking turns",
+      "None of the above"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-012",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "Which access method listens for traffic on the medium before transmitting data?",
+    "options": [
+      "CSMA/CD",
+      "CSMA/CA",
+      "Token Ring",
+      "Token Bus"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-013",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "Which standard specifies the physical layer and MAC sublayer for Ethernet LANs?",
+    "options": [
+      "IEEE 802.2",
+      "IEEE 802.3",
+      "Token Bus",
+      "Token Ring"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-014",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "Which of the following MAC addresses is invalid?",
+    "options": [
+      "00-2A-43-16-23-A8",
+      "00-2A-43-3E-33-A0",
+      "00-4G-43-26-36-0D",
+      "00-C0-9F-C3-27-F6"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-015",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "What can a hub do?",
+    "options": [
+      "Extend a LAN segment by amplifying incoming signals",
+      "Block broadcast packets",
+      "Route packets",
+      "Connect multiple computers to form a LAN segment"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-016",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "Hosts A and Z are on different subnets. What happens when A broadcasts an ARP request for Z's MAC address?",
+    "options": [
+      "No one responds.",
+      "The router replies with Z's MAC address.",
+      "The router replies with its own MAC address.",
+      "The router forwards the ARP request to Z's subnet so that Z can reply to A."
+    ],
+    "correctIndex": 2,
+    "explanation": "The question bank gives C, which assumes that Proxy ARP is enabled. In that case, the router replies with its own MAC address. In the basic model presented in the lecture slides, Proxy ARP is disabled. The router does not forward broadcasts, so A receives no reply (option A)."
+  },
+  {
+    "id": "ptit-ch5-017",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "Host A broadcasts an ARP request for the MAC address of host B on the same LAN. What happens?",
+    "options": [
+      "The DNS server replies to A with B's MAC address.",
+      "All hosts on the LAN receive the request and reply to A with B's MAC address.",
+      "All hosts on the LAN receive the request, but only B replies to A with its own MAC address.",
+      "The nearest routers either reply to A with B's MAC address or forward the request to other routers."
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-018",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "In the OSI model, which layer is responsible for mapping a logical address to a physical address?",
+    "options": [
+      "Application layer",
+      "Data link layer",
+      "Network layer",
+      "Transport layer"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-019",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "Which service must the data link layer provide?",
+    "options": [
+      "Encapsulating network-layer packets in frames",
+      "Encoding bits as physical signals",
+      "Providing a reliable link",
+      "Both A and B"
+    ],
+    "correctIndex": 0,
+    "explanation": "The data link layer encapsulates network-layer packets in frames. The physical layer encodes bits as signals."
+  },
+  {
+    "id": "ptit-ch5-020",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "A sender appends a parity bit so that the transmitted bit string contains an odd number of 1s. The receiver gets 1000101010001. What can the receiver conclude?",
+    "options": [
+      "The received bit string contains an error.",
+      "The received bit string is error-free.",
+      "The receiver can detect and correct the error.",
+      "The receiver cannot determine whether an error occurred."
+    ],
+    "correctIndex": 3,
+    "explanation": "The string 1000101010001 contains 5 ones, satisfying odd parity. A single parity bit cannot detect an even number of bit flips (2, 4, etc.), so passing the check does not guarantee that the string is error-free."
+  },
+  {
+    "id": "ptit-ch5-021",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "At which layer does a LAN switch operate?",
+    "options": [
+      "Physical layer",
+      "Data link layer",
+      "Network layer",
+      "Transport layer"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-022",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "Which medium access method does shared Ethernet use?",
+    "options": [
+      "CSMA",
+      "ALOHA",
+      "CSMA/CD",
+      "TDMA"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-023",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "Which statement best describes a LAN switch?",
+    "options": [
+      "It uses physical addresses and operates at the OSI physical layer.",
+      "It uses physical addresses and operates at the OSI network layer.",
+      "It uses physical addresses and operates at the OSI data link layer.",
+      "It uses IP addresses and operates at the OSI network layer."
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-024",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "What happens to data when a collision occurs during transmission?",
+    "options": [
+      "The hub or switch retransmits the data.",
+      "The data is corrupted.",
+      "The receiver recovers the data.",
+      "Both A and C"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-025",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "Which LAN technology uses CSMA/CD?",
+    "options": [
+      "Token Ring",
+      "Ethernet",
+      "FDDI",
+      "All of the above"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-026",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "Which network device reduces collisions?",
+    "options": [
+      "Hub",
+      "NIC",
+      "Switch",
+      "Transceiver"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-027",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "A network is divided into smaller segments to reduce collisions. Which device should connect the segments?",
+    "options": [
+      "Repeater",
+      "Hub",
+      "Switch",
+      "Network interface card (NIC)"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-028",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "What could the string \"00-08-ac-41-5d-9f\" represent?",
+    "options": [
+      "An IP address",
+      "A port number",
+      "A MAC address",
+      "None of the above"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-029",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "Which address does a switch use to select the outgoing port for a frame?",
+    "options": [
+      "Source MAC address",
+      "Destination MAC address",
+      "Network address",
+      "Subnetwork address"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-030",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "Which statement about a MAC address is correct?",
+    "options": [
+      "It is factory-programmed into the NIC.",
+      "It is assigned by the network administrator.",
+      "Both A and B",
+      "All of the above"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-031",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "Which technology uses fixed-length data units?",
+    "options": [
+      "X25",
+      "Frame Relay",
+      "ISDN",
+      "ATM"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-032",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "How long is an ATM cell?",
+    "options": [
+      "53 bytes",
+      "128 bytes",
+      "512 bytes",
+      "1500 bytes"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-033",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "What is the transmission rate range for ATM?",
+    "options": [
+      "2 Mbps to 8 Mbps",
+      "155 Mbps to 1 Gbps",
+      "100 Mbps to 155 Mbps",
+      "155 Mbps to 622 Mbps"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-034",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "Into which two sublayers does IEEE 802 divide the OSI data link layer?",
+    "options": [
+      "LLC and MAC",
+      "TCP and UDP",
+      "TCP and IP",
+      "ARP and RARP"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-035",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "What is another name for Fast Ethernet?",
+    "options": [
+      "10BaseT",
+      "100BaseFX",
+      "10BaseFX",
+      "100BaseT"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-036",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "What is the data rate of 1000Base-FX?",
+    "options": [
+      "10 Mbps",
+      "100 Mbps",
+      "1000 Mbps",
+      "10 Gbps"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-037",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "What is the nominal data rate of Fast Ethernet?",
+    "options": [
+      "10 Mbps",
+      "100 Mbps",
+      "1,000 Mbps",
+      "10,000 Mbps"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-038",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "What are the maximum data rates of IEEE 802.11b and 802.11g, respectively?",
+    "options": [
+      "11/100 Mbps",
+      "11/54 Mbps",
+      "11/108 Mbps",
+      "2/54 Mbps"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-039",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "In which frequency band does IEEE 802.11g operate?",
+    "options": [
+      "5 GHz",
+      "2.3 GHz",
+      "2.4 GHz",
+      "2.5 GHz"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-040",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "Which of the following protocol suites can be used on a LAN?",
+    "options": [
+      "TCP/IP",
+      "IPX/SPX",
+      "NetBEUI",
+      "All of the above"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-041",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "What does a bridge do?",
+    "options": [
+      "It routes packets.",
+      "It connects two LAN segments and forwards only frames destined for a different segment from the one on which they arrived.",
+      "It amplifies electrical signals to extend a network segment.",
+      "All of the above"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-042",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "How should a twisted-pair cable connecting a NIC to a hub be wired?",
+    "options": [
+      "Use the same wire order at both ends.",
+      "Swap wires 1 and 2 with wires 3 and 6, respectively.",
+      "Use TIA/EIA T-568A at one end and TIA/EIA T568-B at the other.",
+      "None of the above"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-043",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "Which of the following is a MAC address?",
+    "options": [
+      "192.201.63.251",
+      "0000.1234.FEG",
+      "00-00-12-34-FE-AA",
+      "19-22-01-63-25"
+    ],
+    "correctIndex": 2,
+    "explanation": "A MAC address consists of 6 bytes expressed in hexadecimal (A-F, 0-9). Option B contains the letter G, and option D has only 5 bytes."
+  },
+  {
+    "id": "ptit-ch5-044",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "What is the protocol data unit at the data link layer?",
+    "options": [
+      "Segment",
+      "Message",
+      "Frame",
+      "Datagram"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-045",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "How does a switch update its forwarding table?",
+    "options": [
+      "The network administrator updates it manually.",
+      "The switch updates it automatically through self-learning.",
+      "Users update it from their end systems.",
+      "The switch updates part of it automatically, and the network administrator updates the rest."
+    ],
+    "correctIndex": 1,
+    "explanation": "A self-learning switch learns the source MAC addresses of incoming frames without manual configuration."
+  },
+  {
+    "id": "ptit-ch5-046",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "What types of addresses appear in the source and destination address fields of an Ethernet frame?",
+    "options": [
+      "Two MAC addresses",
+      "Two IPv4 addresses",
+      "Two IPv6 addresses",
+      "One IPv4 address and one IPv6 address"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-047",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "At which layer of the TCP/IP model does a LAN switch operate?",
+    "options": [
+      "Transport layer",
+      "Data link layer",
+      "Network layer",
+      "Application layer"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-048",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "Host A broadcasts an ARP request for the MAC address of host B on the same LAN. What happens?",
+    "options": [
+      "All hosts on the LAN receive the request, but only B replies to A with its own MAC address.",
+      "The nearest routers either reply to A with B's MAC address or forward the request to other routers.",
+      "All hosts on the LAN receive the request and reply with B's MAC address.",
+      "The DNS server replies to A with B's MAC address."
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-049",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "Which fields does an ARP table entry contain?",
+    "options": [
+      "(Source IP address, destination IP address)",
+      "(Source IP address, MAC address, TTL)",
+      "(IP address, MAC address, TTL)",
+      "(IP address, MAC address)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Each ARP table entry contains an IP address, the corresponding MAC address, and a time to live (TTL)."
+  },
+  {
+    "id": "ptit-ch5-050",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "Which list contains only fixed channel partitioning methods?",
+    "options": [
+      "TDMA, FDMA, ALOHA, CSMA",
+      "ALOHA, CSMA, CSMA/CD",
+      "TDMA, FDMA",
+      "CSMA, CSMA/CD, CSMA/CA"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-051",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "Which protocol maps an IP address to a physical (MAC) address?",
+    "options": [
+      "IP",
+      "TCP",
+      "ICMP",
+      "ARP"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch5-052",
+    "chapterId": 5,
+    "setName": "Chapter 5",
+    "prompt": "What type of medium access method is CSMA/CD?",
+    "options": [
+      "Polling",
+      "Random access",
+      "Token passing",
+      "Channel partitioning"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "ptit-ch6-001",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "prompt": "What is the basic unit of data transmission rate?",
+    "options": [
+      "Bit",
+      "Byte",
+      "bps (bits per second)",
+      "Hz"
+    ],
+    "correctIndex": 2,
+    "explanation": "The basic unit of data transmission rate is the bit per second (bps)."
+  },
+  {
+    "id": "ptit-ch6-002",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "prompt": "Which statement describes a key feature of client/server architecture?",
+    "options": [
+      "The architecture is hierarchical. Clients send requests, and servers respond to them.",
+      "A server is an always-on host, typically with a fixed IP address. Multiple servers can share the workload. Clients may connect intermittently, have changing IP addresses, and typically communicate with the server rather than directly with one another.",
+      "Both A and B are correct.",
+      "Neither A nor B is correct."
+    ],
+    "correctIndex": 2,
+    "explanation": "Both the description of the request and response roles and the description of typical client and server behavior are correct."
+  },
+  {
+    "id": "ptit-ch6-003",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "prompt": "What happens when a station or its link fails in a star LAN?",
+    "options": [
+      "The entire network stops functioning.",
+      "Network operation is completely unaffected.",
+      "Only the station with the fault is affected.",
+      "Only part of the network is affected."
+    ],
+    "correctIndex": 2,
+    "explanation": "Each station has a separate link to the central node, so a station or link failure affects only that station."
+  },
+  {
+    "id": "ptit-ch6-004",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "prompt": "Which sequence lists the TCP/IP layers from highest to lowest?",
+    "options": [
+      "Application, Internet, Transport, Network Access",
+      "Application, Network Access, Transport, Internet",
+      "Application, Transport, Internet, Network Access",
+      "Transport, Internet, Application, Network Access"
+    ],
+    "correctIndex": 2,
+    "explanation": "The four TCP/IP layers, from highest to lowest, are Application, Transport, Internet, and Network Access."
+  },
+  {
+    "id": "ptit-ch6-005",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "prompt": "What are the main functions of the network layer?",
+    "options": [
+      "Switching",
+      "Error control and flow control",
+      "Data encapsulation",
+      "Routing and packet forwarding"
+    ],
+    "correctIndex": 3,
+    "explanation": "The network layer selects paths (routing) and forwards packets."
+  },
+  {
+    "id": "ptit-ch6-006",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "prompt": "What does FTP stand for?",
+    "options": [
+      "File Transfer Protocol",
+      "Folder Transfer Protocol",
+      "Protocol Transfer Program",
+      "Protocol Transfer Folder"
+    ],
+    "correctIndex": 0,
+    "explanation": "FTP stands for File Transfer Protocol."
+  },
+  {
+    "id": "ptit-ch6-007",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "prompt": "Which port does POP3 use by default?",
+    "options": [
+      "53",
+      "23",
+      "25",
+      "110"
+    ],
+    "correctIndex": 3,
+    "explanation": "The default ports are 110 for POP3, 25 for SMTP, 23 for Telnet, and 53 for DNS."
+  },
+  {
+    "id": "ptit-ch6-008",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "prompt": "What is the protocol data unit at the application layer?",
+    "options": [
+      "Message",
+      "Segment",
+      "Datagram",
+      "Frame"
+    ],
+    "correctIndex": 0,
+    "explanation": "The application layer uses messages, the transport layer uses segments, the network layer uses datagrams, and the link layer uses frames."
+  },
+  {
+    "id": "ptit-ch6-009",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "prompt": "Which protocol is designed to transfer files between two systems?",
+    "options": [
+      "HTTP",
+      "FTP",
+      "SMTP",
+      "SNMP"
+    ],
+    "correctIndex": 1,
+    "explanation": "FTP (File Transfer Protocol) transfers files between two systems."
+  },
+  {
+    "id": "ptit-ch6-010",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "prompt": "Suppose the first 3 fields of a DNS resource record are (cnn.com, r1.infor.cnn.com, CNAME). What does this record indicate?",
+    "options": [
+      "cnn.com is an alias for the canonical name r1.infor.cnn.com.",
+      "r1.infor.cnn.com is an alias for cnn.com.",
+      "Both cnn.com and r1.infor.cnn.com are canonical names.",
+      "Both cnn.com and r1.infor.cnn.com are aliases."
+    ],
+    "correctIndex": 0,
+    "explanation": "In a CNAME record (Name, Value, Type), the Name field (cnn.com) is an alias for the canonical name in the Value field (r1.infor.cnn.com)."
+  },
+  {
+    "id": "ptit-ch6-011",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "prompt": "Which protocol provides reliable data transfer?",
+    "options": [
+      "UDP and TCP",
+      "TCP",
+      "UDP",
+      "TCP and IP"
+    ],
+    "correctIndex": 1,
+    "explanation": "TCP provides reliable, connection-oriented data transfer."
+  },
+  {
+    "id": "ptit-ch6-012",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "prompt": "What does the receive window field in a TCP segment header indicate?",
+    "options": [
+      "The size of the sender's buffer",
+      "The size of the receiver's buffer",
+      "The maximum amount of data the sender can send",
+      "The maximum amount of data the receiver can accept"
+    ],
+    "correctIndex": 3,
+    "explanation": "For flow control, the receive window (rwnd) advertises how many additional bytes the receiver can currently accept."
+  },
+  {
+    "id": "ptit-ch6-013",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "prompt": "Which applications typically use UDP?",
+    "options": [
+      "Applications that require connection establishment",
+      "Applications that require highly reliable delivery",
+      "Applications that require low latency",
+      "Applications that do not require highly reliable delivery"
+    ],
+    "correctIndex": 3,
+    "explanation": "UDP is connectionless and provides no delivery guarantee, making it suitable for applications that can tolerate some data loss."
+  },
+  {
+    "id": "ptit-ch6-014",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "prompt": "Which mechanism detects bit errors in a packet?",
+    "options": [
+      "Sequence number",
+      "Acknowledgment number",
+      "Timer",
+      "Checksum"
+    ],
+    "correctIndex": 3,
+    "explanation": "A checksum detects bit errors in a packet."
+  },
+  {
+    "id": "ptit-ch6-015",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "prompt": "Which TCP ports does an FTP server use by default?",
+    "options": [
+      "20 and 21",
+      "80 and 8080",
+      "110 and 80",
+      "8080 and 1080"
+    ],
+    "correctIndex": 0,
+    "explanation": "FTP uses TCP port 21 for the control connection and TCP port 20 for the data connection in active mode."
+  },
+  {
+    "id": "ptit-ch6-016",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "prompt": "The first byte of an IPv4 address is 11100001. Which class does the address belong to?",
+    "options": [
+      "Class B",
+      "Class C",
+      "Class D",
+      "Class E"
+    ],
+    "correctIndex": 2,
+    "explanation": "The first 4 bits of `11100001` are `1110`. The octet has decimal value 225, within the Class D range of 224–239."
+  },
+  {
+    "id": "ptit-ch6-017",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "prompt": "Which IP address is on the same subnet as 192.168.1.10/24?",
+    "options": [
+      "192.168.10.1/24",
+      "192.168.1.256/24",
+      "192.168.11.12/24",
+      "192.168.1.33/24"
+    ],
+    "correctIndex": 3,
+    "explanation": "With a `/24` prefix, the network address is `192.168.1.0`. The address `192.168.1.33/24` is on this subnet. The address `192.168.1.256` is invalid because an octet exceeds 255."
+  },
+  {
+    "id": "ptit-ch6-018",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "prompt": "What determines the class of an IPv4 address?",
+    "options": [
+      "The value of the first octet (byte)",
+      "The ARP protocol",
+      "The number of dots in the address",
+      "The DHCP server's address"
+    ],
+    "correctIndex": 0,
+    "explanation": "The leading bits of the first octet determine the IPv4 address class."
+  },
+  {
+    "id": "ptit-ch6-019",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "tag": "Sample Exam - CLO1",
+    "prompt": "How many distinct IPv4 addresses are possible?",
+    "options": [
+      "2^12",
+      "2^22",
+      "2^32",
+      "2^42"
+    ],
+    "correctIndex": 2,
+    "explanation": "An IPv4 address contains 32 bits, giving 2^32 possible addresses."
+  },
+  {
+    "id": "ptit-ch6-020",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "prompt": "Which routing algorithm does OSPF use?",
+    "options": [
+      "Flooding",
+      "Distance vector",
+      "Link state",
+      "Bellman-Ford"
+    ],
+    "correctIndex": 2,
+    "explanation": "OSPF is a link-state routing protocol that uses Dijkstra's shortest-path algorithm."
+  },
+  {
+    "id": "ptit-ch6-021",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "prompt": "At which layer is the protocol data unit called a frame?",
+    "options": [
+      "Physical layer",
+      "Network layer",
+      "Data link layer",
+      "Transport layer"
+    ],
+    "correctIndex": 2,
+    "explanation": "A frame is the protocol data unit at the data link layer."
+  },
+  {
+    "id": "ptit-ch6-022",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "prompt": "Which protocol maps an IP address to a physical (MAC) address?",
+    "options": [
+      "ARP",
+      "IP",
+      "ICMP",
+      "TCP"
+    ],
+    "correctIndex": 0,
+    "explanation": "ARP (Address Resolution Protocol) resolves an IP address to a MAC address."
+  },
+  {
+    "id": "ptit-ch6-023",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "prompt": "Which network topology uses CSMA/CD as a random access method?",
+    "options": [
+      "Star",
+      "Bus",
+      "Ring",
+      "Hybrid bus-star"
+    ],
+    "correctIndex": 1,
+    "explanation": "Traditional Ethernet uses CSMA/CD on a shared bus."
+  },
+  {
+    "id": "ptit-ch6-024",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "prompt": "Which of the following is a MAC address?",
+    "options": [
+      "192.201.63.251",
+      "0000.1234.FEG",
+      "19-22-01-63-25",
+      "00-00-12-34-FE-AA"
+    ],
+    "correctIndex": 3,
+    "explanation": "A 48-bit MAC address consists of 6 pairs of hexadecimal digits (0–9, A–F), as in `00-00-12-34-FE-AA`. The group `FEG` contains the invalid character `G`, and `19-22-01-63-25` is 1 byte short."
+  },
+  {
+    "id": "ptit-ch6-025",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "prompt": "What type of medium access method is CSMA/CD?",
+    "options": [
+      "Channel partitioning",
+      "Random access",
+      "Polling",
+      "Token passing"
+    ],
+    "correctIndex": 1,
+    "explanation": "CSMA/CD belongs to the random access class of multiple access protocols."
+  },
+  {
+    "id": "ptit-ch6-026",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "prompt": "What is a disadvantage of a star topology?",
+    "options": [
+      "It is difficult to install and maintain.",
+      "Cable faults are difficult to repair and affect other nodes.",
+      "It requires extensive cabling to connect the nodes to the central node.",
+      "It cannot be modified after installation."
+    ],
+    "correctIndex": 2,
+    "explanation": "A star topology requires a separate cable from each node to the central node, increasing the total amount of cable needed."
+  },
+  {
+    "id": "ptit-ch6-027",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "prompt": "Which statement is true of a point-to-point network?",
+    "options": [
+      "It is a broadcast network.",
+      "It connects pairs of nodes in a specific geometric pattern.",
+      "It is a store-and-forward network.",
+      "Intermediate nodes receive, temporarily store, and forward data."
+    ],
+    "correctIndex": 2,
+    "explanation": "A point-to-point network uses store-and-forward transmission."
+  },
+  {
+    "id": "ptit-ch6-028",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "prompt": "If one station in a star network stops functioning, what happens to the other stations?",
+    "options": [
+      "They continue to operate normally.",
+      "They all stop functioning.",
+      "They operate erratically.",
+      "Some continue to operate, while others stop."
+    ],
+    "correctIndex": 0,
+    "explanation": "In a star topology, the failure of one station leaves the other stations operating normally."
+  },
+  {
+    "id": "ptit-ch6-029",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "prompt": "What is the bandwidth of a transmission medium?",
+    "options": [
+      "The rate at which data travels over the medium",
+      "A measure of the range of frequencies the medium supports",
+      "A measure of signal attenuation over the medium",
+      "A measure of how much external electromagnetic noise affects the signal"
+    ],
+    "correctIndex": 1,
+    "explanation": "Bandwidth measures the range of frequencies a transmission medium supports."
+  },
+  {
+    "id": "ptit-ch6-030",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "prompt": "Which OSI layer handles the JPG image format?",
+    "options": [
+      "Application layer",
+      "Session layer",
+      "Presentation layer",
+      "Network layer"
+    ],
+    "correctIndex": 2,
+    "explanation": "The OSI presentation layer handles data formatting, encoding, and compression, including the JPG image format."
+  },
+  {
+    "id": "ptit-ch6-031",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "tag": "Sample Exam - CLO2",
+    "prompt": "A packet of length L = 7.5 Mb traverses 2 consecutive links connected by a store-and-forward router. Each link has a transmission rate of R = 1.5 Mbps. What is the total end-to-end transmission delay?",
+    "options": [
+      "7.5 s",
+      "1.5 s",
+      "5 s",
+      "10 s"
+    ],
+    "correctIndex": 3,
+    "explanation": "With 2 links and 1 store-and-forward router, the total transmission delay is 2 × (L / R) = 2 × (7.5 / 1.5) = 10 s."
+  },
+  {
+    "id": "ptit-ch6-032",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "tag": "Sample Exam - CLO2",
+    "prompt": "Which command produces the following output?\nReply from 74.125.128.102: byte=32 time=50ms TTL=45\nReply from 74.125.128.102: byte=32 time=51ms TTL=45\nReply from 74.125.128.102: byte=32 time=56ms TTL=45\nReply from 74.125.128.102: byte=32 time=52ms TTL=45\nPackets: Sent = 4, Received = 4, Lost = 0 \nApproximate round trip times in milli-seconds:\nMinimum = 50ms, Maximum = 56ms, Average = 52ms",
+    "options": [
+      "ping",
+      "tracert",
+      "telnet",
+      "ipconfig"
+    ],
+    "correctIndex": 0,
+    "explanation": "The `Reply from ... byte=32 time=... TTL=...` lines and the round-trip time (RTT) statistics are characteristic of `ping` output."
+  },
+  {
+    "id": "ptit-ch6-033",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "prompt": "What is the purpose of the ipconfig command?",
+    "options": [
+      "To trace the path packets take from source to destination",
+      "To display the TCP/IP configuration of the computer's network interfaces",
+      "To analyze packets to diagnose a specific network problem",
+      "To check for network errors"
+    ],
+    "correctIndex": 1,
+    "explanation": "The `ipconfig` command displays the TCP/IP configuration of the computer's network interfaces."
+  },
+  {
+    "id": "ptit-ch6-034",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "tag": "Sample Exam - CLO2",
+    "prompt": "Which HTTP response correctly pairs a status code with its reason phrase?",
+    "options": [
+      "200 \"OK\"",
+      "201 \"Moved Permanently\"",
+      "404 \"Not Modified\"",
+      "20 \"Not Implemented\""
+    ],
+    "correctIndex": 0,
+    "explanation": "Standard HTTP responses include `200 OK`, `301 Moved Permanently`, `304 Not Modified`, `404 Not Found`, and `501 Not Implemented`."
+  },
+  {
+    "id": "ptit-ch6-035",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "tag": "Sample Exam - CLO2",
+    "prompt": "Which group of applications typically uses TCP at the transport layer?",
+    "options": [
+      "Web browsing, file transfer, email",
+      "Web browsing, DNS, Internet telephony",
+      "Teleconferencing, Internet telephony, streaming media",
+      "Telnet, DNS, email"
+    ],
+    "correctIndex": 0,
+    "explanation": "Web browsing (HTTP), file transfer (FTP), and email (SMTP/POP3/IMAP) commonly use TCP at the transport layer."
+  },
+  {
+    "id": "ptit-ch6-036",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "tag": "Sample Exam - CLO2",
+    "prompt": "Which of the following is a URL for a specific web object?",
+    "options": [
+      "www.someschool.edu",
+      "192.168.1.1",
+      "…/someDept/pic.gif",
+      "www.someschool.edu/someDept/pic.gif"
+    ],
+    "correctIndex": 3,
+    "explanation": "The URL `www.someschool.edu/someDept/pic.gif` includes both the hostname and the path to the object."
+  },
+  {
+    "id": "ptit-ch6-037",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "tag": "Sample Exam - CLO2",
+    "prompt": "The Web uses a client/server architecture. Which option best describes the role of the web browser as a client?",
+    "options": [
+      "Send HTTP requests and receive HTTP responses",
+      "Send HTTP requests, receive HTTP responses, and display web objects",
+      "Display web objects",
+      "Send web objects in response to HTTP requests"
+    ],
+    "correctIndex": 1,
+    "explanation": "The browser sends HTTP requests, receives HTTP responses, and displays web objects."
+  },
+  {
+    "id": "ptit-ch6-038",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "tag": "Sample Exam - CLO2",
+    "prompt": "After receiving a file transfer command, which port does an active-mode FTP server use to establish the data connection?",
+    "options": [
+      "20",
+      "21",
+      "80",
+      "8080"
+    ],
+    "correctIndex": 0,
+    "explanation": "FTP uses port 21 for the control connection and port 20 for the active-mode data connection."
+  },
+  {
+    "id": "ptit-ch6-039",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "tag": "Sample Exam - CLO2",
+    "prompt": "Which list contains only valid HTTP/1.1 methods?",
+    "options": [
+      "GET, POST, HEAD, URL, DELETE",
+      "GET, POST, HEAD, PUT, DELETE",
+      "GET, REQUEST, HEAD, PUT, DELETE",
+      "GET, POST, REPLY, PUT, DELETE"
+    ],
+    "correctIndex": 1,
+    "explanation": "HTTP/1.1 supports GET, POST, HEAD, PUT, and DELETE."
+  },
+  {
+    "id": "ptit-ch6-040",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "tag": "Sample Exam - CLO2",
+    "prompt": "Which list contains only protocols used to retrieve email from a server?",
+    "options": [
+      "HTTP, POP, IMAP",
+      "HTTP, SMTP, POP",
+      "POP, IMAP, SMTP",
+      "HTTP, POP, IMAP, SMTP"
+    ],
+    "correctIndex": 0,
+    "explanation": "Clients retrieve email using HTTP (webmail), POP (POP3), or IMAP. SMTP is used to send email."
+  },
+  {
+    "id": "ptit-ch6-041",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "tag": "Sample Exam - CLO2",
+    "prompt": "Which flag values appear in the initial TCP connection request?",
+    "options": [
+      "RST=1, SYN=1",
+      "ACK=1, SYN=1",
+      "ACK=0, SYN=1",
+      "FIN=1, SYN=0"
+    ],
+    "correctIndex": 2,
+    "explanation": "The first segment of the TCP three-way handshake has `SYN = 1` and `ACK = 0`."
+  },
+  {
+    "id": "ptit-ch6-042",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "tag": "Sample Exam - CLO2",
+    "prompt": "A TCP endpoint sends a SYN-ACK segment with an acknowledgment number of 100. What does this mean?",
+    "options": [
+      "The segment it sends starts with the 100th byte of the data stream.",
+      "The first data byte in its outgoing stream has sequence number 100.",
+      "It will start sending at the 100th byte.",
+      "It expects to receive data starting with sequence number 100."
+    ],
+    "correctIndex": 3,
+    "explanation": "An acknowledgment number of 100 means that the sender of the ACK expects the next incoming byte to have sequence number 100."
+  },
+  {
+    "id": "ptit-ch6-043",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "tag": "Sample Exam - CLO2",
+    "prompt": "TCP endpoint A needs to send 1500 bytes to endpoint B. The first segment carries 1000 bytes of data and has sequence number 100. What is the sequence number of the second segment?",
+    "options": [
+      "1101",
+      "1100",
+      "2500",
+      "2600"
+    ],
+    "correctIndex": 1,
+    "explanation": "The first segment carries 1000 bytes numbered 100 through 1099. The second segment therefore starts at sequence number 100 + 1000 = 1100."
+  },
+  {
+    "id": "ptit-ch6-044",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "tag": "Sample Exam - CLO2",
+    "prompt": "An application generates a 60-byte message that is encapsulated in a TCP segment and then in an IP datagram. Neither header contains options (Option = 0). What percentage of the IP datagram is application data?",
+    "options": [
+      "20%",
+      "40%",
+      "60%",
+      "80%"
+    ],
+    "correctIndex": 2,
+    "explanation": "The minimum TCP and IP headers are 20 bytes each, for a total of 20 + 20 = 40 bytes. The datagram is 60 + 40 = 100 bytes long, so application data accounts for 60 / 100 = 60%."
+  },
+  {
+    "id": "ptit-ch6-045",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "tag": "Sample Exam - CLO2",
+    "prompt": "A user enters http://www.tomang.net:3000 in a browser. What type of TCP port is the web server using?",
+    "options": [
+      "The default port",
+      "A custom port",
+      "A standard port",
+      "A port reserved for web servers"
+    ],
+    "correctIndex": 1,
+    "explanation": "HTTP uses port 80 by default. The URL explicitly specifies the custom port `3000`."
+  },
+  {
+    "id": "ptit-ch6-046",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "tag": "Sample Exam - CLO2",
+    "prompt": "A link has an MTU of 1500 bytes. What is the largest packet it can carry without fragmentation?",
+    "options": [
+      "1400 bytes",
+      "1480 bytes",
+      "1500 bytes",
+      "1600 bytes"
+    ],
+    "correctIndex": 2,
+    "explanation": "The maximum transmission unit (MTU) is the largest packet a link can carry without fragmentation. Here it is 1500 bytes."
+  },
+  {
+    "id": "ptit-ch6-047",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "tag": "Sample Exam - CLO2",
+    "prompt": "In the address 200.23.16.0/23, what does 23 represent?",
+    "options": [
+      "The number of bits in the subnet prefix",
+      "The number of bits in the host ID",
+      "The number of bits that identify address class A, B, C, D, or E",
+      "It has no significance."
+    ],
+    "correctIndex": 0,
+    "explanation": "In CIDR notation, the `23` in `200.23.16.0/23` gives the length of the network prefix in bits."
+  },
+  {
+    "id": "ptit-ch6-048",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "tag": "Sample Exam - CLO2",
+    "prompt": "Which of the following is a valid IPv6 address?",
+    "options": [
+      "1080:0000:0000:0000:0008:0800:200C:417A",
+      "1080:0000:0000:0008:0800:200C:417A",
+      "1080:0000:0000:0000:0000:0008:0800:200C:417A",
+      "1080::0008:0800:200C::417A"
+    ],
+    "correctIndex": 0,
+    "explanation": "An uncompressed 128-bit IPv6 address has 8 groups of 16 bits, each represented by 4 hexadecimal digits. Option B has 1 group too few, C has 1 too many, and D incorrectly uses `::` twice."
+  },
+  {
+    "id": "ptit-ch6-049",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "tag": "Sample Exam - CLO2",
+    "prompt": "The Total Length field of an IP datagram carrying web traffic over TCP is 1500 bytes. What is the maximum length of the application message in this datagram?",
+    "options": [
+      "1440 bytes",
+      "1460 bytes",
+      "1480 bytes",
+      "1500 bytes"
+    ],
+    "correctIndex": 1,
+    "explanation": "The minimum IP and TCP header lengths are 20 bytes each, leaving at most 1500 − 20 − 20 = 1460 bytes for the application message."
+  },
+  {
+    "id": "ptit-ch6-050",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "tag": "Sample Exam - CLO2",
+    "prompt": "The figure below shows the output of `route print` on host X. What is the IP address of host X?",
+    "options": [
+      "0.0.0.0",
+      "172.16.9.12",
+      "127.0.0.1",
+      "172.16.9.0"
+    ],
+    "correctIndex": 1,
+    "explanation": "In the `route print` output, the entry for `172.16.9.12` has netmask `255.255.255.255` and gateway `127.0.0.1`. The Interface column shows `172.16.9.12`, identifying the IP address of host X as `172.16.9.12`.",
+    "imgs": [
+      "/quiz-imgs/ptit-ch6-050.webp"
+    ]
+  },
+  {
+    "id": "ptit-ch6-051",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "tag": "Sample Exam - CLO2",
+    "prompt": "In what order does a host exchange DHCP messages with a server to obtain an IP address when joining a network?",
+    "options": [
+      "(1) Host broadcasts DHCP Discover → (2) Server sends DHCP Offer → (3) Host sends DHCP Request → (4) Server sends DHCP ACK",
+      "(1) Host sends DHCP Request → (2) Server sends DHCP ACK → (3) Host broadcasts DHCP Discover → (4) Server sends DHCP Offer",
+      "(1) Host broadcasts DHCP Discover → (2) Server sends DHCP ACK → (3) Host sends DHCP Request → (4) Server sends DHCP Offer",
+      "(1) Host sends DHCP Request → (2) Server sends DHCP Offer → (3) Host broadcasts DHCP Discover → (4) Server sends DHCP ACK"
+    ],
+    "correctIndex": 0,
+    "explanation": "The 4 steps of DHCP address assignment are Discover → Offer → Request → ACK (DORA)."
+  },
+  {
+    "id": "ptit-ch6-052",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "tag": "Sample Exam - CLO2",
+    "prompt": "For link-layer error detection, the sender computes an error detection and correction (EDC) field and includes it in the frame. The receiver repeats the calculation and compares the result, EDC', with the received EDC. Which conclusion is valid?",
+    "options": [
+      "If the values match, the receiver can be 100% certain that no error occurred.",
+      "If the values match, the receiver can conclude that no error was detected.",
+      "If the values differ, the receiver can be 100% certain that no error occurred.",
+      "If the values differ, the receiver can conclude that no error was detected."
+    ],
+    "correctIndex": 1,
+    "explanation": "Link-layer error detection is less than 100% effective because some patterns of multiple bit errors can go undetected. If `EDC' = EDC`, the receiver can conclude only that it detected no error."
+  },
+  {
+    "id": "ptit-ch6-053",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "tag": "Sample Exam - CLO2",
+    "prompt": "How does the size of the error detection and correction (EDC) field in bits affect link-layer error detection and correction?",
+    "options": [
+      "It has no effect.",
+      "A smaller EDC field improves error detection and correction.",
+      "A larger EDC field improves error detection and correction.",
+      "A 1-bit field is optimal."
+    ],
+    "correctIndex": 2,
+    "explanation": "A larger EDC field provides more redundant bits, generally improving error detection and correction at the cost of additional bandwidth and computation."
+  },
+  {
+    "id": "ptit-ch6-054",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "tag": "Sample Exam - CLO2",
+    "prompt": "Which tool displays the information shown below?",
+    "options": [
+      "ping",
+      "tracert",
+      "netstat",
+      "Wireshark"
+    ],
+    "correctIndex": 3,
+    "explanation": "The detailed breakdown by protocol layer (Frame, Ethernet II, IP, UDP, NetBIOS) is characteristic of the Wireshark packet analyzer.",
+    "imgs": [
+      "/quiz-imgs/ptit-ch6-054.webp"
+    ]
+  },
+  {
+    "id": "ptit-ch6-055",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "tag": "Sample Exam - CLO2",
+    "prompt": "Which command produces the output shown below?",
+    "options": [
+      "ping",
+      "ping -a",
+      "tracert",
+      "netstat"
+    ],
+    "correctIndex": 2,
+    "explanation": "The `tracert` command lists each hop (1, 2, 3), the results of 3 delay measurements per hop, and the addresses of intermediate routers.",
+    "imgs": [
+      "/quiz-imgs/ptit-ch6-055.webp"
+    ]
+  },
+  {
+    "id": "ptit-ch6-056",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "tag": "Sample Exam - CLO2",
+    "prompt": "Which bytes of a UDP segment contain the port number that identifies the receiving process?",
+    "options": [
+      "Bytes 1 and 2",
+      "Bytes 3 and 4",
+      "Bytes 5 and 6",
+      "It cannot be determined."
+    ],
+    "correctIndex": 1,
+    "explanation": "The 8-byte UDP header contains the source port in bytes 1–2, the destination port in bytes 3–4, the length in bytes 5–6, and the checksum in bytes 7–8. The destination port identifies the receiving process."
+  },
+  {
+    "id": "ptit-ch6-057",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "tag": "Sample Exam - CLO2",
+    "prompt": "What type of underlying channel is a reliable data transfer protocol (rdt) designed to handle?",
+    "options": [
+      "Highly reliable channels",
+      "Unreliable channels",
+      "Wired channels",
+      "Wireless channels"
+    ],
+    "correctIndex": 1,
+    "explanation": "A reliable data transfer protocol (rdt) provides reliable delivery over an unreliable underlying channel."
+  },
+  {
+    "id": "ptit-ch6-058",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "tag": "Sample Exam - CLO2",
+    "prompt": "Where does transport-layer demultiplexing take place?",
+    "options": [
+      "At the sender",
+      "At the receiver",
+      "At both the sender and the receiver",
+      "At every host and router along the path"
+    ],
+    "correctIndex": 1,
+    "explanation": "The receiver performs demultiplexing by delivering the data in each segment to the correct destination socket."
+  },
+  {
+    "id": "ptit-ch6-059",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "tag": "Sample Exam - CLO2",
+    "prompt": "What must the two TCP endpoints do before exchanging data?",
+    "options": [
+      "Agree to establish a connection",
+      "Agree on connection parameters such as sequence numbers and receive window sizes",
+      "Agree to establish a connection and exchange parameters such as sequence numbers and receive window sizes",
+      "Agree to establish a connection, exchange parameters such as sequence numbers and receive window sizes, and agree on rules for closing the connection"
+    ],
+    "correctIndex": 2,
+    "explanation": "During the three-way handshake, the two TCP endpoints agree to establish a connection and exchange initial parameters such as initial sequence numbers and receive window sizes."
+  },
+  {
+    "id": "ptit-ch6-060",
+    "chapterId": 6,
+    "setName": "Sample Exam",
+    "tag": "Sample Exam - CLO2",
+    "prompt": "How many bytes are in a TCP segment header with no options?",
+    "options": [
+      "10",
+      "20",
+      "30",
+      "40"
+    ],
+    "correctIndex": 1,
+    "explanation": "A standard TCP header without options is 20 bytes long."
+  }
+]
