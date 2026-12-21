@@ -1,4 +1,5 @@
-﻿import type { ReactNode } from 'react';
+import { InternetRoute } from './InternetRoute';
+import type { ReactNode } from 'react';
 import type { Lang, SceneId } from '../../types/course';
 import {
   IsoBox,
@@ -27,26 +28,10 @@ export function renderCh1to3Scene(sceneId: SceneId, step: number, lang: Lang): R
     case 'internet-edge-core': {
       if (step === 0) {
         return {
-          metricTitle: vi ? 'CẤU TRÚC' : 'ARCHITECTURE',
-          metricValue: 'Hosts + Links + Switches',
-          caption: vi ? 'Các thiết bị đầu cuối kết nối qua liên kết & bộ chuyển mạch theo chuẩn RFC' : 'End systems connected via communication links and packet switches',
-          body: (
-            <g>
-              <IsoPlate x={380} y={175} w={510} d={215} />
-              <IsoWire x1={165} y1={118} x2={298} y2={176} active />
-              <IsoWire x1={165} y1={232} x2={298} y2={194} active tone="blue" />
-              <IsoWire x1={298} y1={186} x2={462} y2={186} active labelOffsetY={24} label="Core ISP" />
-              <IsoWire x1={462} y1={174} x2={595} y2={118} active tone="green" />
-              <IsoWire x1={462} y1={196} x2={595} y2={232} active />
-              <IsoBox x={150} y={102} w={104} d={46} h={22} active topText="Host A" subText={vi ? 'Máy khách' : 'Client'} />
-              <IsoBox x={150} y={222} w={114} d={48} h={22} topText="IoT / App" subText="Socket API" />
-              <IsoRouter x={298} y={174} active label="Router 1" />
-              <IsoRouter x={462} y={174} active tone="blue" label="Router 2" />
-              <IsoBox x={605} y={102} w={112} d={46} h={26} active tone="green" topText="Web Srv" subText="Data Center" />
-              <IsoBox x={605} y={222} w={120} d={48} h={24} topText="RFC / IETF" subText={vi ? 'Chuẩn giao thức' : 'Open standards'} />
-              <IsoPacket x={385} y={154} label="PKT" />
-            </g>
-          ),
+          metricTitle: vi ? 'ĐƯỜNG ĐI CỦA GÓI TIN' : 'PACKET ROUTE',
+          metricValue: vi ? '2 router · 3 chặng' : '2 routers · 3 hops',
+          caption: vi ? 'Mỗi router đọc địa chỉ đích để chọn chặng tiếp theo.' : 'Each router uses the destination address to choose the next hop.',
+          body: <InternetRoute lang={lang} />,
         };
       }
       if (step === 1) {
@@ -57,23 +42,23 @@ export function renderCh1to3Scene(sceneId: SceneId, step: number, lang: Lang): R
           caption: vi ? 'DSL nối dây riêng tới DSLAM; Cable HFC chia sẻ cáp đồng trục qua FDM tới CMTS' : 'Dedicated copper DSL to DSLAM vs. shared FDM coax Cable HFC to CMTS',
           body: (
             <g>
-              <IsoZone x={52} y={36} w={656} h={124} tone="blue" />
-              <IsoZone x={52} y={170} w={656} h={144} tone="amber" />
-              <IsoWire x1={188} y1={104} x2={380} y2={104} active tone="blue" labelOffsetX={-10} labelOffsetY={-24} label="Dedicated 52M↓" />
+              <IsoZone x={52} y={24} w={656} h={152} tone="blue" />
+              <IsoZone x={52} y={190} w={656} h={172} tone="amber" />
+              <IsoWire x1={188} y1={104} x2={380} y2={104} active tone="blue" labelOffsetX={-10} labelOffsetY={-24} label={vi ? "Dây riêng" : "Dedicated"} />
               <IsoWire x1={380} y1={104} x2={578} y2={104} active tone="blue" />
-              <IsoBox x={136} y={92} w={106} d={46} h={20} active tone="blue" topText="DSL" subText={vi ? 'Modem · Dây riêng' : 'Dedicated Modem'} />
+              <IsoBox x={136} y={92} w={106} d={46} h={20} active tone="blue" device="switch" topText="DSL" />
               <IsoRouter x={380} y={92} r={28} h={18} active tone="blue" label="DSLAM" />
               <IsoBox x={622} y={92} w={106} d={46} h={22} topText="ISP Net" />
               <IsoPacket x={492} y={104} tone="blue" />
 
-              <IsoWire x1={146} y1={214} x2={380} y2={244} active tone="amber" />
-              <IsoWire x1={216} y1={270} x2={380} y2={244} active tone="amber" />
-              <IsoWire x1={380} y1={244} x2={574} y2={244} active tone="amber" labelOffsetX={12} labelOffsetY={-26} label="Shared FDM 1.2G↓" />
-              <IsoBox x={122} y={200} w={92} d={42} h={18} active tone="amber" topText="Home 1" />
-              <IsoBox x={198} y={256} w={92} d={42} h={18} active tone="amber" topText="Home 2" />
-              <IsoRouter x={380} y={232} r={28} h={18} active tone="amber" label="CMTS" />
-              <IsoBox x={622} y={232} w={114} d={48} h={22} topText="Headend" subText="Cable HFC" />
-              <IsoPacket x={306} y={238} tone="amber" />
+              <IsoWire x1={146} y1={254} x2={380} y2={270} active tone="amber" />
+              <IsoWire x1={226} y1={294} x2={380} y2={270} active tone="amber" />
+              <IsoWire x1={380} y1={270} x2={574} y2={270} active tone="amber" labelOffsetX={12} labelOffsetY={-26} label={vi ? "Dùng chung" : "Shared"} />
+              <IsoBox x={122} y={242} w={92} d={42} h={18} active tone="amber" device="client" topText="Home 1" />
+              <IsoBox x={226} y={280} w={92} d={42} h={18} active tone="amber" device="client" topText="Home 2" />
+              <IsoRouter x={380} y={258} r={28} h={18} active tone="amber" label="CMTS" />
+              <IsoBox x={622} y={268} w={114} d={48} h={22} device="server" topText="Headend" />
+              <IsoPacket x={306} y={271} tone="amber" />
             </g>
           ),
         };
@@ -87,13 +72,13 @@ export function renderCh1to3Scene(sceneId: SceneId, step: number, lang: Lang): R
             <g>
               <IsoPlate x={380} y={168} w={540} d={170} />
               <IsoWire x1={212} y1={220} x2={556} y2={220} active labelOffsetY={24} label="R = 100 Mbps" />
-              <IsoBox x={148} y={176} w={116} d={50} h={32} active topText="Host NIC" subText="L = 10 Kbits" />
+              <IsoBox x={148} y={176} w={116} d={50} h={32} active device="switch" topText="Host NIC" subText="L = 10 Kbits" />
               {[0, 1, 2, 3].map((b) => (
                 <IsoBox key={b} x={286 + b * 54} y={180} w={44} d={28} h={14} active={b < 3} tone={b === 0 ? 'accent' : 'blue'} topText={`b${b + 1}`} />
               ))}
               <IsoRouter x={592} y={202} active tone="green" label="First Router" />
               <IsoLabel x={380} y={132} mono size={13}>
-                d_trans = 10,000 bits / 100,000,000 bps = 0.1 ms
+                10 kbit / 100 Mbit/s = 0.1 ms
               </IsoLabel>
             </g>
           ),
@@ -147,9 +132,9 @@ export function renderCh1to3Scene(sceneId: SceneId, step: number, lang: Lang): R
             <g>
               <IsoWire x1={165} y1={215} x2={380} y2={215} active labelOffsetY={-32} label="Hop 1: L/R" />
               <IsoWire x1={380} y1={215} x2={595} y2={215} active tone="green" labelOffsetY={-32} label="Hop 2: L/R" />
-              <IsoBox x={145} y={175} w={92} d={42} h={28} active topText="Source" />
+              <IsoBox x={145} y={175} w={92} d={42} h={28} active device="client" topText="Source" />
               <IsoRouter x={380} y={198} active label="Router + Buffer" />
-              <IsoBox x={605} y={175} w={92} d={42} h={28} active tone="green" topText="Dest" />
+              <IsoBox x={605} y={175} w={92} d={42} h={28} active tone="green" device="client" topText="Dest" />
               <IsoPacket x={265} y={215} />
               <IsoPacket x={495} y={215} tone="green" />
               <IsoLabel x={380} y={125} mono size={12.5}>
@@ -297,7 +282,7 @@ export function renderCh1to3Scene(sceneId: SceneId, step: number, lang: Lang): R
                 <path d="M 60 185 Q 250 183 310 140 Q 340 118 350 38" fill="none" stroke="var(--accent)" strokeWidth="3.2" />
                 <circle cx="335" cy="103.5" r="6" fill="var(--c-red)" filter="url(#iso-glow)" />
                 <text x="364" y="48" fill="var(--ink-strong)" fontSize="11.5" fontWeight="700" fontFamily="var(--font-mono)">La/R = 1</text>
-                <text x="364" y="66" fill="var(--ink-strong)" fontSize="11.5">{vi ? 'Tràn buffer!' : 'Buffer overflow!'}</text>
+                <text x="364" y="74" fill="var(--ink-strong)" fontSize="11.5">{vi ? 'Tràn buffer!' : 'Buffer overflow!'}</text>
                 <text x="240" y="212" textAnchor="middle" fill="var(--ink-strong)" fontSize="11.5" fontFamily="var(--font-mono)">Traffic Intensity (La / R)</text>
                 <text x="28" y="110" textAnchor="middle" fill="var(--ink-strong)" fontSize="11.5" transform="rotate(-90 28 110)">Avg Queue Delay</text>
               </g>
@@ -312,8 +297,8 @@ export function renderCh1to3Scene(sceneId: SceneId, step: number, lang: Lang): R
         caption: vi ? 'Thông lượng đầu-cuối luôn bị bóp chặt bởi liên kết chậm nhất dọc đường đi' : 'End-to-end throughput equals the rate of the slowest bottleneck link',
         body: (
           <g>
-            <IsoBox x={135} y={176} w={86} d={42} h={28} active tone="blue" topText="Server" />
-            <IsoBox x={620} y={176} w={86} d={42} h={28} active tone="green" topText="Client" />
+            <IsoBox x={135} y={176} w={86} d={42} h={28} active tone="blue" device="server" topText="Server" />
+            <IsoBox x={620} y={176} w={86} d={42} h={28} active tone="green" device="client" topText="Client" />
             <rect x="195" y="185" width="120" height="36" rx="8" fill={toneBg('blue')} stroke={toneColor('blue')} strokeWidth="1.5" />
             <rect x="315" y="193" width="125" height="20" rx="6" fill={toneBg('red')} stroke={toneColor('red')} strokeWidth="1.8" />
             <rect x="440" y="182" width="125" height="42" rx="8" fill={toneBg('green')} stroke={toneColor('green')} strokeWidth="1.5" />
@@ -398,12 +383,12 @@ export function renderCh1to3Scene(sceneId: SceneId, step: number, lang: Lang): R
           body: (
             <g>
               <IsoWire x1={164} y1={122} x2={370} y2={198} active tone="red" labelOffsetY={-24} label="DDoS Botnet" />
-              <IsoWire x1={164} y1={266} x2={370} y2={212} active tone="amber" labelOffsetY={28} label="IP Spoof / Sniff" />
+              <IsoWire x1={164} y1={266} x2={370} y2={212} active tone="amber" labelOffsetY={62} label="IP Spoof / Sniff" />
               <IsoWire x1={390} y1={205} x2={595} y2={205} active tone="green" labelOffsetX={4} labelOffsetY={-28} label="Encrypted TLS" />
               <IsoBox x={134} y={96} w={104} d={46} h={22} active tone="red" topText="Botnet" />
               <IsoBox x={134} y={240} w={104} d={46} h={22} active tone="amber" topText="Sniffer" />
-              <IsoBox x={380} y={168} w={112} d={48} h={38} active tone="green" topText="Firewall" subText="Off-by-default" />
-              <IsoBox x={620} y={170} w={114} d={48} h={34} active tone="blue" topText="App Srv" subText="Auth + TLS" />
+              <IsoBox x={380} y={168} w={112} d={48} h={38} active tone="green" device="switch" topText="Firewall" subText="Off-by-default" />
+              <IsoBox x={620} y={170} w={114} d={48} h={34} active tone="blue" device="server" topText="App Srv" subText="Auth + TLS" />
             </g>
           ),
         };
@@ -458,7 +443,7 @@ export function renderCh1to3Scene(sceneId: SceneId, step: number, lang: Lang): R
               <line x1="410" y1="42" x2="410" y2="212" stroke="var(--iso-line)" strokeWidth="2.5" />
               <IsoLabel x={120} y={28}>Client</IsoLabel>
               <IsoLabel x={410} y={28}>Server (:80)</IsoLabel>
-              <IsoWire x1={120} y1={60} x2={410} y2={82} active tone="blue" label="1. TCP SYN" />
+              <IsoWire x1={120} y1={60} x2={410} y2={82} active tone="blue" labelOffsetY={-22} label="1. TCP SYN" />
               <IsoWire x1={410} y1={82} x2={120} y2={106} active tone="blue" label="SYN-ACK (RTT 1)" />
               <IsoWire x1={120} y1={118} x2={410} y2={140} active label="2. HTTP GET" />
               <IsoWire x1={410} y1={144} x2={120} y2={194} active tone="green" label="200 OK + File (RTT 2 + L/R)" />
@@ -477,8 +462,8 @@ export function renderCh1to3Scene(sceneId: SceneId, step: number, lang: Lang): R
               <IsoWire x1={210} y1={165} x2={475} y2={165} active tone="amber" label="Cookie: id=1678" />
               <IsoWire x1={475} y1={225} x2={210} y2={225} active tone="green" label="Set-cookie: 1678" />
               <IsoWire x1={535} y1={195} x2={625} y2={195} active tone="blue" />
-              <IsoBox x={175} y={168} w={110} d={46} h={34} active tone="amber" topText="Browser" subText="cookie.txt: 1678" />
-              <IsoBox x={495} y={168} w={106} d={46} h={34} active topText="Web Srv" />
+              <IsoBox x={175} y={168} w={110} d={46} h={34} active tone="amber" device="client" topText="Browser" subText="cookie.txt: 1678" />
+              <IsoBox x={495} y={168} w={106} d={46} h={34} active device="server" topText="Web Srv" />
               <IsoRouter x={635} y={182} active tone="blue" label="Back-end DB" />
             </g>
           ),
@@ -491,11 +476,11 @@ export function renderCh1to3Scene(sceneId: SceneId, step: number, lang: Lang): R
         caption: vi ? 'Proxy cục bộ (40% hit rate) cắt 40% tải đường ra Internet và kiểm tra tươi bằng 304 Not Modified' : 'Local proxy (40% hit rate) cuts access link utilization from 97% to 58% with Conditional GET 304',
         body: (
           <g>
-            <IsoWire x1={155} y1={210} x2={365} y2={210} active tone="green" labelOffsetY={68} label="LAN 1 Gbps (40% Hit)" />
-            <IsoWire x1={365} y1={210} x2={595} y2={210} active labelOffsetY={68} label="1.54M Link (Util 0.58)" />
-            <IsoBox x={138} y={174} w={100} d={46} h={26} active tone="green" topText="Clients" />
-            <IsoBox x={368} y={168} w={122} d={50} h={32} active tone="green" topText="Proxy" subText="Cache · 304" />
-            <IsoBox x={604} y={172} w={118} d={48} h={30} active topText="Origin" subText="RTT = 2 s" />
+            <IsoWire x1={155} y1={210} x2={365} y2={210} active tone="green" labelOffsetY={100} label="LAN · 40% hit" />
+            <IsoWire x1={365} y1={210} x2={595} y2={210} active labelOffsetY={100} label="1.54 Mbps · 0.58" />
+            <IsoBox x={138} y={174} w={100} d={46} h={26} active tone="green" device="client" topText="Clients" />
+            <IsoBox x={368} y={168} w={122} d={50} h={32} active tone="green" device="server" topText="Proxy" subText="Cache · 304" />
+            <IsoBox x={604} y={172} w={118} d={48} h={30} active device="server" topText="Origin" subText="RTT = 2 s" />
             <IsoPacket x={252} y={210} tone="green" />
           </g>
         ),
@@ -511,10 +496,10 @@ export function renderCh1to3Scene(sceneId: SceneId, step: number, lang: Lang): R
           caption: vi ? 'FTP mở riêng kênh điều khiển bền vững (port 21) và kênh truyền file mới cho mỗi file (port 20)' : 'FTP separates persistent TCP control (port 21) from per-file data connections (port 20)',
           body: (
             <g>
-              <IsoWire x1={218} y1={162} x2={540} y2={162} active tone="blue" labelOffsetY={-42} label="Control TCP :21 (USER/RETR)" />
-              <IsoWire x1={218} y1={242} x2={540} y2={242} active labelOffsetY={24} label="Data TCP :20 (File bytes)" />
-              <IsoBox x={174} y={172} w={124} d={50} h={36} active tone="blue" topText="FTP Client" />
-              <IsoBox x={582} y={172} w={124} d={50} h={36} active topText="FTP Server" subText="Stateful" />
+              <IsoWire x1={218} y1={162} x2={540} y2={162} active tone="blue" labelOffsetY={-42} label="Control · TCP :21" />
+              <IsoWire x1={218} y1={242} x2={540} y2={242} active labelOffsetY={24} label="Data · TCP :20" />
+              <IsoBox x={174} y={172} w={124} d={50} h={36} active tone="blue" device="client" topText="FTP Client" />
+              <IsoBox x={582} y={172} w={124} d={50} h={36} active device="server" topText="FTP Server" subText="Stateful" />
               <IsoPacket x={375} y={162} label="CMD" tone="blue" />
               <IsoPacket x={425} y={242} label="FILE" />
             </g>
@@ -531,10 +516,10 @@ export function renderCh1to3Scene(sceneId: SceneId, step: number, lang: Lang): R
               <IsoWire x1={128} y1={205} x2={284} y2={205} active tone="blue" labelOffsetX={-12} labelOffsetY={-68} label="Submit" />
               <IsoWire x1={284} y1={205} x2={478} y2={205} active labelOffsetY={-48} label="SMTP :25" />
               <IsoWire x1={478} y1={205} x2={644} y2={205} active tone="green" labelOffsetX={12} labelOffsetY={-68} label="IMAP" />
-              <IsoBox x={106} y={174} w={104} d={46} h={24} topText="Alice UA" />
-              <IsoBox x={284} y={170} w={116} d={48} h={30} active topText="Alice Srv" subText="Out Queue" />
-              <IsoBox x={478} y={170} w={112} d={48} h={30} active tone="green" topText="Bob Srv" subText="Mailbox" />
-              <IsoBox x={652} y={174} w={100} d={46} h={24} active tone="green" topText="Bob UA" />
+              <IsoBox x={106} y={174} w={104} d={46} h={24} device="client" topText="Alice UA" />
+              <IsoBox x={284} y={170} w={116} d={48} h={30} active device="server" topText="Alice Srv" subText="Out Queue" />
+              <IsoBox x={478} y={170} w={112} d={48} h={30} active tone="green" device="server" topText="Bob Srv" subText="Mailbox" />
+              <IsoBox x={652} y={174} w={100} d={46} h={24} active tone="green" device="client" topText="Bob UA" />
               <IsoPacket x={382} y={205} label="MAIL" />
             </g>
           ),
@@ -550,7 +535,7 @@ export function renderCh1to3Scene(sceneId: SceneId, step: number, lang: Lang): R
             <IsoWire x1={224} y1={205} x2={342} y2={205} active labelOffsetY={-18} label="PUSH" />
             <IsoWire x1={444} y1={205} x2={560} y2={205} active tone="blue" labelOffsetY={-18} label="PULL" />
             <IsoBox x={168} y={170} w={116} d={48} h={30} active topText="SMTP" subText="HELO → DATA → ." />
-            <IsoBox x={392} y={170} w={118} d={48} h={30} active tone="green" topText="Mailbox" subText="Folders on Srv" />
+            <IsoBox x={392} y={170} w={118} d={48} h={30} active tone="green" device="server" topText="Mailbox" subText="Folders on Srv" />
             <IsoBox x={612} y={170} w={122} d={48} h={30} active tone="blue" topText="IMAP / Web" subText="Pull Access" />
           </g>
         ),
@@ -566,17 +551,17 @@ export function renderCh1to3Scene(sceneId: SceneId, step: number, lang: Lang): R
           caption: vi ? 'Phân cấp 3 tầng phân tán tránh điểm lỗi đơn SPOF và gánh hàng nghìn tỷ truy vấn/ngày' : 'Distributed 3-tier hierarchy prevents single points of failure at global scale',
           body: (
             <g>
-              <IsoWire x1={380} y1={108} x2={200} y2={192} active tone="blue" />
-              <IsoWire x1={380} y1={108} x2={380} y2={192} active />
-              <IsoWire x1={380} y1={108} x2={560} y2={192} active tone="blue" />
-              <IsoWire x1={380} y1={208} x2={285} y2={288} active tone="green" />
-              <IsoWire x1={380} y1={208} x2={480} y2={288} active tone="green" />
-              <IsoBox x={380} y={66} w={132} d={48} h={20} active topText="Root DNS" subText="13 logical" />
-              <IsoBox x={195} y={172} w={118} d={46} h={20} active tone="blue" topText=".edu TLD" />
-              <IsoBox x={380} y={172} w={118} d={46} h={20} active topText=".com TLD" />
-              <IsoBox x={565} y={172} w={118} d={46} h={20} active tone="blue" topText=".vn TLD" />
-              <IsoBox x={285} y={266} w={134} d={48} h={18} active tone="green" topText="google.com" subText="Auth NS" />
-              <IsoBox x={480} y={266} w={134} d={48} h={18} active tone="green" topText="amazon.com" subText="Auth NS" />
+              <IsoWire x1={380} y1={58} x2={200} y2={192} active tone="blue" />
+              <IsoWire x1={380} y1={58} x2={380} y2={192} active />
+              <IsoWire x1={380} y1={58} x2={560} y2={192} active tone="blue" />
+              <IsoWire x1={380} y1={208} x2={285} y2={310} active tone="green" />
+              <IsoWire x1={380} y1={208} x2={480} y2={310} active tone="green" />
+              <IsoBox x={380} y={26} w={132} d={48} h={20} active device="dns" topText="Root DNS" />
+              <IsoBox x={195} y={172} w={118} d={46} h={20} active tone="blue" device="dns" topText=".edu TLD" />
+              <IsoBox x={380} y={172} w={118} d={46} h={20} active device="dns" topText=".com TLD" />
+              <IsoBox x={565} y={172} w={118} d={46} h={20} active tone="blue" device="dns" topText=".vn TLD" />
+              <IsoBox x={285} y={310} w={134} d={48} h={18} active tone="green" device="dns" topText="google.com" />
+              <IsoBox x={480} y={310} w={134} d={48} h={18} active tone="green" device="dns" topText="amazon.com" />
             </g>
           ),
         };
@@ -588,15 +573,15 @@ export function renderCh1to3Scene(sceneId: SceneId, step: number, lang: Lang): R
           caption: vi ? 'Local DNS thực hiện các truy vấn lặp (Iterated) và cache địa chỉ TLD theo TTL' : 'Local DNS runs iterated referrals and caches TLD answers until TTL expires',
           body: (
             <g>
-              <IsoWire x1={135} y1={245} x2={295} y2={245} active labelOffsetY={60} label="1. Query / 8. IP" />
+              <IsoWire x1={135} y1={245} x2={295} y2={245} active labelOffsetY={93} label="1. Query / 8. IP" />
               <IsoWire x1={295} y1={225} x2={495} y2={105} active tone="blue" label="2–3. Root" />
               <IsoWire x1={295} y1={245} x2={545} y2={205} active tone="amber" labelOffsetY={-28} label="4–5. TLD" />
               <IsoWire x1={295} y1={262} x2={545} y2={295} active tone="green" label="6–7. Auth" />
-              <IsoBox x={125} y={210} w={88} d={40} h={24} active topText="Host" />
+              <IsoBox x={125} y={210} w={88} d={40} h={24} active device="client" topText="Host" />
               <IsoRouter x={295} y={232} active label="Local DNS" />
-              <IsoBox x={525} y={76} w={104} d={38} h={20} active tone="blue" topText="Root DNS" />
-              <IsoBox x={565} y={174} w={104} d={38} h={20} active tone="amber" topText="TLD DNS" />
-              <IsoBox x={565} y={268} w={104} d={38} h={20} active tone="green" topText="Auth DNS" />
+              <IsoBox x={525} y={76} w={104} d={38} h={20} active tone="blue" device="dns" topText="Root DNS" />
+              <IsoBox x={565} y={174} w={104} d={38} h={20} active tone="amber" device="dns" topText="TLD DNS" />
+              <IsoBox x={565} y={268} w={104} d={38} h={20} active tone="green" device="dns" topText="Auth DNS" />
               <IsoPacket x={425} y={226} tone="amber" />
             </g>
           ),
@@ -636,10 +621,10 @@ export function renderCh1to3Scene(sceneId: SceneId, step: number, lang: Lang): R
               <IsoWire x1={220} y1={235} x2={540} y2={235} active tone="green" labelOffsetY={-42} label="Peer ↔ Peer (u_i)" />
               <IsoWire x1={220} y1={235} x2={380} y2={295} active tone="green" />
               <IsoWire x1={540} y1={235} x2={380} y2={295} active tone="green" />
-              <IsoBox x={380} y={80} w={128} d={48} h={24} active topText="Origin u_s" />
-              <IsoBox x={215} y={204} w={100} d={44} h={22} active tone="green" topText="Peer 1" />
-              <IsoBox x={545} y={204} w={100} d={44} h={22} active tone="green" topText="Peer 2" />
-              <IsoBox x={380} y={266} w={100} d={44} h={22} active tone="blue" topText="Peer 3" />
+              <IsoBox x={380} y={64} w={128} d={48} h={24} active device="server" topText="Origin u_s" />
+              <IsoBox x={215} y={204} w={100} d={44} h={22} active tone="green" device="client" topText="Peer 1" />
+              <IsoBox x={545} y={204} w={100} d={44} h={22} active tone="green" device="client" topText="Peer 2" />
+              <IsoBox x={380} y={304} w={100} d={44} h={22} active tone="blue" device="client" topText="Peer 3" />
               <IsoPacket x={380} y={235} label="256KB" tone="green" />
             </g>
           ),
@@ -653,10 +638,10 @@ export function renderCh1to3Scene(sceneId: SceneId, step: number, lang: Lang): R
           body: (
             <g>
               <IsoWire x1={380} y1={195} x2={185} y2={125} active tone="green" label="Unchoked #1" />
-              <IsoWire x1={380} y1={195} x2={185} y2={265} active tone="green" label="Unchoked #2" />
+              <IsoWire x1={380} y1={195} x2={185} y2={265} active tone="green" labelOffsetX={-26} labelOffsetY={22} label="Unchoked #2" />
               <IsoWire x1={380} y1={195} x2={575} y2={125} active tone="amber" label="30s Opt Probe" />
               <IsoWire x1={380} y1={195} x2={575} y2={265} dashed label="Choked" />
-              <IsoRouter x={380} y={182} active label="Alice (Peer)" />
+              <IsoRouter x={380} y={182} active label="Alice" />
               <IsoBox x={165} y={96} w={106} d={44} h={20} active tone="green" topText="Fast P1" />
               <IsoBox x={165} y={236} w={106} d={44} h={20} active tone="green" topText="Fast P2" />
               <IsoBox x={595} y={96} w={118} d={46} h={20} active tone="amber" topText="Random P5" />
@@ -673,10 +658,10 @@ export function renderCh1to3Scene(sceneId: SceneId, step: number, lang: Lang): R
           caption: vi ? 'Client tự chọn bitrate (360p/720p/4K) theo băng thông và dùng bộ đệm chống giật (jitter)' : 'DASH clients adapt chunk bitrates from the manifest while buffering against network jitter',
           body: (
             <g>
-              <IsoWire x1={185} y1={205} x2={385} y2={205} active tone="blue" labelOffsetY={68} label="Manifest + Chunks" />
-              <IsoWire x1={385} y1={205} x2={595} y2={205} active tone="green" labelOffsetY={68} label="Smooth 24fps" />
+              <IsoWire x1={185} y1={205} x2={385} y2={205} active tone="blue" labelOffsetY={100} label="Manifest + Chunks" />
+              <IsoWire x1={385} y1={205} x2={595} y2={205} active tone="green" labelOffsetY={100} label="Smooth 24fps" />
               <IsoStack x={156} y={236} w={122} stepY={36} activeIndices={[2]} layers={[{ label: '360p (Low)' }, { label: '720p (Med)', tone: 'blue' }, { label: '4K (High)', tone: 'accent' }]} />
-              <IsoBox x={385} y={172} w={124} d={48} h={30} active tone="blue" topText="CDN Edge" subText="Enter-Deep / POP" />
+              <IsoBox x={385} y={172} w={124} d={48} h={30} active tone="blue" device="server" topText="CDN Edge" subText="Enter-Deep / POP" />
               <IsoBox x={600} y={172} w={122} d={48} h={30} active tone="green" topText="Playout" subText="Buffer (Jitter)" />
             </g>
           ),
@@ -689,11 +674,11 @@ export function renderCh1to3Scene(sceneId: SceneId, step: number, lang: Lang): R
         caption: vi ? 'UDP dùng 1 socket không bắt tay; TCP dùng welcoming socket gọi accept() sinh pipe riêng' : 'UDP uses one connectionless socket; TCP welcoming socket spawns a dedicated connectionSocket',
         body: (
           <g>
-            <IsoBox x={175} y={118} w={128} d={48} h={24} active tone="amber" topText="UDP Client" />
+            <IsoBox x={175} y={118} w={128} d={48} h={24} active tone="amber" device="client" topText="UDP Client" />
             <IsoWire x1={242} y1={146} x2={516} y2={146} active tone="amber" label="sendto() / recvfrom()" />
             <IsoBox x={575} y={118} w={128} d={48} h={24} active tone="amber" topText="UDP :12000" />
 
-            <IsoBox x={175} y={234} w={128} d={48} h={24} active tone="blue" topText="TCP Client" />
+            <IsoBox x={175} y={234} w={128} d={48} h={24} active tone="blue" device="client" topText="TCP Client" />
             <IsoWire x1={242} y1={262} x2={516} y2={262} active tone="blue" label="connect() → accept() pipe" />
             <IsoBox x={575} y={234} w={134} d={48} h={24} active tone="blue" topText="connSocket" />
           </g>
@@ -777,8 +762,8 @@ export function renderCh1to3Scene(sceneId: SceneId, step: number, lang: Lang): R
             <g>
               <IsoWire x1={210} y1={165} x2={545} y2={165} active tone="blue" labelOffsetY={-30} label="pkt0 (seq=0)" />
               <IsoWire x1={545} y1={214} x2={210} y2={214} active tone="green" labelOffsetY={24} label="ACK0 (dup = NAK)" />
-              <IsoBox x={175} y={168} w={106} d={46} h={34} active tone="blue" topText="Sender" subText="FSM 0 ↔ 1" />
-              <IsoBox x={580} y={168} w={106} d={46} h={34} active tone="green" topText="Receiver" subText="Discard dup" />
+              <IsoBox x={175} y={168} w={106} d={46} h={34} active tone="blue" device="client" topText="Sender" subText="FSM 0 ↔ 1" />
+              <IsoBox x={580} y={168} w={106} d={46} h={34} active tone="green" device="client" topText="Receiver" subText="Discard dup" />
               <IsoPacket x={380} y={165} tone="blue" />
             </g>
           ),
@@ -793,13 +778,13 @@ export function renderCh1to3Scene(sceneId: SceneId, step: number, lang: Lang): R
           body: (
             <g transform="translate(105, 96)">
               <rect width="550" height="190" rx="14" fill="var(--surface)" stroke="var(--card-line)" strokeWidth="1.4" />
-              <text x="24" y="34" fill="var(--ink-strong)" fontSize="13" fontWeight="700">1 Gbps Link · RTT = 30 ms · L = 8000 bits</text>
+              <text x="24" y="34" fill="var(--ink-strong)" fontSize="13" fontWeight="700">1 Gbps · RTT = 30 ms · L = 8000 bits</text>
               <rect x="24" y="56" width="12" height="44" rx="3" fill="var(--accent)" />
               <rect x="38" y="56" width="488" height="44" rx="6" fill="var(--surface-sunken)" stroke="var(--c-red)" strokeDasharray="5 5" />
               <text x="282" y="83" textAnchor="middle" fill="var(--ink-strong)" fontSize="12" fontWeight="700" fontFamily="var(--font-mono)">
-                IDLE WAITING FOR ACK (30 ms vs 0.008 ms send!)
+                ACK · 30 ms / 0.008 ms
               </text>
-              <text x="24" y="138" fill="var(--ink-strong)" fontSize="12">With Pipelining (N = 3 packets in flight): 3× utilization</text>
+              <text x="24" y="138" fill="var(--ink-strong)" fontSize="12">Pipelining · N = 3 → 3×</text>
               {[0, 1, 2].map((k) => (
                 <rect key={k} x={24 + k * 18} y="150" width="14" height="22" rx="3" fill="var(--c-green)" />
               ))}
@@ -819,7 +804,7 @@ export function renderCh1to3Scene(sceneId: SceneId, step: number, lang: Lang): R
               {[0, 1, 2, 3, 4, 5, 6, 7].map((n) => (
                 <g key={n} transform={`translate(${12 + n * 68}, 36)`}>
                   <rect width="54" height="56" rx="8" fill={n < 2 ? toneBg('green') : n === 2 ? toneBg('red') : n < 6 ? 'var(--surface)' : 'var(--surface-sunken)'} stroke={n < 2 ? toneColor('green') : n === 2 ? toneColor('red') : 'var(--card-line)'} strokeWidth="1.5" />
-                  <text x="27" y="33" textAnchor="middle" fill="var(--ink-strong)" fontSize="13" fontWeight="700" fontFamily="var(--font-mono)">P{n}</text>
+                  <text x="27" y="24" textAnchor="middle" fill="var(--ink-strong)" fontSize="13" fontWeight="700" fontFamily="var(--font-mono)">P{n}</text>
                   <text x="27" y="49" textAnchor="middle" fill="var(--ink-strong)" fontSize="11.5">{n < 2 ? 'ACK' : n === 2 ? 'LOST' : n < 6 ? 'SENT' : 'WAIT'}</text>
                 </g>
               ))}
@@ -839,7 +824,7 @@ export function renderCh1to3Scene(sceneId: SceneId, step: number, lang: Lang): R
             {[0, 1, 2, 3, 4, 5, 6, 7].map((n) => (
               <g key={n} transform={`translate(${12 + n * 68}, 36)`}>
                 <rect width="54" height="56" rx="8" fill={n < 2 ? toneBg('green') : n === 2 ? toneBg('red') : n === 3 || n === 4 ? toneBg('blue') : 'var(--surface-sunken)'} stroke={n === 2 ? toneColor('red') : n === 3 || n === 4 ? toneColor('blue') : 'var(--card-line)'} strokeWidth="1.5" />
-                <text x="27" y="33" textAnchor="middle" fill="var(--ink-strong)" fontSize="13" fontWeight="700" fontFamily="var(--font-mono)">P{n}</text>
+                <text x="27" y="24" textAnchor="middle" fill="var(--ink-strong)" fontSize="13" fontWeight="700" fontFamily="var(--font-mono)">P{n}</text>
                 <text x="27" y="49" textAnchor="middle" fill="var(--ink-strong)" fontSize="11.5">{n < 2 ? 'DELIV' : n === 2 ? 'MISS' : n < 5 ? 'BUF' : 'WAIT'}</text>
               </g>
             ))}
@@ -856,7 +841,7 @@ export function renderCh1to3Scene(sceneId: SceneId, step: number, lang: Lang): R
           metricTone: 'blue',
           caption: vi ? 'Seq# là chỉ số byte đầu của segment; Ack# là byte kế tiếp bên nhận mong đợi (tích lũy)' : 'Seq# marks the first payload byte; cumulative Ack# names the next expected byte',
           body: (
-            <g transform="translate(120, 74)">
+            <g className="tcp-header" transform="translate(120, 74)">
               <rect width="520" height="236" rx="14" fill="var(--surface)" stroke="var(--card-line)" strokeWidth="1.4" />
               <rect x="20" y="20" width="236" height="36" rx="6" fill={toneBg('blue')} stroke={toneColor('blue')} />
               <rect x="264" y="20" width="236" height="36" rx="6" fill={toneBg('blue')} stroke={toneColor('blue')} />
@@ -864,13 +849,13 @@ export function renderCh1to3Scene(sceneId: SceneId, step: number, lang: Lang): R
               <rect x="20" y="108" width="480" height="36" rx="6" fill={toneBg('green')} stroke={toneColor('green')} />
               <rect x="20" y="152" width="236" height="36" rx="6" fill={toneBg('purple')} stroke={toneColor('purple')} />
               <rect x="264" y="152" width="236" height="36" rx="6" fill={toneBg('amber')} stroke={toneColor('amber')} />
-              <IsoLabel x={138} y={43} mono size={11.5}>Src Port (16b)</IsoLabel>
-              <IsoLabel x={382} y={43} mono size={11.5}>Dest Port (16b)</IsoLabel>
-              <IsoLabel x={260} y={87} mono size={12}>Sequence Number (32 bits — Byte Stream Offset)</IsoLabel>
-              <IsoLabel x={260} y={131} mono size={12}>Acknowledgement Number (32 bits — Next Expected)</IsoLabel>
+              <IsoLabel x={138} y={43} mono size={15}>Src Port (16b)</IsoLabel>
+              <IsoLabel x={382} y={43} mono size={15}>Dest Port (16b)</IsoLabel>
+              <IsoLabel x={260} y={87} mono size={12}>Sequence Number (32 bits)</IsoLabel>
+              <IsoLabel x={260} y={131} mono size={12}>Acknowledgement Number (32 bits)</IsoLabel>
               <IsoLabel x={138} y={175} mono size={11.5}>Flags: U A P R S F</IsoLabel>
-              <IsoLabel x={382} y={175} mono size={11.5}>Receive Window rwnd (16b)</IsoLabel>
-              <IsoLabel x={260} y={214} muted size={11.5}>Checksum (16b) · Urgent Ptr · Options · Data</IsoLabel>
+              <IsoLabel x={382} y={175} mono size={11.5}>rwnd (16 bits)</IsoLabel>
+              <IsoLabel x={260} y={214} muted size={11.5}>Checksum · Urgent Ptr · Options · Data</IsoLabel>
             </g>
           ),
         };
@@ -904,7 +889,7 @@ export function renderCh1to3Scene(sceneId: SceneId, step: number, lang: Lang): R
             <g>
               <IsoWire x1={225} y1={172} x2={505} y2={172} active label="Data Segments" />
               <IsoWire x1={505} y1={232} x2={225} y2={232} active tone="green" label="Header: rwnd = 1800 B" />
-              <IsoBox x={175} y={174} w={126} d={50} h={34} active topText="TCP Sender" subText="Cap ≤ rwnd" />
+              <IsoBox x={175} y={174} w={126} d={50} h={34} active device="client" topText="TCP Sender" subText="Cap ≤ rwnd" />
               <g transform="translate(505, 118)">
                 <rect width="142" height="148" rx="10" fill="var(--surface)" stroke={toneColor('green')} strokeWidth="1.6" />
                 <rect x="12" y="16" width="118" height="58" rx="6" fill={toneBg('green')} stroke={toneColor('green')} strokeDasharray="4 3" />
@@ -920,17 +905,21 @@ export function renderCh1to3Scene(sceneId: SceneId, step: number, lang: Lang): R
         metricTitle: '3-WAY HANDSHAKE',
         metricValue: 'SYN → SYN-ACK → ACK',
         metricTone: 'blue',
-        caption: vi ? 'Đồng bộ số thứ tự khởi tạo x, y trong 3 bước và đóng an toàn 4 bước qua TIMED_WAIT (2×MSL)' : 'Synchronizes initial sequence numbers x & y in 3 steps; closes cleanly in 4 steps with 2×MSL TIMED_WAIT',
+        caption: vi ? 'Đồng bộ số thứ tự khởi tạo x, y trong 3 bước và đóng an toàn 4 bước qua TIME_WAIT (2×MSL)' : 'Synchronizes initial sequence numbers x & y in 3 steps; closes cleanly in 4 steps with 2×MSL TIME_WAIT',
         body: (
-          <g transform="translate(115, 76)">
-            <rect width="530" height="236" rx="14" fill="var(--surface)" stroke="var(--card-line)" strokeWidth="1.4" />
-            <line x1="120" y1="40" x2="120" y2="214" stroke="var(--iso-line)" strokeWidth="2.5" />
-            <line x1="410" y1="40" x2="410" y2="214" stroke="var(--iso-line)" strokeWidth="2.5" />
-            <IsoLabel x={120} y={26}>Client</IsoLabel>
-            <IsoLabel x={410} y={26}>Server</IsoLabel>
-            <IsoWire x1={120} y1={62} x2={410} y2={92} active label="1. SYN=1, Seq=x" />
-            <IsoWire x1={410} y1={108} x2={120} y2={140} active tone="blue" label="2. SYN=1, Seq=y, ACK=x+1" />
-            <IsoWire x1={120} y1={158} x2={410} y2={190} active tone="green" label="3. ACK=y+1 (ESTAB)" />
+          <g className="tcp-sequence">
+            <IsoBox x={192} y={54} w={102} d={40} h={15} device="client" topText="Client" />
+            <IsoBox x={568} y={54} w={102} d={40} h={15} device="server" topText="Server" />
+            {[192, 568].map(x => <path key={x} d={`M${x} 120v225`} stroke="var(--iso-line)" strokeWidth="3" />)}
+            {['SYN · seq=x', 'SYN-ACK · seq=y, ack=x+1', 'ACK · ack=y+1'].map((label, i) => (
+              <g key={label} transform={`translate(0 ${146 + i * 78})`}>
+                <g transform={i === 1 ? 'translate(760 0) scale(-1 1)' : undefined}>
+                  <path d="M192 0L568 30" className="iso-wire-flow" strokeDasharray="19 5" stroke={i === 1 ? 'var(--c-blue)' : 'var(--accent)'} strokeWidth="4" />
+                  <path d="M568 30l-18 -11v18Z" fill="var(--ink)" />
+                </g>
+                <IsoLabel x={380} y={-3} size={18} mono>{label}</IsoLabel>
+              </g>
+            ))}
           </g>
         ),
       };
@@ -947,7 +936,7 @@ export function renderCh1to3Scene(sceneId: SceneId, step: number, lang: Lang): R
             <g>
               <IsoWire x1={140} y1={205} x2={342} y2={205} active labelOffsetY={-24} label="Consumes Hop 1" />
               <IsoWire x1={342} y1={205} x2={582} y2={205} active tone="red" labelOffsetY={-38} label="DROPPED at R2!" />
-              <IsoBox x={128} y={172} w={100} d={46} h={26} active topText="Host A" />
+              <IsoBox x={128} y={172} w={100} d={46} h={26} active device="client" topText="Host A" />
               <IsoRouter x={342} y={190} active label="Router 1" />
               <IsoRouter x={592} y={190} active tone="red" label="R2 (Full!)" />
               <IsoPacket x={462} y={205} tone="red" />
@@ -986,7 +975,7 @@ export function renderCh1to3Scene(sceneId: SceneId, step: number, lang: Lang): R
                   <text x="416" y="184" fill="var(--ink-strong)" fontSize="11.5" fontWeight="700">Tahoe (1 MSS)</text>
                 </>
               )}
-              <text x="285" y="218" textAnchor="middle" fill="var(--ink-strong)" fontSize="11.5" fontFamily="var(--font-mono)">Transmission Rounds (RTT)</text>
+              <text x="285" y="218" textAnchor="middle" fill="var(--ink-strong)" fontSize="11.5" fontFamily="var(--font-mono)">RTT</text>
             </g>
           ),
         };

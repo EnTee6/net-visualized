@@ -217,7 +217,7 @@ export const CHAPTER_3_LESSONS: Lesson[] = [
       { vi: 'Hiểu ý nghĩa số thứ tự theo Byte (Seq #) và ACK tích lũy (next expected byte) của TCP', en: 'Interpret TCP byte-stream sequence numbers and cumulative ACK numbers' },
       { vi: 'Tính chính xác EstimatedRTT, DevRTT và TimeoutInterval theo EWMA', en: 'Compute EstimatedRTT, DevRTT, and TimeoutInterval using EWMA' },
       { vi: 'Giải thích cơ chế Fast Retransmit (3 duplicate ACKs) và Flow Control (rwnd)', en: 'Explain Triple-Dup-ACK Fast Retransmit and rwnd Flow Control' },
-      { vi: 'Nắm trọn 3-way Handshake (SYN/SYN-ACK/ACK) và 4-way Closing (FIN/TIMED_WAIT)', en: 'Trace the 3-way handshake and 4-way connection teardown' },
+      { vi: 'Nắm trọn 3-way Handshake (SYN/SYN-ACK/ACK) và 4-way Closing (FIN/TIME_WAIT)', en: 'Trace the 3-way handshake and 4-way connection teardown' },
     ],
     steps: [
       {
@@ -296,7 +296,7 @@ export const CHAPTER_3_LESSONS: Lesson[] = [
               { title: { vi: 'Mở 1: SYN=1, Seq=x', en: 'Open 1: SYN=1, Seq=x' }, detail: { vi: 'Client gửi SYN, chuyển sang trạng thái SYN_SENT.', en: 'Client sends SYN, enters SYN_SENT.' } },
               { title: { vi: 'Mở 2: SYN=1, Seq=y, ACK=x+1', en: 'Open 2: SYN=1, Seq=y, ACK=x+1' }, detail: { vi: 'Server cấp phát buffer, chuyển sang SYN_RCVD.', en: 'Server allocates buffers, enters SYN_RCVD.' } },
               { title: { vi: 'Mở 3: ACK=y+1 (+ dữ liệu)', en: 'Open 3: ACK=y+1 (+ optional data)' }, detail: { vi: 'Cả hai vào ESTABLISHED và sẵn sàng truyền dữ liệu.', en: 'Both sides enter ESTABLISHED.' } },
-              { title: { vi: 'Đóng 4 bước: FIN → ACK → FIN → ACK', en: '4-Way Close: FIN → ACK → FIN → ACK' }, detail: { vi: 'Client chờ TIMED_WAIT (2×MSL) để đảm bảo ACK cuối không bị mất trước khi CLOSED.', en: 'Client waits 2×MSL in TIMED_WAIT before CLOSED in case final ACK is lost.' } },
+              { title: { vi: 'Đóng 4 bước: FIN → ACK → FIN → ACK', en: '4-Way Close: FIN → ACK → FIN → ACK' }, detail: { vi: 'Client chờ TIME_WAIT (2×MSL) để đảm bảo ACK cuối không bị mất trước khi CLOSED.', en: 'Client waits 2×MSL in TIME_WAIT before CLOSED in case final ACK is lost.' } },
             ],
           },
         ],

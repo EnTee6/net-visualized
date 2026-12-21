@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react';
-import { CheckCircle2, Circle } from 'lucide-react';
+import { CheckCircle2, Circle, Target } from 'lucide-react';
 import type { BiText, Lang, Lesson, LessonStep, StepBlock, StepKind } from '../types/course';
 
 const KIND_LABELS: Record<StepKind, BiText> = {
@@ -127,7 +127,7 @@ export function StepCard({ lesson, step, stepIndex, maxReachedStep, lang }: Step
 
   return (
     <aside ref={railRef} className="rail" aria-label={lang === 'vi' ? 'Giải thích từng bước' : 'Step explanation'}>
-      <article className="card">
+      <article key={stepIndex} className="card">
         <div className="step-card__meta">
           <span className="tabular">
             {lang === 'vi'
@@ -156,7 +156,7 @@ export function StepCard({ lesson, step, stepIndex, maxReachedStep, lang }: Step
 
       <section className="card" aria-label={lang === 'vi' ? 'Mục tiêu bài học' : 'Learning objectives'}>
         <div className="objectives-card__head">
-          <span>{lang === 'vi' ? 'Bạn sẽ nắm vững' : "You'll learn"}</span>
+          <span className="objective-heading"><Target size={17} aria-hidden="true" />{lang === 'vi' ? 'Bạn sẽ nắm vững' : "You'll learn"}</span>
           <span className="tabular" style={{ color: 'var(--ink-muted)', fontWeight: 600 }}>
             {reachedObjectives.size}/{lesson.objectives.length}
           </span>

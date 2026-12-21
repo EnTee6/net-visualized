@@ -15,6 +15,8 @@ export function IsometricStage({
   lang: Lang;
 }) {
   const [zoomed, setZoomed] = useState(false);
+  const [compact, setCompact] = useState(false);
+  const drawing = useRef<SVGGElement>(null);
   const viewport = useRef<HTMLDivElement>(null);
   useLayoutEffect(() => {
     const el = viewport.current;
@@ -24,10 +26,34 @@ export function IsometricStage({
     return () => cancelAnimationFrame(frame);
   }, [zoomed, stepIndex]);
   const ZoomIcon = zoomed ? ZoomOut : ZoomIn;
+  useLayoutEffect(() => {
+    const el = viewport.current;
+    if (!el) return;
+    const observer = new ResizeObserver(() => setCompact(el.clientWidth <= 520));
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
   const safeStep = Math.max(0, Math.floor(stepIndex));
   const scene =
     renderCh1to3Scene(sceneId, safeStep, lang) ??
-    renderCh4to5Scene(sceneId, safeStep, lang);
+    renderCh4to5Scene(sceneId, safeStep, lang, compact && !zoomed);
+
+  useLayoutEffect(() => {
+    const group = drawing.current;
+    const svg = group?.ownerSVGElement;
+    if (!group || !svg) return;
+    const fit = () => {
+      const box = group.getBBox();
+      // Keep compact diagrams readable without stretching tall scenes beyond the lesson.
+      const width = Math.max(box.width + 32, (box.height + 32) * (compact && !zoomed ? 0.85 : 1.55));
+      const height = Math.max(box.height + 32, width / 2.1);
+      svg.setAttribute('viewBox', [box.x + (box.width - width) / 2, box.y + (box.height - height) / 2, width, height].join(' '));
+    };
+    fit();
+    const observer = new ResizeObserver(fit);
+    observer.observe(group);
+    return () => observer.disconnect();
+  }, [sceneId, safeStep, lang, compact, zoomed]);
 
   if (!scene) {
     return (
@@ -83,7 +109,7 @@ export function IsometricStage({
 
           <rect width="760" height="400" fill="url(#iso-grid)" mask="url(#iso-mask)" />
 
-          <g key={`${sceneId}-${safeStep}`}>{scene.body}</g>
+          <g ref={drawing} key={`${sceneId}-${safeStep}`}>{scene.body}</g>
         </svg>
       </div>
       <div className="stage-details">
@@ -91,7 +117,7 @@ export function IsometricStage({
           <span>{scene.metricTitle}</span>
           <strong>{scene.metricValue}</strong>
         </div>
-        <button type="button" className="icon-btn stage-zoom" onClick={() => setZoomed(!zoomed)}>
+        <button type="button" className="icon-btn stage-zoom" aria-pressed={zoomed} onClick={() => setZoomed(!zoomed)}>
           <ZoomIcon size={16} aria-hidden="true" />
           {zoomed
             ? lang === 'vi' ? 'Thu nhỏ' : 'Zoom out'

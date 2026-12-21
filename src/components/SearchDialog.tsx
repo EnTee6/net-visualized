@@ -17,8 +17,16 @@ interface SearchHit {
   slug: SceneId;
   stepIndex: number;
   chapterCode: string;
+  kind: "lesson" | "step" | "mention";
   title: string;
   subtitle: string;
+}
+
+function highlight(text: string, query: string) {
+  const term = stripAccents(query.trim());
+  const index = stripAccents(text).indexOf(term);
+  if (!term || index < 0) return text;
+  return <>{text.slice(0, index)}<mark>{text.slice(index, index + term.length)}</mark>{text.slice(index + term.length)}</>;
 }
 
 export function SearchDialog({ open, lang, onClose, onSelect }: SearchDialogProps) {
@@ -88,6 +96,7 @@ export function SearchDialog({ open, lang, onClose, onSelect }: SearchDialogProp
       if (titleMatches || chapterMatches || matches(lesson.summary.vi) || matches(lesson.summary.en)) {
         const results = titleMatches ? lessonTitles : mentions;
         results.push({
+          kind: titleMatches ? "lesson" : "mention",
           id: `search-opt-${lesson.slug}-lesson`,
           slug: lesson.slug,
           stepIndex: 0,
@@ -103,6 +112,7 @@ export function SearchDialog({ open, lang, onClose, onSelect }: SearchDialogProp
         if (stepTitleMatches || step.paragraphs.some((p) => matches(p.vi) || matches(p.en))) {
           const results = stepTitleMatches ? stepTitles : mentions;
           results.push({
+            kind: stepTitleMatches ? "step" : "mention",
             id: `search-opt-${lesson.slug}-step-${idx}`,
             slug: lesson.slug,
             stepIndex: idx,
@@ -234,8 +244,13 @@ export function SearchDialog({ open, lang, onClose, onSelect }: SearchDialogProp
               }}
             >
               <div>
-                <div className="search-hit__title">{hit.title}</div>
-                <div className="search-hit__sub">{hit.subtitle}</div>
+                {hit.kind !== hits[idx - 1]?.kind && (
+                  <div className="search-section">{hit.kind === 'lesson' ? (lang === 'vi' ? 'Bài học' : 'Lessons')
+                    : hit.kind === 'step' ? (lang === 'vi' ? 'Các bước' : 'Steps')
+                    : (lang === 'vi' ? 'Nội dung liên quan' : 'Related content')}</div>
+                )}
+                <div className="search-hit__title">{highlight(hit.title, query)}</div>
+                <div className="search-hit__sub">{highlight(hit.subtitle, query)}</div>
               </div>
               <span className="search-hit__chap">Ch.{hit.chapterCode}</span>
             </button>

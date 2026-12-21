@@ -5,6 +5,7 @@ export interface FormulaRef {
   name: BiText;
   formula: string;
   note: BiText;
+  example?: BiText;
 }
 
 export interface PortRef {
@@ -26,72 +27,84 @@ export const FORMULA_REFS: FormulaRef[] = [
     chapter: 1,
     name: { vi: 'Tổng trễ nút (Nodal Delay)', en: 'Total Nodal Delay' },
     formula: 'd_nodal = d_proc + d_queue + L/R + d/s',
+    example: { vi: 'L = 10 kbit, R = 100 Mbit/s → L/R = 0,1 ms.', en: 'L = 10 kbit, R = 100 Mbit/s → L/R = 0.1 ms.' },
     note: { vi: 's ≈ 2×10⁸ m/s; d_trans = L/R; d_prop = d/s', en: 's ≈ 2×10⁸ m/s; d_trans = L/R; d_prop = d/s' },
   },
   {
     chapter: 1,
     name: { vi: 'Cường độ lưu lượng (Traffic Intensity)', en: 'Traffic Intensity' },
     formula: 'I = (L · a) / R',
+    example: { vi: '1.000 bit × 500 gói/s ÷ 1 Mbit/s = 0,5.', en: '1,000 bits × 500 packets/s ÷ 1 Mbit/s = 0.5.' },
     note: { vi: 'I → 1: trễ hàng đợi → ∞; I > 1: tràn buffer & mất gói', en: 'I → 1: exploding queue delay; I > 1: packet loss' },
   },
   {
     chapter: 1,
     name: { vi: 'Thông lượng 10 kết nối chia sẻ đường trục', en: 'Shared Backbone Throughput' },
     formula: 'Throughput = min(R_c, R_s, R / 10)',
+    example: { vi: 'min(20, 50, 100/10) = 10 Mbit/s.', en: 'min(20, 50, 100/10) = 10 Mbit/s.' },
     note: { vi: 'Giới hạn bởi liên kết cổ chai (bottleneck link)', en: 'Constrained by the slowest bottleneck link' },
   },
   {
     chapter: 2,
     name: { vi: 'Non-persistent HTTP Response Time', en: 'Non-persistent HTTP Response Time' },
     formula: 'T = 2 · RTT + File_Transmit_Time',
+    example: { vi: 'RTT = 40 ms → 2 × 40 ms + 15 ms = 95 ms.', en: 'RTT = 40 ms → 2 × 40 ms + 15 ms = 95 ms.' },
     note: { vi: '1 RTT TCP handshake + 1 RTT Request/Response + L/R', en: '1 RTT TCP handshake + 1 RTT req/resp + L/R' },
   },
   {
     chapter: 2,
     name: { vi: 'Phân phối File Client-Server vs P2P', en: 'C-S vs. P2P Distribution Time' },
     formula: 'D_cs ≥ max(NF/u_s, F/d_min)  |  D_P2P ≥ max(F/u_s, F/d_min, NF/(u_s+Σu_i))',
+    example: { vi: 'N = 4, F = 10 Mbit, uₛ = 5 Mbit/s → NF/uₛ = 8 s.', en: 'N = 4, F = 10 Mbit, uₛ = 5 Mbit/s → NF/uₛ = 8 s.' },
     note: { vi: 'P2P tự mở rộng nhờ tổng băng thông upload Σu_i của các peer', en: 'P2P self-scales via aggregate peer upload Σu_i' },
   },
   {
     chapter: 3,
     name: { vi: 'Hiệu suất Stop-and-Wait (rdt3.0)', en: 'Stop-and-Wait Utilization' },
     formula: 'U_sender = (L/R) / (RTT + L/R)',
+    example: { vi: 'L/R = 1 ms, RTT = 9 ms → U = 10%.', en: 'L/R = 1 ms, RTT = 9 ms → U = 10%.' },
     note: { vi: '1 Gbps, 30 ms RTT, 8000b → U = 0.00027 (33 KB/s)', en: '1 Gbps, 30 ms RTT, 8000b → U = 0.00027' },
   },
   {
     chapter: 3,
     name: { vi: 'Giới hạn cửa sổ Selective Repeat', en: 'Selective Repeat Window Bound' },
     formula: 'N ≤ 2^(k - 1)',
+    example: { vi: 'k = 4 bit → N ≤ 8.', en: 'k = 4 bit → N ≤ 8.' },
     note: { vi: 'N tối đa bằng nửa không gian số thứ tự để tránh nhập nhằng', en: 'At most half the sequence number space' },
   },
   {
     chapter: 3,
     name: { vi: 'Ước lượng Timeout TCP (EWMA)', en: 'TCP Timeout Estimation (EWMA)' },
     formula: 'Timeout = EstRTT + 4·DevRTT  (α=0.125, β=0.25)',
+    example: { vi: '80 ms + 4 × 5 ms = 100 ms.', en: '80 ms + 4 × 5 ms = 100 ms.' },
     note: { vi: 'EstRTT = (1-α)EstRTT + α·SampleRTT; bỏ qua gói phát lại', en: 'Ignore retransmitted segments when sampling RTT' },
   },
   {
     chapter: 3,
     name: { vi: 'Thông lượng TCP & Công thức Mathis', en: 'TCP & Mathis Throughput' },
     formula: 'Avg = (3/4)·(W/RTT)   |   Mathis = 1.22·MSS / (RTT·√L)',
+    example: { vi: 'W = 8 MSS, RTT = 100 ms → 60 MSS/s.', en: 'W = 8 MSS, RTT = 100 ms → 60 MSS/s.' },
     note: { vi: 'W = kích thước cửa sổ ngay trước khi mất gói; L = xác suất mất', en: 'W = window at loss; L = packet loss probability' },
   },
   {
     chapter: 4,
     name: { vi: 'Kích thước Buffer Router (N luồng TCP)', en: 'Router Output Buffer Rule' },
     formula: 'Buffer = (RTT · C) / √N',
+    example: { vi: '100 ms × 100 Mbit/s ÷ √4 = 5 Mbit.', en: '100 ms × 100 Mbit/s ÷ √4 = 5 Mbit.' },
     note: { vi: 'RFC 3439 cũ dùng RTT·C; hiện đại chia thêm √N', en: 'Modern refinement over classic RFC 3439 RTT·C' },
   },
   {
     chapter: 4,
     name: { vi: 'Phương trình Bellman-Ford (Distance-Vector)', en: 'Bellman-Ford Equation (DV)' },
     formula: 'd_x(y) = min_v { c(x, v) + d_v(y) }',
+    example: { vi: 'min(2 + 3, 1 + 6) = 5.', en: 'min(2 + 3, 1 + 6) = 5.' },
     note: { vi: 'Hội tụ lặp phân tán qua trao đổi vector với láng giềng', en: 'Decentralized neighbor-only distance vector updates' },
   },
   {
     chapter: 5,
     name: { vi: 'Hiệu suất ALOHA & CSMA/CD', en: 'ALOHA & CSMA/CD Efficiency' },
     formula: 'Slotted = 1/e (37%) | Pure = 1/(2e) (18%) | CSMA/CD = 1/(1+5·t_prop/t_trans)',
+    example: { vi: 't_prop / t_trans = 0.1 → 1 / 1.5 ≈ 66.7%.', en: 't_prop / t_trans = 0.1 → 1 / 1.5 ≈ 66.7%.' },
     note: { vi: 'Backoff Ethernet sau đụng thứ m: K·512 bit-time, K ∈ {0..2^m-1}', en: 'Binary backoff: K·512 bit times, K ∈ {0..2^m-1}' },
   },
 ];

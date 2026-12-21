@@ -7,30 +7,18 @@ export const CHAPTER_1_LESSONS: Lesson[] = [
     lessonNumber: 1,
     durationMin: 6,
     title: {
-      vi: 'Internet, Network Edge & Môi trường truyền dẫn',
-      en: 'The Internet, Network Edge & Physical Media',
+      vi: 'Internet hoạt động thế nào?',
+      en: 'How does the Internet work?',
     },
     summary: {
-      vi: 'Cấu trúc hạ tầng của Internet, giao thức mạng, mạng truy nhập DSL/HFC/WiFi và cách gói tin được đẩy lên đường truyền vật lý.',
-      en: 'Nuts-and-bolts Internet structure, network protocols, DSL/HFC/WiFi access networks, and physical transmission media.',
+      vi: 'Theo chân một gói tin từ máy tính của bạn đến máy chủ web qua hai bộ định tuyến.',
+      en: 'Follow a packet from your laptop to a web server through two routers.',
     },
     objectives: [
-      {
-        vi: 'Phân biệt hai góc nhìn về Internet: hạ tầng vật lý và hạ tầng dịch vụ',
-        en: 'Distinguish nuts-and-bolts vs. services views of the Internet',
-      },
-      {
-        vi: 'Nắm rõ 3 thành phần định nghĩa một Protocol mạng',
-        en: 'Identify the 3 elements defining any network protocol',
-      },
-      {
-        vi: 'So sánh mạng truy nhập DSL (riêng biệt) và Cable HFC (dùng chung)',
-        en: 'Compare dedicated DSL vs. shared HFC Cable access networks',
-      },
-      {
-        vi: 'Tính trễ truyền dẫn gói tin L/R và phân loại môi trường hữu tuyến/vô tuyến',
-        en: 'Compute packet transmission delay L/R and classify physical media',
-      },
+      { vi: 'Nhận biết thiết bị và giao thức', en: 'Identify devices and protocols' },
+      { vi: 'So sánh DSL và cáp HFC', en: 'Compare DSL and cable access' },
+      { vi: 'Tính độ trễ truyền dẫn', en: 'Calculate transmission delay' },
+      { vi: 'Phân biệt các môi trường truyền', en: 'Distinguish physical media' },
     ],
     steps: [
       {
@@ -41,21 +29,21 @@ export const CHAPTER_1_LESSONS: Lesson[] = [
         objectiveIndex: 0,
         paragraphs: [
           {
-            vi: 'Nhìn từ góc độ cấu tạo (nuts-and-bolts), Internet kết nối hàng tỷ thiết bị đầu cuối (hosts / end systems) chạy ứng dụng mạng thông qua các đường truyền (communication links) và bộ chuyển mạch gói (packet switches: router và link-layer switch).',
-            en: 'From a nuts-and-bolts view, the Internet interconnects billions of hosts (end systems) running network apps via communication links and packet switches (routers and link-layer switches).',
+            vi: 'Khi bạn mở trang web, yêu cầu được gửi đến máy chủ dưới dạng các gói tin.',
+            en: 'When you open a website, your computer sends a request to a server. Data travels in packets across interconnected networks.',
           },
           {
-            vi: 'Từ góc độ dịch vụ, Internet cung cấp hạ tầng truyền dữ liệu và giao diện lập trình (socket hooks) cho các ứng dụng phân tán như Web, VoIP, email, game hay thiết bị IoT. Các chuẩn mở được công bố qua RFC bởi tổ chức IETF.',
-            en: 'From a services view, it provides communication infrastructure and socket programming hooks to distributed apps. Open standards are published as RFCs by the IETF.',
+            vi: 'Ứng dụng gửi dữ liệu qua socket. Router chuyển gói tin giữa các mạng.',
+            en: 'Apps use sockets to send and receive data. Routers forward each packet from one network to the next.',
           },
         ],
         blocks: [
           {
             type: 'callout',
             variant: 'insight',
-            label: { vi: 'Định nghĩa Protocol', en: 'What is a Protocol?' },
+            label: { vi: 'Giao thức là gì?', en: 'What is a Protocol?' },
             text: {
-              vi: 'Giao thức mạng quy định 3 yếu tố: định dạng (format), thứ tự (order) của thông điệp gửi/nhận giữa các thực thể mạng, và hành động (actions) thực hiện khi gửi hoặc nhận thông điệp.',
+              vi: 'Giao thức quy định định dạng, thứ tự trao đổi và cách xử lý thông điệp. Ví dụ, với HTTP, trình duyệt gửi yêu cầu và máy chủ trả lời.',
               en: 'A protocol defines the format, order of messages sent and received among network entities, and the actions taken on message transmission or receipt.',
             },
           },
@@ -66,7 +54,7 @@ export const CHAPTER_1_LESSONS: Lesson[] = [
         shortTitle: { vi: 'DSL vs Cable HFC', en: 'DSL vs HFC' },
         title: { vi: 'Mạng truy nhập: DSL riêng biệt vs. Cable HFC dùng chung', en: 'Access networks: Dedicated DSL vs. Shared HFC' },
         kind: 'how',
-        objectiveIndex: 2,
+        objectiveIndex: 1,
         paragraphs: [
           {
             vi: 'DSL tận dụng đường dây điện thoại sẵn có nối riêng từ nhà đến tổng đài DSLAM. Dữ liệu và thoại đi ở các dải tần khác nhau qua splitter, không chia sẻ băng thông với hàng xóm (24–52 Mbps tải xuống, 3.5–16 Mbps tải lên).',
@@ -99,7 +87,7 @@ export const CHAPTER_1_LESSONS: Lesson[] = [
         shortTitle: { vi: 'Hàm gửi gói tin', en: 'Host sending' },
         title: { vi: 'Đóng gói thông điệp & Trễ truyền dẫn L/R', en: 'Packetizing messages & Transmission delay L/R' },
         kind: 'how',
-        objectiveIndex: 3,
+        objectiveIndex: 2,
         paragraphs: [
           {
             vi: 'Thiết bị đầu cuối nhận thông điệp ứng dụng, chia thành các gói tin (packets) có độ dài L bit rồi đẩy từng bit ra đường truyền với tốc độ truyền dẫn (transmission rate / bandwidth) là R bit/giây.',

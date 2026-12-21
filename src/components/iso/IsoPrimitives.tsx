@@ -1,4 +1,5 @@
 ﻿import type { ReactNode } from 'react';
+import { Laptop, ServerRack } from './InternetRoute';
 import { diamond, points, toneBg, toneColor, type AccentTone } from './isoMath';
 
 export function IsoPlate({
@@ -62,7 +63,7 @@ export function IsoZone({
           y={y + 24}
           textAnchor="middle"
           fill="var(--ink-strong)"
-          fontSize="12"
+          fontSize="16"
           fontWeight="700"
           fontFamily="var(--font-sans)"
         >
@@ -81,6 +82,7 @@ export function IsoBox({
   h = 30,
   active = false,
   tone = 'accent',
+  device,
   topText,
   subText,
 }: {
@@ -91,28 +93,44 @@ export function IsoBox({
   h?: number;
   active?: boolean;
   tone?: AccentTone;
+  device?: 'client' | 'server' | 'switch' | 'dns';
   topText?: string;
   subText?: string;
 }) {
   const [a, b, c, e] = diamond(x, y, w, d);
   const stroke = active ? toneColor(tone) : 'var(--iso-line)';
   const topFill = active ? toneBg(tone) : 'var(--iso-top)';
-  const topFontSize = w <= 56 || d <= 32 ? 9.5 : 10.5;
+  const topFontSize = Math.min(14, w * 1.34 / Math.max(1, topText?.length ?? 0));
+  const scale = Math.min(w / 145, 0.82);
 
   return (
-    <g data-iso="box">
+    <g data-iso="box" data-device={device}>
+      <polygon points={points(diamond(x, y + h + 5, w, d))} fill="#603921" opacity=".13" />
       <g stroke={stroke} strokeWidth={active ? '1.6' : '1.2'} strokeLinejoin="round">
         <polygon points={points([e, c, [c[0], c[1] + h], [e[0], e[1] + h]])} fill="var(--iso-left)" />
         <polygon points={points([b, c, [c[0], c[1] + h], [b[0], b[1] + h]])} fill="var(--iso-right)" />
         <polygon points={points([a, b, c, e])} fill={topFill} />
       </g>
+      {device && (
+        <g transform={`translate(${x} ${y}) scale(${scale})`}>
+          {device === 'dns' ? <g transform="scale(.8 .48)"><ServerRack /></g> : device === 'server' ? <ServerRack /> : device === 'client' ? <Laptop /> : (
+            <g stroke="#534740" strokeWidth="2" strokeLinejoin="round">
+              <path d="M-62 -24L-16 -47 62 -8V12L16 35 -62 -4Z" fill="#87a6b8" />
+              <path d="M-62 -24L-16 -47 62 -8 16 15Z" fill="#cfe3eb" />
+              <path d="M16 15V35L62 12V-8Z" fill="#597989" />
+              <path d="M-56 -11L10 22" stroke="#273741" strokeWidth="10" strokeDasharray="9 3" />
+            </g>
+          )}
+        </g>
+      )}
       {topText && (
         <text
           x={x}
-          y={y + (topFontSize <= 9.5 ? 3.2 : 3.6)}
+          className="iso-caption"
+          y={device ? y + d / 2 + h + 15 : y + 4}
           textAnchor="middle"
           fill={active ? 'var(--ink-strong)' : 'var(--ink)'}
-          fontSize={topFontSize}
+          fontSize={device ? 16 : topFontSize}
           fontWeight="700"
           fontFamily="var(--font-mono)"
         >
@@ -121,12 +139,12 @@ export function IsoBox({
       )}
       {subText && (
         <text
-          className="iso-caption"
+          className="iso-caption device-note"
           x={x}
-          y={y + d / 2 + h + 15}
+          y={y + d / 2 + h + (device ? 39 : 18)}
           textAnchor="middle"
           fill="var(--ink)"
-          fontSize="11"
+          fontSize="13"
           fontWeight="600"
         >
           {subText}
@@ -157,9 +175,10 @@ export function IsoRouter({
   const stroke = active ? toneColor(tone) : 'var(--iso-line)';
   return (
     <g data-iso="router">
+      <ellipse cx={x} cy={y + h + 5} rx={r + 2} ry={ry} fill="#573021" opacity=".18" />
       <path
         d={`M ${x - r} ${y} L ${x - r} ${y + h} A ${r} ${ry} 0 0 0 ${x + r} ${y + h} L ${x + r} ${y} Z`}
-        fill="var(--iso-left)"
+        fill={active ? toneColor(tone) : 'var(--iso-right)'}
         stroke={stroke}
         strokeWidth={active ? '1.6' : '1.2'}
       />
@@ -178,6 +197,10 @@ export function IsoRouter({
         strokeWidth="1.8"
         strokeLinecap="round"
       />
+      <g transform={`translate(${x} ${y + ry + h / 2}) scale(${r / 32} ${h / 20})`}>
+        <path d="M-23 -4L-4 0" stroke="#312c2a" strokeWidth="6" strokeDasharray="5 2" />
+        {[8,15,22].map(i => <circle key={i} cx={i} cy={-i / 6} r="2.1" fill="#d8ffad" stroke="#536045" />)}
+      </g>
       {label && (
         <text
           className="iso-caption"
@@ -185,7 +208,7 @@ export function IsoRouter({
           y={y + h + ry + 15}
           textAnchor="middle"
           fill="var(--ink-strong)"
-          fontSize="11.5"
+          fontSize="15"
           fontWeight="700"
         >
           {label}
@@ -220,7 +243,7 @@ export function IsoWire({
 }) {
   const mx = (x1 + x2) / 2;
   const my = (y1 + y2) / 2;
-  const badgeW = label ? Math.ceil(label.length * 7.1 + 16) : 0;
+  const badgeW = label ? Math.ceil(label.length * 8.2 + 14) : 0;
   return (
     <g data-iso="wire">
       <line
@@ -229,7 +252,7 @@ export function IsoWire({
         x2={x2}
         y2={y2}
         stroke="var(--iso-line)"
-        strokeWidth="2.4"
+        strokeWidth={active ? 5 : 3}
         strokeLinecap="round"
         strokeDasharray={dashed ? '5 5' : undefined}
         opacity="0.7"
@@ -242,18 +265,18 @@ export function IsoWire({
           x2={x2}
           y2={y2}
           stroke={toneColor(tone)}
-          strokeWidth="2.8"
+          strokeWidth="3.4"
           strokeLinecap="round"
-          strokeDasharray="7 8"
+          strokeDasharray={dashed ? "7 5" : "19 5"}
         />
       )}
       {label && (
         <g data-iso="wire-label" transform={`translate(${mx + labelOffsetX}, ${my + labelOffsetY})`}>
           <rect
             x={-badgeW / 2}
-            y="-9.5"
+            y="-11"
             width={badgeW}
-            height="18"
+            height="22"
             rx="5"
             fill="var(--surface)"
             stroke="var(--card-line)"
@@ -261,10 +284,10 @@ export function IsoWire({
           />
           <text
             x="0"
-            y="3"
+            y="4"
             textAnchor="middle"
             fill={active ? 'var(--accent-ink)' : 'var(--ink-strong)'}
-            fontSize="11"
+            fontSize="13"
             fontWeight="600"
             fontFamily="var(--font-mono)"
           >
@@ -304,7 +327,7 @@ export function IsoPacket({
           y={y - 16}
           textAnchor="middle"
           fill="var(--ink-strong)"
-          fontSize="11"
+          fontSize="13"
           fontWeight="700"
           fontFamily="var(--font-mono)"
         >
@@ -321,7 +344,7 @@ export function IsoLabel({
   children,
   muted = false,
   mono = false,
-  size = 12,
+  size = 14,
 }: {
   x: number;
   y: number;
@@ -361,7 +384,7 @@ export function IsoStack({
   stepY?: number;
 }) {
   const longest = layers.reduce((max, layer) => Math.max(max, layer.label.length), 0);
-  const effW = Math.max(w, Math.ceil(longest * 7.1 + 30));
+  const effW = Math.max(w, Math.ceil(longest * 7.9 + 30));
   const halfW = effW / 2;
   const slabH = 22;
   const depth = 6;
@@ -402,15 +425,15 @@ export function IsoStack({
               width={3.5}
               height={10}
               rx={1.8}
-              fill={isActive ? toneColor(layer.tone) : 'var(--iso-line)'}
-              opacity={isActive ? '1' : '0.45'}
+              fill={toneColor(layer.tone)}
+              opacity={isActive ? '1' : '0.8'}
             />
             <text
               x={x + 2}
               y={ly + 3.8}
               textAnchor="middle"
               fill={isActive ? 'var(--ink-strong)' : 'var(--ink)'}
-              fontSize="11"
+              fontSize="13"
               fontWeight={isActive ? '700' : '600'}
               fontFamily="var(--font-mono)"
             >

@@ -76,9 +76,10 @@ export function ReferenceView({ lang }: { lang: Lang }) {
                 <span className="search-hit__chap">Ch.0{f.chapter}</span>
               </div>
               <div className="blk-formula__expr" style={{ marginBottom: 6 }}>
-                {f.formula}
+                {f.formula.split(/\s+\|\s+/).map(line => <div key={line}>{line}</div>)}
               </div>
               <div className="blk-formula__note">{f.note[lang]}</div>
+              {f.example && <details><summary>{lang === 'vi' ? 'Xem ví dụ' : 'Show example'}</summary>{f.example[lang]}</details>}
             </div>
           ))}
         </div>

@@ -48,17 +48,17 @@ export function PlaygroundView({ lang }: { lang: Lang }) {
         .lab-playground .lab-panel h2, .lab-playground .lab-panel h3 { color: var(--ink-strong); margin: 0 0 12px; letter-spacing: -0.02em; }
         .lab-playground .lab-actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 16px; }
         .lab-playground .lab-panel button, .lab-playground .lab-panel input, .lab-playground .lab-panel textarea { font: inherit; color: var(--ink-strong); background: var(--surface-sunken); border: 1px solid var(--card-line); border-radius: var(--r-sm); padding: 8px 12px; }
-        .lab-playground .lab-panel button { cursor: pointer; min-height: 38px; font-weight: 600; transition: border-color 150ms var(--ease-out), background-color 150ms var(--ease-out); }
+        .lab-playground .lab-panel button { cursor: pointer; min-height: 44px; font-weight: 600; transition: border-color 150ms var(--ease-out), background-color 150ms var(--ease-out); }
         .lab-playground .lab-panel button:hover:not(:disabled) { border-color: var(--accent); }
         .lab-playground .lab-panel button[aria-pressed='true'] { background: var(--accent-wash-2); border-color: var(--accent); color: var(--accent-ink); }
         .lab-playground .lab-panel button:disabled { opacity: 0.45; cursor: not-allowed; }
-        .lab-playground .lab-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; }
+        .lab-playground .lab-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 155px), 1fr)); gap: 12px; }
         .lab-playground .lab-field { display: flex; flex-direction: column; gap: 5px; min-width: 0; margin-bottom: 4px; }
         .lab-playground .lab-field label { font-size: 12.5px; font-weight: 600; color: var(--ink-muted); }
         .lab-playground .lab-field input:not([type='checkbox']), .lab-playground .lab-field textarea { width: 100%; font-family: var(--font-mono); font-size: 13px; }
         .lab-playground .lab-field input[type='checkbox'] { align-self: flex-start; width: 18px; height: 18px; accent-color: var(--accent); }
         .lab-playground .lab-hint { color: var(--ink-muted); font-size: 13.5px; margin: 4px 0 12px; }
-        .lab-playground .lab-results { display: grid; gap: 8px; background: var(--surface-sunken); border: 1px solid var(--line); border-radius: var(--r-md); padding: 14px 16px; margin: 16px 0; overflow-wrap: anywhere; font-size: 13.5px; }
+        .lab-playground .lab-results { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 8px; background: var(--surface-sunken); border: 1px solid var(--line); border-radius: var(--r-md); padding: 14px 16px; margin: 16px 0; overflow-wrap: anywhere; font-size: 13.5px; }
         .lab-playground .lab-svg { display: block; width: 100%; max-width: 760px; height: auto; margin: 16px auto; border-radius: var(--r-md); background: var(--surface-sunken); padding: 10px; border: 1px solid var(--line-soft); }
         .lab-playground .lab-bits { font-family: var(--font-mono); overflow-wrap: anywhere; line-height: 1.65; }
         .lab-playground .lab-table-wrap { overflow-x: auto; overscroll-behavior-x: contain; border: 1px solid var(--line); border-radius: var(--r-md); margin-top: 12px; }
@@ -75,11 +75,11 @@ export function PlaygroundView({ lang }: { lang: Lang }) {
 
       <div className="page-head">
         <div>
-          <h1>{lang === 'vi' ? 'Phòng Lab Mô phỏng Tương tác' : 'Interactive Networking Playground'}</h1>
+          <h1>{lang === 'vi' ? 'Phòng Lab mạng máy tính' : 'Interactive Networking Playground'}</h1>
           <p>
             {lang === 'vi'
-              ? 'Thực hành tính toán trực tiếp 5 chuyên đề trọng tâm từ Chương 1–5 (Delay, Subnet/Fragmentation, TCP Tahoe vs Reno, Dijkstra/Poisoned Reverse, CRC/Checksum).'
-              : 'Hands-on interactive simulators covering all 5 chapters: Delay/Throughput, CIDR/Fragmentation, TCP Tahoe vs. Reno, Dijkstra/DV Poisoned Reverse, and CRC/Checksum.'}
+              ? 'Thay đổi tham số để xem kết quả và so sánh các kịch bản mạng.'
+              : 'Change the inputs to compare network scenarios and see the results.'}
           </p>
         </div>
       </div>

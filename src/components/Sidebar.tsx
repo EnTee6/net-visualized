@@ -1,4 +1,4 @@
-import { CheckCircle2, ChevronDown, ChevronRight, Circle, X } from 'lucide-react';
+import { CheckCircle2, ChevronDown, ChevronRight, Circle, X, Globe, PanelsTopLeft, ArrowLeftRight, Route, Network } from 'lucide-react';
 import { useId, useLayoutEffect, useRef } from 'react';
 import { CHAPTERS } from '../data/chapters';
 import { getLessonsByChapter, LESSONS } from '../data/lessons';
@@ -60,7 +60,8 @@ export function SidebarContent({
 
       <nav ref={listRef} className="sidebar__list" aria-label={lang === 'vi' ? 'Mục lục 5 chương' : 'Course curriculum'}>
         {CHAPTERS.map((chapter) => {
-          const chapterLessons = getLessonsByChapter(chapter.id);
+          const ChapterIcon = [Globe, PanelsTopLeft, ArrowLeftRight, Route, Network][chapter.id - 1];
+            const chapterLessons = getLessonsByChapter(chapter.id);
           const doneInChapter = chapterLessons.filter((l) => completedSlugs.has(l.slug)).length;
           const isOpen = openChapterId === chapter.id;
 
@@ -73,6 +74,7 @@ export function SidebarContent({
                 onClick={() => onToggleChapter(chapter.id)}
               >
                 <span className="chapter-btn__left">
+                  <ChapterIcon size={16} aria-hidden="true" />
                   <span className="chapter-code">{chapter.code}</span>
                   <span className="chapter-title">{chapter.title[lang]}</span>
                 </span>

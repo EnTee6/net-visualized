@@ -448,7 +448,7 @@ export function ExercisesView({ lang }: { lang: Lang }) {
           </h1>
           <p>
             {effectiveLang === 'vi'
-              ? 'Ôn trọn bộ 408 câu hỏi INT1336 (Chế độ danh sách, Từng câu tập trung, Ôn nhanh hiện đáp án) và tạo đề thi thử bấm giờ có phân tích điểm theo chương.'
+              ? 'Luyện từng câu, ôn câu sai hoặc tạo đề thi thử theo chương.'
               : 'Full English practice & timed mock exams across all 408 INT1336 questions (Chapters 1–5 + Sample Exam), tailored for international students and English-medium exams.'}
           </p>
         </div>

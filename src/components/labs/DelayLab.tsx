@@ -75,6 +75,12 @@ export function DelayLab({ lang }: { lang: Lang }) {
         </button>
         <button onClick={() => setV(caravan)}>{vi ? 'Đoàn xe: 100 km' : 'Caravan: 100 km'}</button>
       </div>
+      {!invalid.some(Boolean) && (
+        <output className="delay-summary">
+          <span>{vi ? 'Độ trễ toàn tuyến' : 'End-to-end delay'} <strong>{(total * 1000).toFixed(4)} ms</strong></span>
+          <span>{vi ? 'Thông lượng' : 'Throughput'} <strong>{Math.min(rs, rc, shared / flows).toFixed(3)} Mbps</strong></span>
+        </output>
+      )}
       <div className="lab-grid">
         {labels.map((label, i) => (
           <div className="lab-field" key={label}>
@@ -115,9 +121,7 @@ export function DelayLab({ lang }: { lang: Lang }) {
           <div className="lab-results">
             <div>d_trans = {(trans * 1000).toFixed(4)} ms</div>
             <div>d_prop = {(prop * 1000).toFixed(4)} ms</div>
-            <div>
-              {vi ? 'Tổng lưu-và-chuyển tiếp' : 'Store-and-forward total'} = {(total * 1000).toFixed(4)} ms
-            </div>
+
             <div>
               I = {intensity.toFixed(4)}{' '}
               {intensity >= 1
@@ -130,10 +134,7 @@ export function DelayLab({ lang }: { lang: Lang }) {
                     : '— warning: near saturation'
                   : ''}
             </div>
-            <div>
-              {vi ? 'Thông lượng nút cổ chai' : 'Bottleneck throughput'} ={' '}
-              {Math.min(rs, rc, shared / flows).toFixed(3)} Mbps
-            </div>
+
           </div>
           <svg
             className="lab-svg"

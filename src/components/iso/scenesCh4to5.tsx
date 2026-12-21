@@ -10,7 +10,7 @@ import {
 import { toneBg, toneColor, type AccentTone } from './isoMath';
 import type { RenderedScene } from './scenesCh1to3';
 
-export function renderCh4to5Scene(sceneId: SceneId, step: number, lang: Lang): RenderedScene | null {
+export function renderCh4to5Scene(sceneId: SceneId, step: number, lang: Lang, compact: boolean): RenderedScene | null {
   const vi = lang === 'vi';
 
   switch (sceneId) {
@@ -47,7 +47,7 @@ export function renderCh4to5Scene(sceneId: SceneId, step: number, lang: Lang): R
               <IsoWire x1={445} y1={208} x2={552} y2={250} active tone="green" />
               <IsoBox x={152} y={118} w={114} d={46} h={22} active tone="blue" topText="Input 1" />
               <IsoBox x={152} y={224} w={114} d={46} h={22} active tone="blue" topText="Input 2" />
-              <IsoBox x={380} y={162} w={138} d={58} h={38} active topText="Crossbar" subText="60 Gbps Fabric" />
+              <IsoBox x={380} y={162} w={138} d={58} h={38} active device="switch" topText="Crossbar" subText="60 Gbps Fabric" />
               <IsoBox x={608} y={118} w={114} d={46} h={22} active tone="green" topText="Output 1" />
               <IsoBox x={608} y={224} w={114} d={46} h={22} active tone="green" topText="Output 2" />
             </g>
@@ -82,8 +82,8 @@ export function renderCh4to5Scene(sceneId: SceneId, step: number, lang: Lang): R
           body: (
             <g transform="translate(88, 92)">
               <rect x="20" y="16" width="545" height="44" rx="8" fill={toneBg('blue')} stroke={toneColor('blue')} strokeWidth="1.5" />
-              <IsoLabel x={292} y={43} mono size={12.5}>Original IPv4 Datagram: 4000 B (20B Header + 3980B Data)</IsoLabel>
-              <IsoLabel x={292} y={84} muted size={11.5}>↓ Link MTU = 1500 B (max 1480 B payload / fragment) ↓</IsoLabel>
+              <IsoLabel x={292} y={43} mono size={12.5}>IPv4 · 20 B + 3980 B = 4000 B</IsoLabel>
+              <IsoLabel x={292} y={84} muted size={11.5}>↓ MTU 1500 B · Payload ≤ 1480 B ↓</IsoLabel>
               <g transform="translate(20, 102)">
                 <rect x="0" y="0" width="192" height="72" rx="9" fill={toneBg('accent')} stroke={toneColor('accent')} strokeWidth="1.6" />
                 <IsoLabel x={96} y={28} mono size={12}>Frag 1: 1500 B</IsoLabel>
@@ -116,7 +116,7 @@ export function renderCh4to5Scene(sceneId: SceneId, step: number, lang: Lang): R
               <IsoBox x={150} y={98} w={122} d={44} h={20} active tone="green" topText=".16.0/23" />
               <IsoBox x={150} y={175} w={122} d={44} h={20} active tone="green" topText=".20.0/23" />
               <IsoBox x={150} y={248} w={122} d={44} h={20} active tone="blue" topText=".22.0/23" />
-              <IsoRouter x={415} y={192} active label="Fly-By-Night ISP" />
+              <IsoRouter x={415} y={192} active label="ISP" />
               <IsoBox x={642} y={175} w={112} d={46} h={26} active topText="Internet" />
             </g>
           ),
@@ -152,9 +152,9 @@ export function renderCh4to5Scene(sceneId: SceneId, step: number, lang: Lang): R
           <g>
             <IsoWire x1={160} y1={205} x2={380} y2={205} active tone="blue" label="10.0.0.1:3345" />
             <IsoWire x1={380} y1={205} x2={600} y2={205} active tone="purple" labelOffsetY={-42} label="138.76.29.7:5001" />
-            <IsoBox x={142} y={172} w={116} d={46} h={26} active tone="blue" topText="LAN Host" subText="10.0.0.0/24" />
+            <IsoBox x={142} y={172} w={116} d={46} h={26} active tone="blue" device="client" topText="LAN Host" subText="10.0.0.0/24" />
             <IsoRouter x={380} y={190} active tone="purple" label="NAT Router" />
-            <IsoBox x={618} y={172} w={116} d={46} h={26} active topText="WAN Srv" subText="IPv6 Tunnel OK" />
+            <IsoBox x={618} y={172} w={116} d={46} h={26} active device="server" topText="WAN Srv" subText="IPv6 Tunnel OK" />
             <IsoPacket x={490} y={205} label="NAT" tone="purple" />
           </g>
         ),
@@ -298,8 +298,8 @@ export function renderCh4to5Scene(sceneId: SceneId, step: number, lang: Lang): R
           body: (
             <g>
               <IsoWire x1={225} y1={210} x2={535} y2={210} active labelOffsetY={-32} label="Ethernet / WiFi Frame" />
-              <IsoBox x={185} y={170} w={116} d={48} h={34} active topText="Host NIC" subText="HW + Firmware" />
-              <IsoBox x={575} y={170} w={116} d={48} h={34} active tone="green" topText="Router NIC" subText="CRC Verify" />
+              <IsoBox x={185} y={170} w={116} d={48} h={34} active device="switch" topText="Host NIC" subText="HW + Firmware" />
+              <IsoBox x={575} y={170} w={116} d={48} h={34} active tone="green" device="switch" topText="Router NIC" subText="CRC Verify" />
               <IsoPacket x={380} y={210} />
             </g>
           ),
@@ -353,7 +353,7 @@ export function renderCh4to5Scene(sceneId: SceneId, step: number, lang: Lang): R
         body: (
           <g>
             <IsoWire x1={202} y1={205} x2={342} y2={205} active tone="purple" labelOffsetY={-24} label="D · 2³" />
-            <IsoWire x1={418} y1={205} x2={560} y2={205} active tone="green" labelOffsetY={56} label="<D, R> = 101110011" />
+            <IsoWire x1={418} y1={205} x2={560} y2={205} active tone="green" labelOffsetY={86} label="<D, R> = 101110011" />
             <IsoBox x={144} y={172} w={124} d={48} h={28} active tone="blue" topText="D: 101110" />
             <IsoBox x={380} y={168} w={132} d={50} h={32} active tone="purple" topText="÷ G (1001)" subText="XOR → R = 011" />
             <IsoBox x={616} y={172} w={124} d={48} h={28} active tone="green" topText="Rem = 0 ✓" />
@@ -399,8 +399,8 @@ export function renderCh4to5Scene(sceneId: SceneId, step: number, lang: Lang): R
               <IsoLabel x={270} y={57} mono size={11.5}>Frame at t₀ (Duration = 1)</IsoLabel>
               <rect x="85" y="88" width="170" height="34" rx="7" fill={toneBg('red')} stroke={toneColor('red')} />
               <rect x="285" y="88" width="170" height="34" rx="7" fill={toneBg('red')} stroke={toneColor('red')} />
-              <IsoLabel x={170} y={109} mono size={11.5}>Collides [t₀-1, t₀]</IsoLabel>
-              <IsoLabel x={370} y={109} mono size={11.5}>Collides [t₀, t₀+1]</IsoLabel>
+              <IsoLabel x={170} y={109} mono size={11.5}>[t₀-1, t₀]</IsoLabel>
+              <IsoLabel x={370} y={109} mono size={11.5}>[t₀, t₀+1]</IsoLabel>
               <IsoLabel x={270} y={162} muted size={12}>Slotted = 1/e (0.37) vs. Pure = 1/(2e) (0.18)</IsoLabel>
             </g>
           ),
@@ -454,9 +454,9 @@ export function renderCh4to5Scene(sceneId: SceneId, step: number, lang: Lang): R
               <IsoWire x1={185} y1={187} x2={415} y2={112} active tone="amber" labelOffsetY={-18} label="ARP Broadcast" />
               <IsoWire x1={185} y1={205} x2={415} y2={275} active tone="amber" />
               <IsoWire x1={425} y1={145} x2={185} y2={223} active tone="green" labelOffsetY={18} label="Unicast Reply" />
-              <IsoBox x={165} y={172} w={98} d={42} h={26} active topText="Host A" subText="Needs MAC_B" />
-              <IsoBox x={445} y={96} w={118} d={42} h={26} active tone="green" topText="Host B ✓" subText="1A-2F-BB-76" />
-              <IsoBox x={445} y={244} w={118} d={42} h={26} topText="Host C" subText="Ignores" />
+              <IsoBox x={165} y={172} w={98} d={42} h={26} active device="client" topText="Host A" subText="Needs MAC_B" />
+              <IsoBox x={445} y={96} w={118} d={42} h={26} active tone="green" device="client" topText="Host B ✓" subText="1A-2F-BB-76" />
+              <IsoBox x={445} y={244} w={118} d={42} h={26} device="client" topText="Host C" subText="Ignores" />
             </g>
           ),
         };
@@ -471,9 +471,9 @@ export function renderCh4to5Scene(sceneId: SceneId, step: number, lang: Lang): R
             <g>
               <IsoWire x1={136} y1={205} x2={380} y2={205} active labelOffsetY={-32} label="MAC: A→R1 | IP: A→B" />
               <IsoWire x1={380} y1={205} x2={624} y2={205} active tone="blue" labelOffsetY={-32} label="MAC: R2→B | IP: A→B" />
-              <IsoBox x={118} y={172} w={102} d={46} h={26} active topText="Host A" />
+              <IsoBox x={118} y={172} w={102} d={46} h={26} active device="client" topText="Host A" />
               <IsoRouter x={380} y={190} active tone="purple" label="Router R" />
-              <IsoBox x={642} y={172} w={102} d={46} h={26} active tone="blue" topText="Host B" />
+              <IsoBox x={642} y={172} w={102} d={46} h={26} active tone="blue" device="client" topText="Host B" />
             </g>
           ),
         };
@@ -514,11 +514,11 @@ export function renderCh4to5Scene(sceneId: SceneId, step: number, lang: Lang): R
             <IsoWire x1={380} y1={194} x2={620} y2={112} active labelOffsetX={12} labelOffsetY={-24} label="Port 4: MAC_A'" />
             <IsoWire x1={380} y1={194} x2={140} y2={278} dashed labelOffsetY={24} label="Filtered" />
             <IsoWire x1={380} y1={194} x2={620} y2={278} dashed labelOffsetY={24} label="Isolated" />
-            <IsoBox x={380} y={162} w={132} d={52} h={32} active tone="green" topText="L2 Switch" subText="Plug-and-Play" />
-            <IsoBox x={134} y={82} w={104} d={44} h={20} active tone="green" topText="Host A" />
-            <IsoBox x={626} y={82} w={108} d={44} h={20} active topText="Host A'" />
-            <IsoBox x={134} y={248} w={104} d={44} h={20} topText="Host B" />
-            <IsoBox x={626} y={248} w={104} d={44} h={20} topText="Host C" />
+            <IsoBox x={380} y={162} w={132} d={52} h={32} active tone="green" device="switch" topText="L2 Switch" subText="Plug-and-Play" />
+            <IsoBox x={134} y={82} w={104} d={44} h={20} active tone="green" device="client" topText="Host A" />
+            <IsoBox x={626} y={82} w={108} d={44} h={20} active device="client" topText="Host A'" />
+            <IsoBox x={134} y={248} w={104} d={44} h={20} device="client" topText="Host B" />
+            <IsoBox x={626} y={248} w={104} d={44} h={20} device="client" topText="Host C" />
           </g>
         ),
       };
@@ -533,18 +533,18 @@ export function renderCh4to5Scene(sceneId: SceneId, step: number, lang: Lang): R
           caption: vi ? 'Load Balancer phân phối lưu lượng vào hệ thống switch đa đường dự phòng kết nối hàng chục nghìn rack' : 'Load Balancers front redundant Tier-1/Tier-2/TOR switch fabrics spanning massive racks',
           body: (
             <g>
-              <IsoWire x1={380} y1={100} x2={255} y2={182} active tone="blue" />
-              <IsoWire x1={380} y1={100} x2={505} y2={182} active tone="blue" />
-              <IsoWire x1={255} y1={182} x2={185} y2={274} active tone="green" />
-              <IsoWire x1={255} y1={182} x2={380} y2={274} active tone="green" />
-              <IsoWire x1={505} y1={182} x2={380} y2={274} active tone="green" />
-              <IsoWire x1={505} y1={182} x2={575} y2={274} active tone="green" />
-              <IsoBox x={380} y={64} w={152} d={48} h={20} active topText="Load Bal." />
-              <IsoBox x={255} y={154} w={122} d={46} h={20} active tone="blue" topText="Tier 1/2" />
-              <IsoBox x={505} y={154} w={122} d={46} h={20} active tone="blue" topText="Tier 1/2" />
-              <IsoBox x={185} y={250} w={106} d={44} h={20} active tone="green" topText="TOR 1" subText="Rack 1" />
-              <IsoBox x={380} y={250} w={106} d={44} h={20} active tone="green" topText="TOR 2" subText="Rack 2" />
-              <IsoBox x={575} y={250} w={106} d={44} h={20} active tone="green" topText="TOR 3" subText="Rack 3" />
+              <IsoWire x1={380} y1={65} x2={255} y2={182} active tone="blue" />
+              <IsoWire x1={380} y1={65} x2={505} y2={182} active tone="blue" />
+              <IsoWire x1={255} y1={182} x2={185} y2={294} active tone="green" />
+              <IsoWire x1={255} y1={182} x2={380} y2={294} active tone="green" />
+              <IsoWire x1={505} y1={182} x2={380} y2={294} active tone="green" />
+              <IsoWire x1={505} y1={182} x2={575} y2={294} active tone="green" />
+              <IsoBox x={380} y={30} w={152} d={48} h={20} active device="switch" topText="Load Bal." />
+              <IsoBox x={255} y={154} w={122} d={46} h={20} active tone="blue" device="switch" topText="Tier 1/2" />
+              <IsoBox x={505} y={154} w={122} d={46} h={20} active tone="blue" device="switch" topText="Tier 1/2" />
+              <IsoBox x={185} y={290} w={106} d={44} h={20} active tone="green" device="switch" topText="TOR 1" subText="Rack 1" />
+              <IsoBox x={380} y={290} w={106} d={44} h={20} active tone="green" device="switch" topText="TOR 2" subText="Rack 2" />
+              <IsoBox x={575} y={290} w={106} d={44} h={20} active tone="green" device="switch" topText="TOR 3" subText="Rack 3" />
             </g>
           ),
         };
@@ -562,7 +562,21 @@ export function renderCh4to5Scene(sceneId: SceneId, step: number, lang: Lang): R
         metricValue: step === 1 ? 'DHCP → ARP Ready' : step === 2 ? 'DNS → 64.233.169.105' : 'TCP + HTTP 200 OK!',
         metricTone: step === 3 ? 'green' : 'accent',
         caption: vi ? 'Tổng hợp cả 5 chương: DHCP → ARP → DNS (OSPF/BGP) → TCP 3-Way Handshake → HTTP GET' : 'Grand 5-chapter synthesis: DHCP → ARP → DNS (OSPF/BGP) → TCP Handshake → HTTP GET',
-        body: (
+        body: compact ? (
+          <g>
+            {stages.map((st, i) => (
+              <g key={st.k} transform={`translate(0 ${i * 70})`}>
+                {i < stages.length - 1 && (
+                  <IsoWire x1={80} y1={26} x2={80} y2={86} active={i < activeUpTo} tone={st.tone} />
+                )}
+                <rect x="46" y="6" width="310" height="50" rx="12" fill={i <= activeUpTo ? toneBg(st.tone) : 'var(--surface)'}
+                  stroke={i <= activeUpTo ? toneColor(st.tone) : 'var(--line)'} strokeWidth={i === activeUpTo ? 3 : 1} />
+                <IsoLabel x={102} y={37}>{st.k}</IsoLabel>
+                <IsoLabel x={252} y={37} muted>{st.sub}</IsoLabel>
+              </g>
+            ))}
+          </g>
+        ) : (
           <g>
             {stages.slice(0, -1).map((_, i) => (
               <IsoWire key={i} x1={122 + i * 128} y1={208} x2={250 + i * 128} y2={208} active={i < activeUpTo} tone={stages[i + 1].tone} />

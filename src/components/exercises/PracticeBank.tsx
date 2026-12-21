@@ -51,6 +51,7 @@ export function PracticeBank({
   onResetScope,
   onLaunchQuickDrill,
 }: PracticeBankProps) {
+  const [compact, setCompact] = useState(false);
   const [selectedSet, setSelectedSet] = useState<number>(1);
   const [statusFilter, setStatusFilter] = useState<BankStatusFilter>('all');
   const [searchQuery, setSearchQuery] = useState('');
@@ -290,195 +291,202 @@ export function PracticeBank({
 
   return (
     <div id="quiz-panel-bank" role="tabpanel" aria-labelledby="quiz-tab-bank">
-      <div className="quiz-filters" role="group" aria-label={lang === 'vi' ? 'Chọn bộ đề' : 'Choose quiz set'}>
-        {PTIT_SETS.map((s) => (
-          <button
-            key={s.id}
-            type="button"
-            aria-pressed={selectedSet === s.id}
-            className={`lab-tab${selectedSet === s.id ? ' is-active' : ''}`}
-            onClick={() => {
-              setSelectedSet(s.id);
-              resetViewContext();
-            }}
-          >
-            {s.label[lang]}
-          </button>
-        ))}
-      </div>
-
-      {/* Progress & Quick Actions Strip */}
-      <div className="quiz-progress-panel">
-        <div className="quiz-progress-panel__top">
-          <div className="quiz-progress-stats tabular">
-            <span>
-              {lang === 'vi' ? 'Tiến độ:' : 'Progress:'}{' '}
-              <strong>
-                {bankStats.answered}/{bankStats.total}
-              </strong>{' '}
-              ({progressPct}%)
-            </span>
-            <span className="quiz-stat-pill is-ok">
-              {lang === 'vi' ? 'Đúng' : 'Right'}: {bankStats.correct}
-              {bankStats.answered > 0 ? ` (${accuracyPct}%)` : ''}
-            </span>
-            <span className="quiz-stat-pill is-err">
-              {lang === 'vi' ? 'Sai' : 'Wrong'}: {bankStats.wrong}
-            </span>
-            <span className="quiz-stat-pill">
-              {lang === 'vi' ? 'Chưa làm' : 'Left'}: {bankStats.unanswered}
-            </span>
-          </div>
-
-          <div className="quiz-progress-actions">
-            {onLaunchQuickDrill && bankStats.wrong > 0 && (
-              <button
-                type="button"
-                className="btn quiz-action-sm"
-                onClick={() => onLaunchQuickDrill('wrong', selectedSet)}
-              >
-                <Play size={13} aria-hidden="true" />
-                <span>
-                  {lang === 'vi' ? `Luyện ${bankStats.wrong} câu sai` : `Drill ${bankStats.wrong} wrong`}
-                </span>
-              </button>
-            )}
-            {onLaunchQuickDrill && bankStats.bookmarked > 0 && (
-              <button
-                type="button"
-                className="btn quiz-action-sm"
-                onClick={() => onLaunchQuickDrill('bookmarked', selectedSet)}
-              >
-                <Bookmark size={13} aria-hidden="true" />
-                <span>
-                  {lang === 'vi' ? `Ôn ${bankStats.bookmarked} câu lưu` : `Drill ${bankStats.bookmarked} saved`}
-                </span>
-              </button>
-            )}
-            {confirmReset ? (
-              <div className="quiz-inline-confirm">
-                <button
-                  type="button"
-                  className="btn quiz-action-sm quiz-btn-danger"
-                  onClick={() => {
-                    onResetScope(selectedSet);
-                    resetViewContext();
-                  }}
-                >
-                  {lang === 'vi' ? 'Xác nhận xóa' : 'Confirm reset'}
-                </button>
-                <button
-                  type="button"
-                  className="btn quiz-action-sm"
-                  onClick={() => setConfirmReset(false)}
-                >
-                  {lang === 'vi' ? 'Hủy' : 'Cancel'}
-                </button>
-              </div>
-            ) : (
-              <button
-                type="button"
-                className="btn quiz-action-sm"
-                onClick={() => setConfirmReset(true)}
-                disabled={bankStats.answered === 0}
-              >
-                <RotateCcw size={13} aria-hidden="true" />
-                <span>{lang === 'vi' ? 'Làm lại bộ này' : 'Reset set'}</span>
-              </button>
-            )}
-          </div>
-        </div>
-
-        <div className="quiz-progress-bar" aria-hidden="true">
-          <div className="quiz-progress-bar__fill" style={{ width: `${progressPct}%` }} />
-        </div>
-      </div>
-
-      {/* Search, Filter & Study Mode Toolbar */}
-      <div className="quiz-toolbar">
-        <div className="quiz-search-box">
-          <Search size={15} aria-hidden="true" style={{ color: 'var(--ink-muted)', flexShrink: 0 }} />
-          <label htmlFor="quiz-bank-search" className="sr-only">
-            {lang === 'vi' ? 'Tìm kiếm câu hỏi' : 'Search questions'}
-          </label>
-          <input
-            id="quiz-bank-search"
-            type="search"
-            value={searchQuery}
-            onChange={(e) => {
-              setSearchQuery(e.target.value);
-              resetViewContext();
-            }}
-            placeholder={lang === 'vi' ? 'Tìm nhanh từ khóa (TCP, ARP, CIDR, OSPF...)' : 'Filter questions by keyword...'}
-          />
-        </div>
-
-        <div className="lab-segmented" role="group" aria-label={lang === 'vi' ? 'Lọc trạng thái' : 'Status filter'}>
-          {(
-            [
-              ['all', lang === 'vi' ? 'Tất cả' : 'All'],
-              ['unanswered', lang === 'vi' ? `Chưa làm (${bankStats.unanswered})` : `Todo (${bankStats.unanswered})`],
-              ['wrong', lang === 'vi' ? `Làm sai (${bankStats.wrong})` : `Wrong (${bankStats.wrong})`],
-              ['bookmarked', lang === 'vi' ? `Đã lưu (${bankStats.bookmarked})` : `Saved (${bankStats.bookmarked})`],
-            ] as const
-          ).map(([val, lbl]) => (
+      <button className="btn bank-toggle" type="button" aria-expanded={!compact}
+        aria-controls="bank-tools" onClick={() => setCompact(!compact)}>
+        {compact ? (lang === 'vi' ? 'Mở bộ lọc' : 'Show filters') : (lang === 'vi' ? 'Thu gọn bộ lọc' : 'Hide filters')}
+        <span>{PTIT_SETS.find(set => set.id === selectedSet)?.label[lang]}{searchQuery || statusFilter !== 'all' ? ' · ' + bankFiltered.length : ''}</span>
+      </button>
+      <div id="bank-tools" hidden={compact}>
+        <div className="quiz-filters" role="group" aria-label={lang === 'vi' ? 'Chọn bộ đề' : 'Choose quiz set'}>
+          {PTIT_SETS.map((s) => (
             <button
-              key={val}
+              key={s.id}
               type="button"
-              aria-pressed={statusFilter === val}
-              className={statusFilter === val ? 'is-active' : ''}
+              aria-pressed={selectedSet === s.id}
+              className={`lab-tab${selectedSet === s.id ? ' is-active' : ''}`}
               onClick={() => {
-                setStatusFilter(val);
+                setSelectedSet(s.id);
                 resetViewContext();
               }}
             >
-              {lbl}
+              {s.label[lang]}
             </button>
           ))}
         </div>
 
-        <div className="quiz-toolbar__modes">
-          <div className="lab-segmented" role="group" aria-label={lang === 'vi' ? 'Kiểu hiển thị' : 'View mode'}>
-            <button
-              type="button"
-              aria-pressed={viewMode === 'list'}
-              className={viewMode === 'list' ? 'is-active' : ''}
-              onClick={() => setViewMode('list')}
-            >
-              <LayoutList size={14} aria-hidden="true" />
-              <span>{lang === 'vi' ? 'Danh sách' : 'List'}</span>
-            </button>
-            <button
-              type="button"
-              aria-pressed={viewMode === 'focus'}
-              className={viewMode === 'focus' ? 'is-active' : ''}
-              onClick={() => {
-                setViewMode('focus');
-                setFocusIdx((safePage - 1) * PAGE_SIZE);
-              }}
-            >
-              <SquareStack size={14} aria-hidden="true" />
-              <span>{lang === 'vi' ? 'Từng câu' : 'Focus'}</span>
-            </button>
+        {/* Progress & Quick Actions Strip */}
+        <div className="quiz-progress-panel">
+          <div className="quiz-progress-panel__top">
+            <div className="quiz-progress-stats tabular">
+              <span>
+                {lang === 'vi' ? 'Tiến độ:' : 'Progress:'}{' '}
+                <strong>
+                  {bankStats.answered}/{bankStats.total}
+                </strong>{' '}
+                ({progressPct}%)
+              </span>
+              <span className="quiz-stat-pill is-ok">
+                {lang === 'vi' ? 'Đúng' : 'Right'}: {bankStats.correct}
+                {bankStats.answered > 0 ? ` (${accuracyPct}%)` : ''}
+              </span>
+              <span className="quiz-stat-pill is-err">
+                {lang === 'vi' ? 'Sai' : 'Wrong'}: {bankStats.wrong}
+              </span>
+              <span className="quiz-stat-pill">
+                {lang === 'vi' ? 'Chưa làm' : 'Left'}: {bankStats.unanswered}
+              </span>
+            </div>
+
+            <div className="quiz-progress-actions">
+              {onLaunchQuickDrill && bankStats.wrong > 0 && (
+                <button
+                  type="button"
+                  className="btn quiz-action-sm"
+                  onClick={() => onLaunchQuickDrill('wrong', selectedSet)}
+                >
+                  <Play size={13} aria-hidden="true" />
+                  <span>
+                    {lang === 'vi' ? `Luyện ${bankStats.wrong} câu sai` : `Drill ${bankStats.wrong} wrong`}
+                  </span>
+                </button>
+              )}
+              {onLaunchQuickDrill && bankStats.bookmarked > 0 && (
+                <button
+                  type="button"
+                  className="btn quiz-action-sm"
+                  onClick={() => onLaunchQuickDrill('bookmarked', selectedSet)}
+                >
+                  <Bookmark size={13} aria-hidden="true" />
+                  <span>
+                    {lang === 'vi' ? `Ôn ${bankStats.bookmarked} câu lưu` : `Drill ${bankStats.bookmarked} saved`}
+                  </span>
+                </button>
+              )}
+              {confirmReset ? (
+                <div className="quiz-inline-confirm">
+                  <button
+                    type="button"
+                    className="btn quiz-action-sm quiz-btn-danger"
+                    onClick={() => {
+                      onResetScope(selectedSet);
+                      resetViewContext();
+                    }}
+                  >
+                    {lang === 'vi' ? 'Xác nhận xóa' : 'Confirm reset'}
+                  </button>
+                  <button
+                    type="button"
+                    className="btn quiz-action-sm"
+                    onClick={() => setConfirmReset(false)}
+                  >
+                    {lang === 'vi' ? 'Hủy' : 'Cancel'}
+                  </button>
+                </div>
+              ) : (
+                <button
+                  type="button"
+                  className="btn quiz-action-sm"
+                  onClick={() => setConfirmReset(true)}
+                  disabled={bankStats.answered === 0}
+                >
+                  <RotateCcw size={13} aria-hidden="true" />
+                  <span>{lang === 'vi' ? 'Làm lại bộ này' : 'Reset set'}</span>
+                </button>
+              )}
+            </div>
           </div>
 
-          <button
-            type="button"
-            className={`btn quiz-action-sm${studyRevealAll ? ' btn--primary' : ''}`}
-            aria-pressed={studyRevealAll}
-            onClick={() => setStudyRevealAll((v) => !v)}
-            title={
-              lang === 'vi'
-                ? 'Bật chế độ ôn nhanh để hiện sẵn đáp án đúng và giải thích'
-                : 'Reveal all correct answers & explanations for quick cramming'
-            }
-          >
-            {studyRevealAll ? <EyeOff size={14} aria-hidden="true" /> : <Eye size={14} aria-hidden="true" />}
-            <span>{studyRevealAll ? (lang === 'vi' ? 'Ẩn đáp án' : 'Hide key') : lang === 'vi' ? 'Ôn nhanh' : 'Show key'}</span>
-          </button>
+          <div className="quiz-progress-bar" aria-hidden="true">
+            <div className="quiz-progress-bar__fill" style={{ width: `${progressPct}%` }} />
+          </div>
         </div>
-      </div>
 
+        {/* Search, Filter & Study Mode Toolbar */}
+        <div className="quiz-toolbar">
+          <div className="quiz-search-box">
+            <Search size={15} aria-hidden="true" style={{ color: 'var(--ink-muted)', flexShrink: 0 }} />
+            <label htmlFor="quiz-bank-search" className="sr-only">
+              {lang === 'vi' ? 'Tìm kiếm câu hỏi' : 'Search questions'}
+            </label>
+            <input
+              id="quiz-bank-search"
+              type="search"
+              value={searchQuery}
+              onChange={(e) => {
+                setSearchQuery(e.target.value);
+                resetViewContext();
+              }}
+              placeholder={lang === 'vi' ? 'Tìm nhanh từ khóa (TCP, ARP, CIDR, OSPF...)' : 'Filter questions by keyword...'}
+            />
+          </div>
+
+          <div className="lab-segmented" role="group" aria-label={lang === 'vi' ? 'Lọc trạng thái' : 'Status filter'}>
+            {(
+              [
+                ['all', lang === 'vi' ? 'Tất cả' : 'All'],
+                ['unanswered', lang === 'vi' ? `Chưa làm (${bankStats.unanswered})` : `Todo (${bankStats.unanswered})`],
+                ['wrong', lang === 'vi' ? `Làm sai (${bankStats.wrong})` : `Wrong (${bankStats.wrong})`],
+                ['bookmarked', lang === 'vi' ? `Đã lưu (${bankStats.bookmarked})` : `Saved (${bankStats.bookmarked})`],
+              ] as const
+            ).map(([val, lbl]) => (
+              <button
+                key={val}
+                type="button"
+                aria-pressed={statusFilter === val}
+                className={statusFilter === val ? 'is-active' : ''}
+                onClick={() => {
+                  setStatusFilter(val);
+                  resetViewContext();
+                }}
+              >
+                {lbl}
+              </button>
+            ))}
+          </div>
+
+          <div className="quiz-toolbar__modes">
+            <div className="lab-segmented" role="group" aria-label={lang === 'vi' ? 'Kiểu hiển thị' : 'View mode'}>
+              <button
+                type="button"
+                aria-pressed={viewMode === 'list'}
+                className={viewMode === 'list' ? 'is-active' : ''}
+                onClick={() => setViewMode('list')}
+              >
+                <LayoutList size={14} aria-hidden="true" />
+                <span>{lang === 'vi' ? 'Danh sách' : 'List'}</span>
+              </button>
+              <button
+                type="button"
+                aria-pressed={viewMode === 'focus'}
+                className={viewMode === 'focus' ? 'is-active' : ''}
+                onClick={() => {
+                  setViewMode('focus');
+                  setFocusIdx((safePage - 1) * PAGE_SIZE);
+                }}
+              >
+                <SquareStack size={14} aria-hidden="true" />
+                <span>{lang === 'vi' ? 'Từng câu' : 'Focus'}</span>
+              </button>
+            </div>
+
+            <button
+              type="button"
+              className={`btn quiz-action-sm${studyRevealAll ? ' btn--primary' : ''}`}
+              aria-pressed={studyRevealAll}
+              onClick={() => setStudyRevealAll((v) => !v)}
+              title={
+                lang === 'vi'
+                  ? 'Bật chế độ ôn nhanh để hiện sẵn đáp án đúng và giải thích'
+                  : 'Reveal all correct answers & explanations for quick cramming'
+              }
+            >
+              {studyRevealAll ? <EyeOff size={14} aria-hidden="true" /> : <Eye size={14} aria-hidden="true" />}
+              <span>{studyRevealAll ? (lang === 'vi' ? 'Ẩn đáp án' : 'Hide key') : lang === 'vi' ? 'Ôn nhanh' : 'Show key'}</span>
+            </button>
+          </div>
+        </div>
+
+      </div>
       {bankError ? (
         <div className="quiz-card" role="alert" style={{ textAlign: 'center' }}>
           <p style={{ margin: '0 0 12px', color: 'var(--c-red)' }}>
